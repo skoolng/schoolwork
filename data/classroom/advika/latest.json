@@ -1,10 +1,69 @@
 {
   "studentName": "Advika Lakshmi",
-  "syncedAt": "2026-11-27T19:46:28.835Z",
+  "syncedAt": "2026-11-30T10:03:50.199Z",
   "sourceUrl": "https://thegaudium.managebac.com/student/home",
   "status": "ok",
   "error": "",
   "notifications": [
+    {
+      "title": "FA on Cri A-QP and Ans Key",
+      "detail": "Sreelakshmi Buddharaju has posted the following discussion in IB MYP Sciences (MYP Year 1) C:\n\nMYP_-1__Integrated_Science-FA_on_Unit-3-_on_Cri-A_.docx.pdf1.23 MB\nMYP-1_Integrated_Science_–_FA-3_Answer_Key__3_.docx191.02 KB\n\nClick here to view the full discussion thread.",
+      "url": "https://thegaudium.managebac.com/student/notifications/1433725563",
+      "createdAt": "2026-11-30T08:42:08.493Z",
+      "sender": "Sreelakshmi Buddharaju",
+      "origin": "IB MYP Sciences (MYP Year 1) C",
+      "attachments": [
+        {
+          "name": "MYP_-1__Integrated_Science-FA_on_Unit-3-_on_Cri-A_.docx.pdf",
+          "url": "https://raw.githubusercontent.com/skoolng/schoolwork/main/data/classroom/advika/assets/8763d0c9c3a35b175474-MYP_-1__Integrated_Science-FA_on_Unit-3-_on_Cri-A_.docx.pdf",
+          "sourceUrl": "https://thegaudium.managebac.com/attachments/eyJfcmFpbHMiOnsiZGF0YSI6ImdpZDovL21hbmFnZWJhYy9Bc3NldC8xOTg0NjY4Mjc_ZXhwaXJlc19pbiIsInB1ciI6ImF0dGFjaG1lbnRfZW1iZWQifX0=--692ce8756d0a7c20809c09b0870cd176941ee7cd"
+        },
+        {
+          "name": "MYP-1_Integrated_Science_–_FA-3_Answer_Key__3_.docx",
+          "url": "https://raw.githubusercontent.com/skoolng/schoolwork/main/data/classroom/advika/assets/cec253307d16c884478e-MYP-1_Integrated_Science_-_FA-3_Answer_Key__3_.docx",
+          "sourceUrl": "https://thegaudium.managebac.com/attachments/eyJfcmFpbHMiOnsiZGF0YSI6ImdpZDovL21hbmFnZWJhYy9Bc3NldC8xOTg0NjY4NDU_ZXhwaXJlc19pbiIsInB1ciI6ImF0dGFjaG1lbnRfZW1iZWQifX0=--bbdbc05174e8aad9caf4735de905b52a7f88fce0"
+        }
+      ],
+      "channel": "managebac",
+      "externalId": "1433725563",
+      "mappedAt": "2026-11-30T10:03:50.199Z"
+    },
+    {
+      "title": "PEEL Technique",
+      "detail": "Paul Pottakkaran has posted the following discussion in IB MYP English (MYP Year 1) C:\n\nPEEL_Technique.docx13.3 KB\n\nClick here to view the full discussion thread.",
+      "url": "https://thegaudium.managebac.com/student/notifications/1432760111",
+      "createdAt": "2026-11-29T10:47:26.534Z",
+      "sender": "Paul Pottakkaran",
+      "origin": "IB MYP English (MYP Year 1) C",
+      "attachments": [
+        {
+          "name": "PEEL_Technique.docx",
+          "url": "https://raw.githubusercontent.com/skoolng/schoolwork/main/data/classroom/advika/assets/cae23daddee7542d962b-PEEL_Technique.docx",
+          "sourceUrl": "https://thegaudium.managebac.com/attachments/eyJfcmFpbHMiOnsiZGF0YSI6ImdpZDovL21hbmFnZWJhYy9Bc3NldC8xOTgzOTM0Mjk_ZXhwaXJlc19pbiIsInB1ciI6ImF0dGFjaG1lbnRfZW1iZWQifX0=--b30c4cf70031022e7e958f0a5a7e42ffbb4df2c3"
+        }
+      ],
+      "channel": "managebac",
+      "externalId": "1432760111",
+      "mappedAt": "2026-11-30T10:03:50.199Z"
+    },
+    {
+      "title": "Sample Paper 2 (solved)",
+      "detail": "Paul Pottakkaran has posted the following discussion in IB MYP English (MYP Year 1) C:\n\nEng_MYP-1.docx4.22 MB\n\nClick here to view the full discussion thread.",
+      "url": "https://thegaudium.managebac.com/student/notifications/1432511600",
+      "createdAt": "2026-11-28T08:11:48.876Z",
+      "sender": "Paul Pottakkaran",
+      "origin": "IB MYP English (MYP Year 1) C",
+      "attachments": [
+        {
+          "name": "Eng_MYP-1.docx",
+          "url": "https://raw.githubusercontent.com/skoolng/schoolwork/main/data/classroom/advika/assets/a7c09179974e132a3db4-Eng_MYP-1.docx",
+          "sourceUrl": "https://thegaudium.managebac.com/attachments/eyJfcmFpbHMiOnsiZGF0YSI6ImdpZDovL21hbmFnZWJhYy9Bc3NldC8xOTgzNjE4NDc_ZXhwaXJlc19pbiIsInB1ciI6ImF0dGFjaG1lbnRfZW1iZWQifX0=--e674b47a6280b8ffb520ca25c071a459e70585cd"
+        }
+      ],
+      "channel": "managebac",
+      "externalId": "1432511600",
+      "mappedAt": "2026-11-30T10:03:50.199Z"
+    },
     {
       "title": "SA-3 Mock paper",
       "detail": "Sabitha Karunam has posted the following discussion in IB MYP Mathematics (MYP Year 1) C:\n\nDear Students, Complete the given mock paper and submit on Monday. this will be considered as FA3\nMYP_1_SA3_Practice_Sheet.pdf180.26 KB\n\nClick here to view the full discussion thread.",
@@ -4761,9 +4820,41 @@
     {
       "name": "English (MYP Year 1) C",
       "url": "https://thegaudium.managebac.com/student/classes/12990853",
-      "latestActivity": "Yesterday Sample Paper Paul Pottakkaran added a message on Nov 27, 2026 at 2:18 PM New November 26, 2026 Homework Mocks Homework Pending Friday at 9:00 AM Paul Pottakkaran added a task on Nov 26, 2026 at 3:05 PM November 20, 2026 Formative Assessment Formative Classwork Pending Monday at 8:50 PM Pa...",
+      "latestActivity": "Yesterday PEEL Technique Paul Pottakkaran added a message on Nov 29, 2026 at 4:17 PM New November 28, 2026 Sample Paper 2 (solved) Paul Pottakkaran added a message on Nov 28, 2026 at 1:41 PM November 27, 2026 Sample Paper Paul Pottakkaran added a message on Nov 27, 2026 at 2:18 PM November 26, 2026...",
       "stream": [],
       "discussions": [
+        {
+          "title": "PEEL Technique",
+          "detail": "",
+          "dateText": "Sunday, Nov 29, 2026 at 4:17 PM",
+          "url": "https://thegaudium.managebac.com/student/classes/12990853/discussions/29415488",
+          "attachments": [
+            {
+              "name": "PEEL_Technique.docx",
+              "url": "https://raw.githubusercontent.com/skoolng/schoolwork/main/data/classroom/advika/assets/1eb2263e2d55e10e9112-PEEL_Technique.docx",
+              "sourceUrl": "https://thegaudium.managebac.com/attachments/eyJfcmFpbHMiOnsiZGF0YSI6ImdpZDovL21hbmFnZWJhYy9Bc3NldC8xOTgzOTM0Mjk_ZXhwaXJlc19pbiIsInB1ciI6ImRlZmF1bHQifX0=--b84e575f77a9df8a78d6fef36cd838abf6a6edfb",
+              "mappedAt": "2026-11-30T10:03:50.199Z"
+            }
+          ],
+          "images": [],
+          "mappedAt": "2026-11-30T10:03:50.199Z"
+        },
+        {
+          "title": "Sample Paper 2 (solved)",
+          "detail": "",
+          "dateText": "Saturday, Nov 28, 2026 at 1:41 PM",
+          "url": "https://thegaudium.managebac.com/student/classes/12990853/discussions/29413494",
+          "attachments": [
+            {
+              "name": "Eng_MYP-1.docx",
+              "url": "https://raw.githubusercontent.com/skoolng/schoolwork/main/data/classroom/advika/assets/f3aefd70872de5a1d770-Eng_MYP-1.docx",
+              "sourceUrl": "https://thegaudium.managebac.com/attachments/eyJfcmFpbHMiOnsiZGF0YSI6ImdpZDovL21hbmFnZWJhYy9Bc3NldC8xOTgzNjE4NDc_ZXhwaXJlc19pbiIsInB1ciI6ImRlZmF1bHQifX0=--54fb6b4b667ef134b88173fda4836a24b4645f92",
+              "mappedAt": "2026-11-30T10:03:50.199Z"
+            }
+          ],
+          "images": [],
+          "mappedAt": "2026-11-30T10:03:50.199Z"
+        },
         {
           "title": "Sample Paper",
           "detail": "",
@@ -5859,9 +5950,31 @@
     {
       "name": "Sciences (MYP Year 1) C",
       "url": "https://thegaudium.managebac.com/student/classes/12991873",
-      "latestActivity": "November 24, 2026 Cell Organelles Sreelakshmi Buddharaju added a message on Nov 24, 2026 at 1:39 PM November 19, 2026 Formative Assessment – Criterion B: Investigation of Human Cheek Cells Sreelakshmi Buddharaju added a message on Nov 19, 2026 at 9:11 PM November 18, 2026 SA-3 Dates and syllabus Sr...",
+      "latestActivity": "Today FA on Cri A-QP and Ans Key Sreelakshmi Buddharaju added a message on Nov 30, 2026 at 1:29 PM New November 24, 2026 Cell Organelles Sreelakshmi Buddharaju added a message on Nov 24, 2026 at 1:39 PM November 19, 2026 Formative Assessment – Criterion B: Investigation of Human Cheek Cells Sreelak...",
       "stream": [],
       "discussions": [
+        {
+          "title": "FA on Cri A-QP and Ans Key",
+          "detail": "",
+          "dateText": "Monday, Nov 30, 2026 at 1:29 PM",
+          "url": "https://thegaudium.managebac.com/student/classes/12991873/discussions/29420408",
+          "attachments": [
+            {
+              "name": "MYP_-1__Integrated_Science-FA_on_Unit-3-_on_Cri-A_.docx.pdf",
+              "url": "https://raw.githubusercontent.com/skoolng/schoolwork/main/data/classroom/advika/assets/12273706be9adbc7de2d-MYP_-1__Integrated_Science-FA_on_Unit-3-_on_Cri-A_.docx.pdf",
+              "sourceUrl": "https://thegaudium.managebac.com/attachments/eyJfcmFpbHMiOnsiZGF0YSI6ImdpZDovL21hbmFnZWJhYy9Bc3NldC8xOTg0NjY4Mjc_ZXhwaXJlc19pbiIsInB1ciI6ImRlZmF1bHQifX0=--92b4558e0a2e14dcf236e91fbb63551b68fb315d",
+              "mappedAt": "2026-11-30T10:03:50.199Z"
+            },
+            {
+              "name": "MYP-1_Integrated_Science_–_FA-3_Answer_Key__3_.docx",
+              "url": "https://raw.githubusercontent.com/skoolng/schoolwork/main/data/classroom/advika/assets/d4acbb8fb57512a55aa5-MYP-1_Integrated_Science_-_FA-3_Answer_Key__3_.docx",
+              "sourceUrl": "https://thegaudium.managebac.com/attachments/eyJfcmFpbHMiOnsiZGF0YSI6ImdpZDovL21hbmFnZWJhYy9Bc3NldC8xOTg0NjY4NDU_ZXhwaXJlc19pbiIsInB1ciI6ImRlZmF1bHQifX0=--38e8649afe3cdc4302d637038e3462eb60e191b7",
+              "mappedAt": "2026-11-30T10:03:50.199Z"
+            }
+          ],
+          "images": [],
+          "mappedAt": "2026-11-30T10:03:50.199Z"
+        },
         {
           "title": "Cell Organelles",
           "detail": "",
@@ -6907,7 +7020,7 @@
     {
       "name": "Mathematics (MYP Year 1) C",
       "url": "https://thegaudium.managebac.com/student/classes/12992681",
-      "latestActivity": "Yesterday SA-3 Mock paper Sabitha Karunam added a message on Nov 27, 2026 at 2:58 PM New November 25, 2026 Generalise the rule Sabitha Karunam added a message on Nov 25, 2026 at 2:37 PM November 23, 2026 Algebraic Equations Sabitha Karunam added a message on Nov 23, 2026 at 1:27 PM November 20, 202...",
+      "latestActivity": "November 27, 2026 SA-3 Mock paper Sabitha Karunam added a message on Nov 27, 2026 at 2:58 PM November 25, 2026 Generalise the rule Sabitha Karunam added a message on Nov 25, 2026 at 2:37 PM November 23, 2026 Algebraic Equations Sabitha Karunam added a message on Nov 23, 2026 at 1:27 PM November 20,...",
       "stream": [],
       "discussions": [
         {
