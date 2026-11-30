@@ -1,10 +1,28 @@
 {
   "studentName": "Adrika Lakshmi Saragadam",
-  "syncedAt": "2026-11-30T10:05:44.972Z",
+  "syncedAt": "2026-11-30T17:21:06.100Z",
   "sourceUrl": "https://thegaudium.managebac.com/student/home",
   "status": "ok",
   "error": "",
   "notifications": [
+    {
+      "title": "Practice Paper",
+      "detail": "Meera Chhabria has posted the following discussion in IB MYP Sciences (MYP Year 1) E:\n\nMYP_-1__Integrated_Science-FA_on_Unit-3-.docx2.22 MBDear Students\nPractice the attached paper today so that we can discuss the answers in our science class tomorrow\n You can take a printout or write the answers in your notebook \nHappy Learning\nThank you\n\nClick here to view the full discussion thread.",
+      "url": "https://thegaudium.managebac.com/student/notifications/1434015243",
+      "createdAt": "2026-11-30T11:14:14.725Z",
+      "sender": "Meera Chhabria",
+      "origin": "IB MYP Sciences (MYP Year 1) E",
+      "attachments": [
+        {
+          "name": "MYP_-1__Integrated_Science-FA_on_Unit-3-.docx",
+          "url": "https://raw.githubusercontent.com/skoolng/schoolwork/main/data/classroom/adrika/assets/1560874cf932591ef2dd-MYP_-1__Integrated_Science-FA_on_Unit-3-.docx",
+          "sourceUrl": "https://thegaudium.managebac.com/attachments/eyJfcmFpbHMiOnsiZGF0YSI6ImdpZDovL21hbmFnZWJhYy9Bc3NldC8xOTg0ODg0MjI_ZXhwaXJlc19pbiIsInB1ciI6ImF0dGFjaG1lbnRfZW1iZWQifX0=--88c0d3174052d07bfb5a192c46a072f99f02cde6"
+        }
+      ],
+      "channel": "managebac",
+      "externalId": "1434015243",
+      "mappedAt": "2026-11-30T17:21:06.100Z"
+    },
     {
       "title": "Practice sheet_SA3",
       "detail": "Sultana Arjuman has posted the following discussion in IB MYP Mathematics (MYP Year 1) E:\n\nMYP_1_SA3_Practice_Sheet.pdf180.26 KB\n\nClick here to view the full discussion thread.",
@@ -4796,7 +4814,7 @@
           "title": "IBMYP_Language___literature_guide__1_.pdf",
           "detail": "Madhavi Vinod\nJune 10, 2026\n\nENGLISH LANGUAGE AND LITERATURE GUIDE\nIBMYP Language & literature guide (1).pdf\n\nFile\n\n0\n\nComments0",
           "dateText": "June 10",
-          "url": "https://cdn.ca.managebac.com/uploads/asset/file/190241026/IBMYP_Language___literature_guide__1_.pdf?Expires=1796040305&Signature=aqN3RULmqPqIcw6QaJ-kq6D06G~KWo-KILRRlXWsPZ22E4Q2Ow-JjxstPm3iyTiAEJgpQdHSCQ5RICXipqYTIrMhATISmIv1Omm7YODh~ZeMT3lSxHk2cTtO~y4W49ZNzHapKPPDgEaLm0HByB9TbtW-MTAvuggvWOGCqmpjQS8lYq3yOFHanxqpBu7RuGQ6qCGNU1LRXWvrHrN384GWQB0OkFBThruJSz-tblXHTYXYearJkkX8IHeU7PhbRCBRgOk8cyXsq1YPyKP71c7Kb-ZOejXd7bE9VsnR2iRBYNl5xL40~9qFcEl59csnxJicHA7M0iyxk4kyvuHmKmudZg__&Key-Pair-Id=K2RK6WSQIEDQ9F",
+          "url": "https://cdn.ca.managebac.com/uploads/asset/file/190241026/IBMYP_Language___literature_guide__1_.pdf?Expires=1796066430&Signature=NObnVk7YJMavD2LyVQUD2Gm35fdrVO-nwUHiFBImNRXmRcQ-Zg68uk9Ahg3Btki8v1jhDSu-dWNI62oBl7jxWfDeEEuriwwEfpZlbEH6tTSleJ9nl7Zszn7gbENG1FFA6fGdXHauYdDpLTmahQTQ1I~LRRg-Vu9Wxm7ER29uk83J3ED1J7YDK7lABdszEgQjITWRmYYLXRexrbEio6zeIPHTl8tROkR--QsXjG~lxtmfw4Y79~26n5uiAD2GcmXSGSx~gCUIAmj~UgB8pLasoXZUyROvDoqUsPUfk2SpRCMsp4fb2SmX4l7MqOuNkf7W-VX-Ey6BhhdVe-wtb6Bjow__&Key-Pair-Id=K2RK6WSQIEDQ9F",
           "attachments": [
             {
               "name": "Export",
@@ -4807,7 +4825,7 @@
             {
               "name": "IBMYP_Language___literature_guide__1_.pdf",
               "url": "https://raw.githubusercontent.com/skoolng/schoolwork/main/data/classroom/adrika/assets/083833e9cc2c2dc6fdd0-IBMYP_Language___literature_guide__1_.pdf",
-              "sourceUrl": "https://cdn.ca.managebac.com/uploads/asset/file/190241026/IBMYP_Language___literature_guide__1_.pdf?Expires=1796040305&Signature=aqN3RULmqPqIcw6QaJ-kq6D06G~KWo-KILRRlXWsPZ22E4Q2Ow-JjxstPm3iyTiAEJgpQdHSCQ5RICXipqYTIrMhATISmIv1Omm7YODh~ZeMT3lSxHk2cTtO~y4W49ZNzHapKPPDgEaLm0HByB9TbtW-MTAvuggvWOGCqmpjQS8lYq3yOFHanxqpBu7RuGQ6qCGNU1LRXWvrHrN384GWQB0OkFBThruJSz-tblXHTYXYearJkkX8IHeU7PhbRCBRgOk8cyXsq1YPyKP71c7Kb-ZOejXd7bE9VsnR2iRBYNl5xL40~9qFcEl59csnxJicHA7M0iyxk4kyvuHmKmudZg__&Key-Pair-Id=K2RK6WSQIEDQ9F",
+              "sourceUrl": "https://cdn.ca.managebac.com/uploads/asset/file/190241026/IBMYP_Language___literature_guide__1_.pdf?Expires=1796066430&Signature=NObnVk7YJMavD2LyVQUD2Gm35fdrVO-nwUHiFBImNRXmRcQ-Zg68uk9Ahg3Btki8v1jhDSu-dWNI62oBl7jxWfDeEEuriwwEfpZlbEH6tTSleJ9nl7Zszn7gbENG1FFA6fGdXHauYdDpLTmahQTQ1I~LRRg-Vu9Wxm7ER29uk83J3ED1J7YDK7lABdszEgQjITWRmYYLXRexrbEio6zeIPHTl8tROkR--QsXjG~lxtmfw4Y79~26n5uiAD2GcmXSGSx~gCUIAmj~UgB8pLasoXZUyROvDoqUsPUfk2SpRCMsp4fb2SmX4l7MqOuNkf7W-VX-Ey6BhhdVe-wtb6Bjow__&Key-Pair-Id=K2RK6WSQIEDQ9F",
               "mappedAt": "2026-07-27T09:55:18.161Z"
             }
           ],
@@ -6093,13 +6111,13 @@
         {
           "name": "Reference_material_MYP1.pdf",
           "url": "https://raw.githubusercontent.com/skoolng/schoolwork/main/data/classroom/adrika/assets/31077622955c99d8fbbe-Reference_material_MYP1.pdf",
-          "sourceUrl": "https://cdn.ca.managebac.com/uploads/asset/file/198199069/Reference_material_MYP1.pdf?Expires=1796040313&Signature=HGJJ~pdgyfJWJhh-D0aR4j8b7hURIlb8sfX3GkDDmIXr74YR0VaA0k5IXikneTchtmvp0Y4Ijn1JvdjzmSnuydHcyyLWFvBjAsv7OVx~MXBxphxCXrNHit~OHeh60ZpFwTFJbXizlVI2ehqW0ZRwdoXleDDg1lBPjjZ8F3pkoo65Rjn7gowEuqPkSePKe1GomxMqhuMJxE-zWKl3DWwuGU3hzcOnQLm~GF8cPTmZcGrjz9mnahhxNgh4nKJ9OEYQxmQLqJRJbdBiY2zgyqPLIXuOJkbIuHgmXe3NU~z~K5aOC1AvRo0v4pHoVrOnd6v9-93V1HrChhMii6tpo0Rn8g__&Key-Pair-Id=K2RK6WSQIEDQ9F",
+          "sourceUrl": "https://cdn.ca.managebac.com/uploads/asset/file/198199069/Reference_material_MYP1.pdf?Expires=1796066436&Signature=pluGFZvJIx4Jke6GJK5cI~ZqVy~lXqPDoX-HO~5~l4Z8SUiLgmtUtKRBhGHN-AlIghwCCdd84rC9ccikt~qlNbLKrFBNWL-P6ZJI0GYikA02V56l~vzVao649ChWS7fmrJNVXZBPg71VTBFmVwEH1wn~q5ZG8IsCnHPcrZ32L~435FMq4nD5DULvA~NDKgSn4wIvZ76Qe4wMCwXE6WLGR-qXdXsmCngrXvJ0jGHWF5vz16ODL4ShSuwJp1OXK8x~YmLmJ5J1w-NBbqVFskiGKXZV1CNzVvfDm7~96UtXko25SpCkYUwVRzVh3J6IyFj~T8N2wX8c6QGcZ~ETzIb~aA__&Key-Pair-Id=K2RK6WSQIEDQ9F",
           "mappedAt": "2026-11-26T09:45:40.761Z"
         },
         {
           "name": "Civilization_MYP1.pdf",
           "url": "https://raw.githubusercontent.com/skoolng/schoolwork/main/data/classroom/adrika/assets/a8b783a7b5d812f4ec39-Civilization_MYP1.pdf",
-          "sourceUrl": "https://cdn.ca.managebac.com/uploads/asset/file/197580562/Civilization_MYP1.pdf?Expires=1796040313&Signature=hW7FlX42LroQX~pX6b8rhoxooF4fwrmGp1nZHpaNXpXfJWP7MQD-yuF4hQzIoWqL0SGipMRBtiJnLSxkaumIOi8DSuK1xCf6Znsbj5oUpNwQQgri91pTZFIc5jOUBB9ALznSjVbbPMMLCS926y4iKQnsPwA3QV0pR5WTkVMiUbVRtijUCB2jTm1x89Lk46xHzdoRgQFfAClVAh8UNabR67MKbWv9UHarGjo1Ytqoh~DPhjG1GBQLcP5eCCGd~azpJfmBzq0XBvH1PiORxwcVk57szOHZbPUq8S8FH~88Upyie-g9nc5bw-HVG4fiWOiQBlv69NYLY3HQ9iY5En8qcg__&Key-Pair-Id=K2RK6WSQIEDQ9F",
+          "sourceUrl": "https://cdn.ca.managebac.com/uploads/asset/file/197580562/Civilization_MYP1.pdf?Expires=1796066436&Signature=pB1IqIS8mXOX426HASyJ~tdxOD6dmqdh6e8M2HKLi7Fgvd3MiWMayQhe6k7x8tMldAw8PEKogYWXpPgpu670Yz0jtYmZ3JYvLlUlw~na98atoQyQGGg~6FydcNa6C0tAAXzURNQFGzm7eEL2QX7XLzgVCo69MxmwED5HoM3PkKco-FD8bYXUmEpA0fr6i~P41GLasGkNZUBO0G4UZbvjpMG58f02o4pRi02IOx0ux1nLiQ0oNDj5aIkk5aNMbvYZxSnSVtI5oRDfGBOFpVrSwsrPOM0mJehZW0pXLAjf0RIKqX7pTbMGSoGj6XtmpEw2Tll4~mqHS6r8fBdbO~sAaw__&Key-Pair-Id=K2RK6WSQIEDQ9F",
           "mappedAt": "2026-11-18T14:30:19.074Z"
         },
         {
@@ -6113,9 +6131,25 @@
     {
       "name": "Sciences (MYP Year 1) E",
       "url": "https://thegaudium.managebac.com/student/classes/12991875",
-      "latestActivity": "November 26, 2026 Functions of Cell Organelles Meera Chhabria added a message on Nov 26, 2026 at 4:21 PM November 21, 2026 Animal cell lab experiment: Cheek cell experiment Meera Chhabria added a message on Nov 21, 2026 at 3:17 PM Ecosystem_Components__Habitats__Food_Chains_and_Food_Webs. Meera Chh...",
+      "latestActivity": "Today Practice Paper Meera Chhabria added a message on Nov 30, 2026 at 4:43 PM New November 26, 2026 Functions of Cell Organelles Meera Chhabria added a message on Nov 26, 2026 at 4:21 PM November 21, 2026 Animal cell lab experiment: Cheek cell experiment Meera Chhabria added a message on Nov 21, 2...",
       "stream": [],
       "discussions": [
+        {
+          "title": "Practice Paper",
+          "detail": "2.22 MBDear Students\nPractice the attached paper today so that we can discuss the answers in our science class tomorrow\n You can take a printout or write the answers in your notebook \nHappy Learning\nThank you",
+          "dateText": "Monday, Nov 30, 2026 at 4:43 PM",
+          "url": "https://thegaudium.managebac.com/student/classes/12991875/discussions/29422522",
+          "attachments": [
+            {
+              "name": "MYP_-1__Integrated_Science-FA_on_Unit-3-.docx",
+              "url": "https://raw.githubusercontent.com/skoolng/schoolwork/main/data/classroom/adrika/assets/56a0f42f7c345d42eabe-MYP_-1__Integrated_Science-FA_on_Unit-3-.docx",
+              "sourceUrl": "https://thegaudium.managebac.com/attachments/eyJfcmFpbHMiOnsiZGF0YSI6ImdpZDovL21hbmFnZWJhYy9Bc3NldC8xOTg0ODg0MjI_ZXhwaXJlc19pbiIsInB1ciI6ImRlZmF1bHQifX0=--7344013eafd3705c4ab573808b73e14caf3eab73",
+              "mappedAt": "2026-11-30T17:21:06.100Z"
+            }
+          ],
+          "images": [],
+          "mappedAt": "2026-11-30T17:21:06.100Z"
+        },
         {
           "title": "Functions of Cell Organelles",
           "detail": "Dear Students\n\nI am sharing an additional document for your reference on the function of each cell organelle\nRefer to these notes in addittion to what I have shared before  for your assessment preparation, and do let me know if you have any doubts \n\nThank you",
@@ -9937,6 +9971,26 @@
       ],
       "source": "discussion",
       "mappedAt": "2026-07-19T10:07:59.925Z"
+    },
+    {
+      "title": "Practice Paper",
+      "className": "Sciences (MYP Year 1) E",
+      "dueText": "",
+      "status": "Shared in Discussion",
+      "unit": "Class discussion",
+      "description": "2.22 MBDear Students\nPractice the attached paper today so that we can discuss the answers in our science class tomorrow\n You can take a printout or write the answers in your notebook \nHappy Learning\nThank you",
+      "url": "https://thegaudium.managebac.com/student/classes/12991875/discussions/29422522",
+      "attachments": [
+        {
+          "name": "MYP_-1__Integrated_Science-FA_on_Unit-3-.docx",
+          "url": "https://raw.githubusercontent.com/skoolng/schoolwork/main/data/classroom/adrika/assets/56a0f42f7c345d42eabe-MYP_-1__Integrated_Science-FA_on_Unit-3-.docx",
+          "sourceUrl": "https://thegaudium.managebac.com/attachments/eyJfcmFpbHMiOnsiZGF0YSI6ImdpZDovL21hbmFnZWJhYy9Bc3NldC8xOTg0ODg0MjI_ZXhwaXJlc19pbiIsInB1ciI6ImRlZmF1bHQifX0=--7344013eafd3705c4ab573808b73e14caf3eab73",
+          "mappedAt": "2026-11-30T17:21:06.100Z"
+        }
+      ],
+      "images": [],
+      "source": "discussion",
+      "mappedAt": "2026-11-30T17:21:06.100Z"
     },
     {
       "title": "Functions of Cell Organelles",
