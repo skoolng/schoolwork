@@ -1,10 +1,33 @@
 {
   "studentName": "Advika Lakshmi",
-  "syncedAt": "2026-12-02T00:12:45.115Z",
+  "syncedAt": "2026-12-02T07:10:31.007Z",
   "sourceUrl": "https://thegaudium.managebac.com/student/home",
   "status": "ok",
   "error": "",
   "notifications": [
+    {
+      "title": "SPACE LAB TASK",
+      "detail": "Sunitha V has posted the following discussion in IB Middle Years Class of 2031: MYP1C (MYP Year 1):\n\nHow_to_write_the_Space_lab_report_and_marking_scheme.pdf66.12 KBDear Student \nGrade_6_term_2_projects.docx191.49 KBAs discussed before - Grade 6 students need to be sent the following information regarding their space lab midterm research project. \nKindly send the below and also attach the 2 documents i have attached to this email.\nHello students,\nThis announcement is regarding the Space lab Midterm Research Report as discussed before in class. Select one research topic from the 60 mentioned in the document.\nThe final deadline for submission of reports is extended to January 8th 2027. Late Submissions will result in -5 mark each late day. I have attached the important information and the sheet containing all topics.\n\nClick here to view the full discussion thread.",
+      "url": "https://thegaudium.managebac.com/student/notifications/1435710363",
+      "createdAt": "2026-12-02T05:30:55.193Z",
+      "sender": "Sunitha V",
+      "origin": "IB Middle Years Class of 2031: MYP1C (MYP Year 1)",
+      "attachments": [
+        {
+          "name": "How_to_write_the_Space_lab_report_and_marking_scheme.pdf",
+          "url": "https://raw.githubusercontent.com/skoolng/schoolwork/main/data/classroom/advika/assets/832662c91e7d7bb161b4-How_to_write_the_Space_lab_report_and_marking_scheme.pdf",
+          "sourceUrl": "https://thegaudium.managebac.com/attachments/eyJfcmFpbHMiOnsiZGF0YSI6ImdpZDovL21hbmFnZWJhYy9Bc3NldC8xOTg2NTI4MDU_ZXhwaXJlc19pbiIsInB1ciI6ImF0dGFjaG1lbnRfZW1iZWQifX0=--8004da4cebf12740d72d4679ac3bc53c6898d212"
+        },
+        {
+          "name": "Grade_6_term_2_projects.docx",
+          "url": "https://raw.githubusercontent.com/skoolng/schoolwork/main/data/classroom/advika/assets/9c69ab966cb5177f66d9-Grade_6_term_2_projects.docx",
+          "sourceUrl": "https://thegaudium.managebac.com/attachments/eyJfcmFpbHMiOnsiZGF0YSI6ImdpZDovL21hbmFnZWJhYy9Bc3NldC8xOTg2NTI4MDI_ZXhwaXJlc19pbiIsInB1ciI6ImF0dGFjaG1lbnRfZW1iZWQifX0=--1dfbb2ae363fc7d0ebcded4b0b28a901d15e65ee"
+        }
+      ],
+      "channel": "managebac",
+      "externalId": "1435710363",
+      "mappedAt": "2026-12-02T07:10:31.007Z"
+    },
     {
       "title": "SA-3 practice sheets",
       "detail": "Sabitha Karunam has posted the following discussion in IB MYP Mathematics (MYP Year 1) C:\n\nDear Students, practice the worksheet.\nSA-3_Practice_Worksheet.docx37.99 KB\n\nClick here to view the full discussion thread.",
@@ -7043,7 +7066,7 @@
       "discussions": [
         {
           "title": "SA-3 practice sheets",
-          "detail": "Dear Students, practice the worksheet.\n\n1 Comment\n\n- Last comment on\nTuesday, Dec 1, 2026 at 7:40 PM\n\n- Open Discussion",
+          "detail": "Dear Students, practice the worksheet.",
           "dateText": "Tuesday, Dec 1, 2026 at 2:33 PM",
           "url": "https://thegaudium.managebac.com/student/classes/12992681/discussions/29429516",
           "attachments": [
@@ -9760,7 +9783,7 @@
       "dueText": "",
       "status": "Shared in Discussion",
       "unit": "Class discussion",
-      "description": "Dear Students, practice the worksheet.\n\n1 Comment\n\n- Last comment on\nTuesday, Dec 1, 2026 at 7:40 PM\n\n- Open Discussion",
+      "description": "Dear Students, practice the worksheet.",
       "url": "https://thegaudium.managebac.com/student/classes/12992681/discussions/29429516",
       "attachments": [
         {
