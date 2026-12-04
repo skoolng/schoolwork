@@ -1,10 +1,10 @@
 {
   "studentKey": "adrika",
   "studentName": "Adrika Lakshmi Saragadam",
-  "weekKey": "2026-11-23_2026-11-29",
-  "weekStart": "2026-11-23",
-  "weekEnd": "2026-11-29",
-  "generatedAt": "2026-11-27T20:05:08.788Z",
+  "weekKey": "2026-11-30_2026-12-06",
+  "weekStart": "2026-11-30",
+  "weekEnd": "2026-12-06",
+  "generatedAt": "2026-12-04T19:48:52.176Z",
   "overallSummary": "Adrika's learning this week moved across 9 subjects, with a strong emphasis on explaining ideas, applying them in a new situation, and reflecting on how work could improve. The most useful parent role is to ask for evidence and reasoning—not to reteach every lesson or supply the answer.",
   "parentOverview": "ManageBac shows the learning opportunities and work recorded for the week; it does not by itself prove mastery. Use this guide to listen for what Adrika can explain independently, notice where prompts are needed, and agree on one small next step. A confident explanation, a relevant example, and the ability to correct a mistake are stronger signs of understanding than task completion alone.",
   "strengths": [
@@ -16,13 +16,13 @@
   ],
   "growthAreas": [
     "Design: choose the most urgent of 13 pending items, agree on a 20-minute start, and check that submission is complete.",
-    "English: choose the most urgent of 9 pending items, agree on a 20-minute start, and check that submission is complete.",
+    "English: choose the most urgent of 11 pending items, agree on a 20-minute start, and check that submission is complete.",
     "Individuals & Societies: choose the most urgent of 6 pending items, agree on a 20-minute start, and check that submission is complete.",
     "Physical and Health Education: choose the most urgent of 3 pending items, agree on a 20-minute start, and check that submission is complete."
   ],
   "mentoringPlan": {
     "conversationStarters": [
-      "What is one idea from Stories in frames that you understand differently now?",
+      "What is one idea from Unit 4_Connecting Through the Camera_2026-27 that you understand differently now?",
       "Show me a piece of work you are proud of. What decision did you make, and why?",
       "Choose one difficult moment from this week. What strategy did you try before asking for help?",
       "Which school idea could help us solve a problem at home or in our community?"
@@ -156,16 +156,95 @@
   ],
   "attentionItems": [
     "Design: choose the most urgent of 13 pending items, agree on a 20-minute start, and check that submission is complete.",
-    "English: choose the most urgent of 9 pending items, agree on a 20-minute start, and check that submission is complete.",
+    "English: choose the most urgent of 11 pending items, agree on a 20-minute start, and check that submission is complete.",
     "Individuals & Societies: choose the most urgent of 6 pending items, agree on a 20-minute start, and check that submission is complete.",
     "Physical and Health Education: choose the most urgent of 3 pending items, agree on a 20-minute start, and check that submission is complete."
   ],
   "subjects": [
     {
       "subject": "English",
-      "summary": "This week connected Stories in frames, Unit 3_Stories in Frames_2026-27, Myths and legends: A mirror of reality?_2026-27. Build an engaging narrative opening with a clear character, setting, and problem. Reveal character through actions, dialogue, thoughts, and reactions instead of direct labels. Use myths and legends to explore how beliefs and values shape a story. Classroom evidence included COMIC STRIP ANALYSIS and Analyzing an ad.",
+      "summary": "This week connected Unit 4_Connecting Through the Camera_2026-27, Unit 3_Stories in Frames_2026-27, Stories in frames. Build an engaging narrative opening with a clear character, setting, and problem. Reveal character through actions, dialogue, thoughts, and reactions instead of direct labels. Use myths and legends to explore how beliefs and values shape a story. Classroom evidence included INQUIRY QUESTIONS and Analyzing an ad.",
       "parentTakeaway": "The student can point to a sentence and explain how it creates mood or reveals character.",
       "units": [
+        {
+          "name": "Unit 4_Connecting Through the Camera_2026-27",
+          "summary": "The learning focus was to build an engaging narrative opening with a clear character, setting, and problem and to reveal character through actions, dialogue, thoughts, and reactions instead of direct labels.",
+          "activities": [
+            "INQUIRY QUESTIONS",
+            "Analyzing an ad",
+            "STORY MAPPING",
+            "STORY EXPOSITION"
+          ],
+          "learningGoals": [
+            "Build an engaging narrative opening with a clear character, setting, and problem.",
+            "Reveal character through actions, dialogue, thoughts, and reactions instead of direct labels.",
+            "Use myths and legends to explore how beliefs and values shape a story."
+          ],
+          "evidenceToListenFor": [
+            "The student can point to a sentence and explain how it creates mood or reveals character.",
+            "The story has a purposeful sequence rather than a list of unrelated events."
+          ],
+          "commonMisconceptions": [
+            "Adding more adjectives automatically makes writing vivid.",
+            "A myth is only fantasy; strong myths also communicate a culture's values or fears."
+          ],
+          "parentGuidance": [
+            "Ask for one sensory detail at a time: what could the character see, hear, or feel?",
+            "Let the student revise one paragraph aloud instead of correcting the whole piece for them."
+          ],
+          "homeExtension": "Turn a familiar family or community story into a 6-panel modern myth, showing the hero's traits through choices.",
+          "questions": [
+            "Teach me the most important idea from “Unit 4_Connecting Through the Camera_2026-27” without looking at your notes.",
+            "Read a short section from “INQUIRY QUESTIONS” and point out one deliberate writing choice and its effect on the reader.",
+            "What mistake might someone make in this topic, and how would you correct it?",
+            "Where could you use this learning outside school? Give a specific example."
+          ],
+          "videos": [
+            {
+              "title": "Persuasive Writing for Kids — Episode 1",
+              "url": "https://www.youtube.com/watch?v=hD9arWXIddM"
+            }
+          ]
+        },
+        {
+          "name": "Unit 3_Stories in Frames_2026-27",
+          "summary": "The learning focus was to explain the central ideas and vocabulary connected to “Unit 3_Stories in Frames_2026-27” and to apply the learning to a new example and justify the choices made.",
+          "activities": [
+            "MOCK PAPER -SA-3",
+            "ANALYSIS-GRAPHIC NOVEL -ROLLER GIRL",
+            "SLIDE PRESENTATION-GRAPHIC NOVEL-ROLLER GIRL",
+            "EXPLORING THE KEY COMPONENTS OF A GRAPHIC NOVEL"
+          ],
+          "learningGoals": [
+            "Explain the central ideas and vocabulary connected to “Unit 3_Stories in Frames_2026-27”.",
+            "Apply the learning to a new example and justify the choices made.",
+            "Reflect on feedback, challenges, and a sensible next step."
+          ],
+          "evidenceToListenFor": [
+            "The student explains the idea in their own words and gives a relevant example.",
+            "The student can identify what they would improve in a second attempt."
+          ],
+          "commonMisconceptions": [
+            "Completing the activity is the same as understanding the underlying idea."
+          ],
+          "parentGuidance": [
+            "Ask the student to teach the idea before offering explanations.",
+            "Request one example, one non-example, and one real-world connection."
+          ],
+          "homeExtension": "Create a one-page explainer for “Unit 3_Stories in Frames_2026-27” with an example, a diagram, and a reflection.",
+          "questions": [
+            "Teach me the most important idea from “Unit 3_Stories in Frames_2026-27” without looking at your notes.",
+            "Read a short section from “MOCK PAPER -SA-3” and point out one deliberate writing choice and its effect on the reader.",
+            "What mistake might someone make in this topic, and how would you correct it?",
+            "Where could you use this learning outside school? Give a specific example."
+          ],
+          "videos": [
+            {
+              "title": "Persuasive Writing for Kids — Episode 1",
+              "url": "https://www.youtube.com/watch?v=hD9arWXIddM"
+            }
+          ]
+        },
         {
           "name": "Stories in frames",
           "summary": "The learning focus was to build an engaging narrative opening with a clear character, setting, and problem and to reveal character through actions, dialogue, thoughts, and reactions instead of direct labels.",
@@ -196,85 +275,6 @@
           "questions": [
             "Teach me the most important idea from “Stories in frames” without looking at your notes.",
             "Read a short section from “COMIC STRIP ANALYSIS” and point out one deliberate writing choice and its effect on the reader.",
-            "What mistake might someone make in this topic, and how would you correct it?",
-            "Where could you use this learning outside school? Give a specific example."
-          ],
-          "videos": [
-            {
-              "title": "Persuasive Writing for Kids — Episode 1",
-              "url": "https://www.youtube.com/watch?v=hD9arWXIddM"
-            }
-          ]
-        },
-        {
-          "name": "Unit 3_Stories in Frames_2026-27",
-          "summary": "The learning focus was to explain the central ideas and vocabulary connected to “Unit 3_Stories in Frames_2026-27” and to apply the learning to a new example and justify the choices made.",
-          "activities": [
-            "ANALYSIS-GRAPHIC NOVEL -ROLLER GIRL",
-            "SLIDE PRESENTATION-GRAPHIC NOVEL-ROLLER GIRL",
-            "EXPLORING THE KEY COMPONENTS OF A GRAPHIC NOVEL",
-            "Analyzing an ad"
-          ],
-          "learningGoals": [
-            "Explain the central ideas and vocabulary connected to “Unit 3_Stories in Frames_2026-27”.",
-            "Apply the learning to a new example and justify the choices made.",
-            "Reflect on feedback, challenges, and a sensible next step."
-          ],
-          "evidenceToListenFor": [
-            "The student explains the idea in their own words and gives a relevant example.",
-            "The student can identify what they would improve in a second attempt."
-          ],
-          "commonMisconceptions": [
-            "Completing the activity is the same as understanding the underlying idea."
-          ],
-          "parentGuidance": [
-            "Ask the student to teach the idea before offering explanations.",
-            "Request one example, one non-example, and one real-world connection."
-          ],
-          "homeExtension": "Create a one-page explainer for “Unit 3_Stories in Frames_2026-27” with an example, a diagram, and a reflection.",
-          "questions": [
-            "Teach me the most important idea from “Unit 3_Stories in Frames_2026-27” without looking at your notes.",
-            "Read a short section from “ANALYSIS-GRAPHIC NOVEL -ROLLER GIRL” and point out one deliberate writing choice and its effect on the reader.",
-            "What mistake might someone make in this topic, and how would you correct it?",
-            "Where could you use this learning outside school? Give a specific example."
-          ],
-          "videos": [
-            {
-              "title": "Persuasive Writing for Kids — Episode 1",
-              "url": "https://www.youtube.com/watch?v=hD9arWXIddM"
-            }
-          ]
-        },
-        {
-          "name": "Myths and legends: A mirror of reality?_2026-27",
-          "summary": "The learning focus was to build an engaging narrative opening with a clear character, setting, and problem and to reveal character through actions, dialogue, thoughts, and reactions instead of direct labels.",
-          "activities": [
-            "MOCK PAPER",
-            "Analyzing an ad",
-            "STORY MAPPING",
-            "STORY EXPOSITION"
-          ],
-          "learningGoals": [
-            "Build an engaging narrative opening with a clear character, setting, and problem.",
-            "Reveal character through actions, dialogue, thoughts, and reactions instead of direct labels.",
-            "Use myths and legends to explore how beliefs and values shape a story."
-          ],
-          "evidenceToListenFor": [
-            "The student can point to a sentence and explain how it creates mood or reveals character.",
-            "The story has a purposeful sequence rather than a list of unrelated events."
-          ],
-          "commonMisconceptions": [
-            "Adding more adjectives automatically makes writing vivid.",
-            "A myth is only fantasy; strong myths also communicate a culture's values or fears."
-          ],
-          "parentGuidance": [
-            "Ask for one sensory detail at a time: what could the character see, hear, or feel?",
-            "Let the student revise one paragraph aloud instead of correcting the whole piece for them."
-          ],
-          "homeExtension": "Turn a familiar family or community story into a 6-panel modern myth, showing the hero's traits through choices.",
-          "questions": [
-            "Teach me the most important idea from “Myths and legends: A mirror of reality?_2026-27” without looking at your notes.",
-            "Read a short section from “MOCK PAPER” and point out one deliberate writing choice and its effect on the reader.",
             "What mistake might someone make in this topic, and how would you correct it?",
             "Where could you use this learning outside school? Give a specific example."
           ],
@@ -429,8 +429,8 @@
           "activities": [
             "Homework",
             "Resources",
-            "LIDAR, Radio carbon dating",
-            "OP Analysis"
+            "digging into the past reference material",
+            "Mock Paper"
           ],
           "learningGoals": [
             "Explain how rights, responsibilities, interdependence, and informed action shape global citizenship.",
@@ -471,17 +471,57 @@
     },
     {
       "subject": "Sciences",
-      "summary": "This week connected Functions of Cell Organelles, Animal cell lab experiment: Cheek cell experiment, Unit-1 What do Scientists do ? SB-2026-27. Frame a testable research question and an evidence-based hypothesis. Identify independent, dependent, and controlled variables for a fair investigation. Present data clearly, interpret patterns, draw a supported conclusion, and suggest improvements. Classroom evidence included Functions of Cell Organelles and Animal cell lab experiment: Cheek cell experiment.",
+      "summary": "This week connected Practice Paper, Functions of Cell Organelles, Unit-1 What do Scientists do ? SB-2026-27. Frame a testable research question and an evidence-based hypothesis. Identify independent, dependent, and controlled variables for a fair investigation. Present data clearly, interpret patterns, draw a supported conclusion, and suggest improvements. Classroom evidence included Practice Paper and Functions of Cell Organelles.",
       "parentTakeaway": "The student explains what is changed, what is measured, and what must stay the same.",
       "units": [
+        {
+          "name": "Practice Paper",
+          "summary": "The learning focus was to frame a testable research question and an evidence-based hypothesis and to identify independent, dependent, and controlled variables for a fair investigation.",
+          "activities": [
+            "Practice Paper",
+            "Functions of Cell Organelles",
+            "Animal cell lab experiment: Cheek cell experiment",
+            "Ecosystem_Components__Habitats__Food_Chains_and_Food_Webs."
+          ],
+          "learningGoals": [
+            "Frame a testable research question and an evidence-based hypothesis.",
+            "Identify independent, dependent, and controlled variables for a fair investigation.",
+            "Present data clearly, interpret patterns, draw a supported conclusion, and suggest improvements."
+          ],
+          "evidenceToListenFor": [
+            "The student explains what is changed, what is measured, and what must stay the same.",
+            "A conclusion refers to actual data rather than simply saying the hypothesis was correct."
+          ],
+          "commonMisconceptions": [
+            "A hypothesis is a guess with no reason; it should make a justified prediction.",
+            "One successful result proves a claim; repeated measurements and method quality affect confidence."
+          ],
+          "parentGuidance": [
+            "Use everyday scenarios and ask the student to identify variables before discussing answers.",
+            "Praise a well-explained limitation or improvement, not only a 'correct' result."
+          ],
+          "homeExtension": "Run a fair home investigation comparing how quickly ice melts in two locations; record repeated measurements and graph the results.",
+          "questions": [
+            "Teach me the most important idea from “Practice Paper” without looking at your notes.",
+            "For “Practice Paper”, give a testable question, hypothesis, variables, fair-test controls, and the evidence you would collect.",
+            "What mistake might someone make in this topic, and how would you correct it?",
+            "Where could you use this learning outside school? Give a specific example."
+          ],
+          "videos": [
+            {
+              "title": "Scientific Method for Kids — Learn Bright",
+              "url": "https://www.youtube.com/watch?v=qQBZbinoOrI"
+            }
+          ]
+        },
         {
           "name": "Functions of Cell Organelles",
           "summary": "The learning focus was to frame a testable research question and an evidence-based hypothesis and to identify independent, dependent, and controlled variables for a fair investigation.",
           "activities": [
+            "Practice Paper",
             "Functions of Cell Organelles",
             "Animal cell lab experiment: Cheek cell experiment",
-            "Ecosystem_Components__Habitats__Food_Chains_and_Food_Webs.",
-            "Home work Task : Microscope and Science worksheet _ Onion Peel Experiment"
+            "Ecosystem_Components__Habitats__Food_Chains_and_Food_Webs."
           ],
           "learningGoals": [
             "Frame a testable research question and an evidence-based hypothesis.",
@@ -503,47 +543,7 @@
           "homeExtension": "Run a fair home investigation comparing how quickly ice melts in two locations; record repeated measurements and graph the results.",
           "questions": [
             "Teach me the most important idea from “Functions of Cell Organelles” without looking at your notes.",
-            "For “Functions of Cell Organelles”, give a testable question, hypothesis, variables, fair-test controls, and the evidence you would collect.",
-            "What mistake might someone make in this topic, and how would you correct it?",
-            "Where could you use this learning outside school? Give a specific example."
-          ],
-          "videos": [
-            {
-              "title": "Scientific Method for Kids — Learn Bright",
-              "url": "https://www.youtube.com/watch?v=qQBZbinoOrI"
-            }
-          ]
-        },
-        {
-          "name": "Animal cell lab experiment: Cheek cell experiment",
-          "summary": "The learning focus was to frame a testable research question and an evidence-based hypothesis and to identify independent, dependent, and controlled variables for a fair investigation.",
-          "activities": [
-            "Functions of Cell Organelles",
-            "Animal cell lab experiment: Cheek cell experiment",
-            "Ecosystem_Components__Habitats__Food_Chains_and_Food_Webs.",
-            "Home work Task : Microscope and Science worksheet _ Onion Peel Experiment"
-          ],
-          "learningGoals": [
-            "Frame a testable research question and an evidence-based hypothesis.",
-            "Identify independent, dependent, and controlled variables for a fair investigation.",
-            "Present data clearly, interpret patterns, draw a supported conclusion, and suggest improvements."
-          ],
-          "evidenceToListenFor": [
-            "The student explains what is changed, what is measured, and what must stay the same.",
-            "A conclusion refers to actual data rather than simply saying the hypothesis was correct."
-          ],
-          "commonMisconceptions": [
-            "A hypothesis is a guess with no reason; it should make a justified prediction.",
-            "One successful result proves a claim; repeated measurements and method quality affect confidence."
-          ],
-          "parentGuidance": [
-            "Use everyday scenarios and ask the student to identify variables before discussing answers.",
-            "Praise a well-explained limitation or improvement, not only a 'correct' result."
-          ],
-          "homeExtension": "Run a fair home investigation comparing how quickly ice melts in two locations; record repeated measurements and graph the results.",
-          "questions": [
-            "Teach me the most important idea from “Animal cell lab experiment: Cheek cell experiment” without looking at your notes.",
-            "For “Functions of Cell Organelles”, give a testable question, hypothesis, variables, fair-test controls, and the evidence you would collect.",
+            "For “Practice Paper”, give a testable question, hypothesis, variables, fair-test controls, and the evidence you would collect.",
             "What mistake might someone make in this topic, and how would you correct it?",
             "Where could you use this learning outside school? Give a specific example."
           ],
@@ -558,10 +558,10 @@
           "name": "Unit-1 What do Scientists do ? SB-2026-27",
           "summary": "The learning focus was to frame a testable research question and an evidence-based hypothesis and to identify independent, dependent, and controlled variables for a fair investigation.",
           "activities": [
+            "Practice Paper",
             "Functions of Cell Organelles",
             "Animal cell lab experiment: Cheek cell experiment",
-            "Ecosystem_Components__Habitats__Food_Chains_and_Food_Webs.",
-            "Home work Task : Microscope and Science worksheet _ Onion Peel Experiment"
+            "Ecosystem_Components__Habitats__Food_Chains_and_Food_Webs."
           ],
           "learningGoals": [
             "Frame a testable research question and an evidence-based hypothesis.",
@@ -583,7 +583,7 @@
           "homeExtension": "Run a fair home investigation comparing how quickly ice melts in two locations; record repeated measurements and graph the results.",
           "questions": [
             "Teach me the most important idea from “Unit-1 What do Scientists do ? SB-2026-27” without looking at your notes.",
-            "For “Functions of Cell Organelles”, give a testable question, hypothesis, variables, fair-test controls, and the evidence you would collect.",
+            "For “Practice Paper”, give a testable question, hypothesis, variables, fair-test controls, and the evidence you would collect.",
             "What mistake might someone make in this topic, and how would you correct it?",
             "Where could you use this learning outside school? Give a specific example."
           ],
@@ -598,17 +598,61 @@
     },
     {
       "subject": "Mathematics",
-      "summary": "This week connected Formative Assessment, Understanding Simple Equations, Models & Representations: Numbers in Our World. Recognize number properties, factors, multiples, and patterns. Represent mathematical thinking with models, symbols, and ordered steps. Check whether an answer is reasonable using estimation or an alternative strategy. Classroom evidence included Formative Assessment and Understanding Simple Equations.",
+      "summary": "This week connected Practice sheet_SA3, Formative Assessment, Models & Representations: Numbers in Our World. Recognize number properties, factors, multiples, and patterns. Represent mathematical thinking with models, symbols, and ordered steps. Check whether an answer is reasonable using estimation or an alternative strategy. Classroom evidence included Practice sheet_SA3 and Formative Assessment.",
       "parentTakeaway": "The student explains why a method works instead of only reciting a rule.",
       "units": [
+        {
+          "name": "Practice sheet_SA3",
+          "summary": "The learning focus was to recognize number properties, factors, multiples, and patterns and to represent mathematical thinking with models, symbols, and ordered steps.",
+          "activities": [
+            "Practice sheet_SA3",
+            "Formative Assessment",
+            "Understanding Simple Equations",
+            "Evaluate the given expressions"
+          ],
+          "learningGoals": [
+            "Recognize number properties, factors, multiples, and patterns.",
+            "Represent mathematical thinking with models, symbols, and ordered steps.",
+            "Check whether an answer is reasonable using estimation or an alternative strategy."
+          ],
+          "evidenceToListenFor": [
+            "The student explains why a method works instead of only reciting a rule.",
+            "The student checks the answer and can represent it in a second way."
+          ],
+          "commonMisconceptions": [
+            "Treating a memorized procedure as proof without checking its meaning.",
+            "A calculator result is automatically reasonable; estimation should be used as a check."
+          ],
+          "parentGuidance": [
+            "Ask 'How do you know?' and 'Can you show it another way?' before confirming an answer.",
+            "Use prices, recipes, or sports statistics so the mathematics has a visible purpose."
+          ],
+          "homeExtension": "Plan a ₹1,000 family snack budget with two discounts, compare offers, and justify the best choice using fractions or percentages.",
+          "questions": [
+            "Teach me the most important idea from “Practice sheet_SA3” without looking at your notes.",
+            "Create and solve a new problem based on “Practice sheet_SA3”. Show every step and explain why each step is valid.",
+            "What mistake might someone make in this topic, and how would you correct it?",
+            "Where could you use this learning outside school? Give a specific example."
+          ],
+          "videos": [
+            {
+              "title": "Math Antics — Factoring",
+              "url": "https://www.youtube.com/watch?v=0NvLtTwnUHs"
+            },
+            {
+              "title": "Math Antics — Fractions and Decimals",
+              "url": "https://www.youtube.com/watch?v=Mst8iZjIpFE"
+            }
+          ]
+        },
         {
           "name": "Formative Assessment",
           "summary": "The learning focus was to recognize number properties, factors, multiples, and patterns and to represent mathematical thinking with models, symbols, and ordered steps.",
           "activities": [
+            "Practice sheet_SA3",
             "Formative Assessment",
             "Understanding Simple Equations",
-            "Evaluate the given expressions",
-            "Substituting values into simple expressions"
+            "Evaluate the given expressions"
           ],
           "learningGoals": [
             "Recognize number properties, factors, multiples, and patterns.",
@@ -630,51 +674,7 @@
           "homeExtension": "Plan a ₹1,000 family snack budget with two discounts, compare offers, and justify the best choice using fractions or percentages.",
           "questions": [
             "Teach me the most important idea from “Formative Assessment” without looking at your notes.",
-            "Create and solve a new problem based on “Formative Assessment”. Show every step and explain why each step is valid.",
-            "What mistake might someone make in this topic, and how would you correct it?",
-            "Where could you use this learning outside school? Give a specific example."
-          ],
-          "videos": [
-            {
-              "title": "Math Antics — Factoring",
-              "url": "https://www.youtube.com/watch?v=0NvLtTwnUHs"
-            },
-            {
-              "title": "Math Antics — Fractions and Decimals",
-              "url": "https://www.youtube.com/watch?v=Mst8iZjIpFE"
-            }
-          ]
-        },
-        {
-          "name": "Understanding Simple Equations",
-          "summary": "The learning focus was to recognize number properties, factors, multiples, and patterns and to represent mathematical thinking with models, symbols, and ordered steps.",
-          "activities": [
-            "Formative Assessment",
-            "Understanding Simple Equations",
-            "Evaluate the given expressions",
-            "Substituting values into simple expressions"
-          ],
-          "learningGoals": [
-            "Recognize number properties, factors, multiples, and patterns.",
-            "Represent mathematical thinking with models, symbols, and ordered steps.",
-            "Check whether an answer is reasonable using estimation or an alternative strategy."
-          ],
-          "evidenceToListenFor": [
-            "The student explains why a method works instead of only reciting a rule.",
-            "The student checks the answer and can represent it in a second way."
-          ],
-          "commonMisconceptions": [
-            "Treating a memorized procedure as proof without checking its meaning.",
-            "A calculator result is automatically reasonable; estimation should be used as a check."
-          ],
-          "parentGuidance": [
-            "Ask 'How do you know?' and 'Can you show it another way?' before confirming an answer.",
-            "Use prices, recipes, or sports statistics so the mathematics has a visible purpose."
-          ],
-          "homeExtension": "Plan a ₹1,000 family snack budget with two discounts, compare offers, and justify the best choice using fractions or percentages.",
-          "questions": [
-            "Teach me the most important idea from “Understanding Simple Equations” without looking at your notes.",
-            "Create and solve a new problem based on “Formative Assessment”. Show every step and explain why each step is valid.",
+            "Create and solve a new problem based on “Practice sheet_SA3”. Show every step and explain why each step is valid.",
             "What mistake might someone make in this topic, and how would you correct it?",
             "Where could you use this learning outside school? Give a specific example."
           ],
@@ -693,10 +693,10 @@
           "name": "Models & Representations: Numbers in Our World",
           "summary": "The learning focus was to recognize number properties, factors, multiples, and patterns and to represent mathematical thinking with models, symbols, and ordered steps.",
           "activities": [
+            "Practice sheet_SA3",
             "Formative Assessment",
             "Understanding Simple Equations",
-            "Evaluate the given expressions",
-            "Substituting values into simple expressions"
+            "Evaluate the given expressions"
           ],
           "learningGoals": [
             "Recognize number properties, factors, multiples, and patterns.",
@@ -718,7 +718,7 @@
           "homeExtension": "Plan a ₹1,000 family snack budget with two discounts, compare offers, and justify the best choice using fractions or percentages.",
           "questions": [
             "Teach me the most important idea from “Models & Representations: Numbers in Our World” without looking at your notes.",
-            "Create and solve a new problem based on “Formative Assessment”. Show every step and explain why each step is valid.",
+            "Create and solve a new problem based on “Practice sheet_SA3”. Show every step and explain why each step is valid.",
             "What mistake might someone make in this topic, and how would you correct it?",
             "Where could you use this learning outside school? Give a specific example."
           ],
