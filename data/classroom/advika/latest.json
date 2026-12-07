@@ -1,10 +1,28 @@
 {
   "studentName": "Advika Lakshmi",
-  "syncedAt": "2026-12-07T10:04:39.330Z",
+  "syncedAt": "2026-12-07T17:27:51.550Z",
   "sourceUrl": "https://thegaudium.managebac.com/student/home",
   "status": "ok",
   "error": "",
   "notifications": [
+    {
+      "title": "SA-3 QP",
+      "detail": "Sabitha Karunam has posted the following discussion in IB MYP Mathematics (MYP Year 1) C:\n\nDear Students, Please find the SA-3 QP\nMYP_1_Math_SA_3_QP__Dec_2026__.docx.pdf341.35 KB\n\nClick here to view the full discussion thread.",
+      "url": "https://thegaudium.managebac.com/student/notifications/1439700665",
+      "createdAt": "2026-12-07T10:33:51.550Z",
+      "sender": "Sabitha Karunam",
+      "origin": "IB MYP Mathematics (MYP Year 1) C",
+      "attachments": [
+        {
+          "name": "MYP_1_Math_SA_3_QP__Dec_2026__.docx.pdf",
+          "url": "https://raw.githubusercontent.com/skoolng/schoolwork/main/data/classroom/advika/assets/904b8f19c52e10b01c64-MYP_1_Math_SA_3_QP__Dec_2026__.docx.pdf",
+          "sourceUrl": "https://thegaudium.managebac.com/attachments/eyJfcmFpbHMiOnsiZGF0YSI6ImdpZDovL21hbmFnZWJhYy9Bc3NldC8xOTkwMTI2NTk_ZXhwaXJlc19pbiIsInB1ciI6ImF0dGFjaG1lbnRfZW1iZWQifX0=--d0f05f097488e9cb6899ee88ebd438ff582e00e7"
+        }
+      ],
+      "channel": "managebac",
+      "externalId": "1439700665",
+      "mappedAt": "2026-12-07T17:27:51.550Z"
+    },
     {
       "title": "Revision Task 2",
       "detail": "Vaishali Rajasekaran has posted the following discussion in IB MYP Individuals and Societies (MYP Year 1) C:\n\nRewriting_the_Indus_Valley_Timeline.pdf77.21 KB\nMain_parts_of_a_News_Report.pdf67.59 KB\n\nClick here to view the full discussion thread.",
@@ -7174,9 +7192,25 @@
     {
       "name": "Mathematics (MYP Year 1) C",
       "url": "https://thegaudium.managebac.com/student/classes/12992681",
-      "latestActivity": "December 01, 2026 SA-3 practice sheets Sabitha Karunam added a message on Dec 1, 2026 at 2:33 PM November 27, 2026 SA-3 Mock paper Sabitha Karunam added a message on Nov 27, 2026 at 2:58 PM November 25, 2026 Generalise the rule Sabitha Karunam added a message on Nov 25, 2026 at 2:37 PM November 23,...",
+      "latestActivity": "Today SA-3 QP Sabitha Karunam added a message on Dec 7, 2026 at 4:03 PM New December 01, 2026 SA-3 practice sheets Sabitha Karunam added a message on Dec 1, 2026 at 2:33 PM November 27, 2026 SA-3 Mock paper Sabitha Karunam added a message on Nov 27, 2026 at 2:58 PM November 25, 2026 Generalise the...",
       "stream": [],
       "discussions": [
+        {
+          "title": "SA-3 QP",
+          "detail": "Dear Students, Please find the SA-3 QP\n\n2 Comments\n\n- Last comment on\nMonday, Dec 7, 2026 at 8:15 PM\n\n- Open Discussion",
+          "dateText": "Monday, Dec 7, 2026 at 4:03 PM",
+          "url": "https://thegaudium.managebac.com/student/classes/12992681/discussions/29463044",
+          "attachments": [
+            {
+              "name": "MYP_1_Math_SA_3_QP__Dec_2026__.docx.pdf",
+              "url": "https://raw.githubusercontent.com/skoolng/schoolwork/main/data/classroom/advika/assets/1e9011874a31fef86b94-MYP_1_Math_SA_3_QP__Dec_2026__.docx.pdf",
+              "sourceUrl": "https://thegaudium.managebac.com/attachments/eyJfcmFpbHMiOnsiZGF0YSI6ImdpZDovL21hbmFnZWJhYy9Bc3NldC8xOTkwMTI2NTk_ZXhwaXJlc19pbiIsInB1ciI6ImRlZmF1bHQifX0=--698d713c2f800a7faff3dfdc5e7f61fbcf0f2583",
+              "mappedAt": "2026-12-07T17:27:51.550Z"
+            }
+          ],
+          "images": [],
+          "mappedAt": "2026-12-07T17:27:51.550Z"
+        },
         {
           "title": "SA-3 practice sheets",
           "detail": "Dear Students, practice the worksheet.",
@@ -9935,6 +9969,26 @@
       "images": [],
       "source": "discussion",
       "mappedAt": "2026-07-19T10:07:56.106Z"
+    },
+    {
+      "title": "SA-3 QP",
+      "className": "Mathematics (MYP Year 1) C",
+      "dueText": "",
+      "status": "Shared in Discussion",
+      "unit": "Class discussion",
+      "description": "Dear Students, Please find the SA-3 QP\n\n2 Comments\n\n- Last comment on\nMonday, Dec 7, 2026 at 8:15 PM\n\n- Open Discussion",
+      "url": "https://thegaudium.managebac.com/student/classes/12992681/discussions/29463044",
+      "attachments": [
+        {
+          "name": "MYP_1_Math_SA_3_QP__Dec_2026__.docx.pdf",
+          "url": "https://raw.githubusercontent.com/skoolng/schoolwork/main/data/classroom/advika/assets/1e9011874a31fef86b94-MYP_1_Math_SA_3_QP__Dec_2026__.docx.pdf",
+          "sourceUrl": "https://thegaudium.managebac.com/attachments/eyJfcmFpbHMiOnsiZGF0YSI6ImdpZDovL21hbmFnZWJhYy9Bc3NldC8xOTkwMTI2NTk_ZXhwaXJlc19pbiIsInB1ciI6ImRlZmF1bHQifX0=--698d713c2f800a7faff3dfdc5e7f61fbcf0f2583",
+          "mappedAt": "2026-12-07T17:27:51.550Z"
+        }
+      ],
+      "images": [],
+      "source": "discussion",
+      "mappedAt": "2026-12-07T17:27:51.550Z"
     },
     {
       "title": "SA-3 practice sheets",
