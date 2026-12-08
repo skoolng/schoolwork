@@ -1,10 +1,28 @@
 {
   "studentName": "Advika Lakshmi",
-  "syncedAt": "2026-12-08T00:13:33.639Z",
+  "syncedAt": "2026-12-08T11:59:59.739Z",
   "sourceUrl": "https://thegaudium.managebac.com/student/home",
   "status": "ok",
   "error": "",
   "notifications": [
+    {
+      "title": "Research and Reflect",
+      "detail": "Sreelakshmi Buddharaju has posted the following discussion in IB MYP Sciences (MYP Year 1) C:\n\nPlastic_pollution_-Ocean_ecosystem.docx8 KB\n\nClick here to view the full discussion thread.",
+      "url": "https://thegaudium.managebac.com/student/notifications/1440621855",
+      "createdAt": "2026-12-08T09:21:00.245Z",
+      "sender": "Sreelakshmi Buddharaju",
+      "origin": "IB MYP Sciences (MYP Year 1) C",
+      "attachments": [
+        {
+          "name": "Plastic_pollution_-Ocean_ecosystem.docx",
+          "url": "https://raw.githubusercontent.com/skoolng/schoolwork/main/data/classroom/advika/assets/07de68e9d68993cf39ba-Plastic_pollution_-Ocean_ecosystem.docx",
+          "sourceUrl": "https://thegaudium.managebac.com/attachments/eyJfcmFpbHMiOnsiZGF0YSI6ImdpZDovL21hbmFnZWJhYy9Bc3NldC8xOTkxMDM0NTE_ZXhwaXJlc19pbiIsInB1ciI6ImF0dGFjaG1lbnRfZW1iZWQifX0=--282aa4243f15563383c744fa7fb6eceb6913ef81"
+        }
+      ],
+      "channel": "managebac",
+      "externalId": "1440621855",
+      "mappedAt": "2026-12-08T11:59:59.739Z"
+    },
     {
       "title": "SA-3 QP",
       "detail": "Sabitha Karunam has posted the following discussion in IB MYP Mathematics (MYP Year 1) C:\n\nDear Students, Please find the SA-3 QP\nMYP_1_Math_SA_3_QP__Dec_2026__.docx.pdf341.35 KB\n\nClick here to view the full discussion thread.",
@@ -6122,9 +6140,25 @@
     {
       "name": "Sciences (MYP Year 1) C",
       "url": "https://thegaudium.managebac.com/student/classes/12991873",
-      "latestActivity": "November 30, 2026 FA on Cri A-QP and Ans Key Sreelakshmi Buddharaju added a message on Nov 30, 2026 at 1:29 PM November 24, 2026 Cell Organelles Sreelakshmi Buddharaju added a message on Nov 24, 2026 at 1:39 PM November 19, 2026 Formative Assessment – Criterion B: Investigation of Human Cheek Cells...",
+      "latestActivity": "Today Research and Reflect Sreelakshmi Buddharaju added a message on Dec 8, 2026 at 2:50 PM New November 30, 2026 FA on Cri A-QP and Ans Key Sreelakshmi Buddharaju added a message on Nov 30, 2026 at 1:29 PM November 24, 2026 Cell Organelles Sreelakshmi Buddharaju added a message on Nov 24, 2026 at...",
       "stream": [],
       "discussions": [
+        {
+          "title": "Research and Reflect",
+          "detail": "",
+          "dateText": "Tuesday, Dec 8, 2026 at 2:50 PM",
+          "url": "https://thegaudium.managebac.com/student/classes/12991873/discussions/29469683",
+          "attachments": [
+            {
+              "name": "Plastic_pollution_-Ocean_ecosystem.docx",
+              "url": "https://raw.githubusercontent.com/skoolng/schoolwork/main/data/classroom/advika/assets/23158d86f369e7813c74-Plastic_pollution_-Ocean_ecosystem.docx",
+              "sourceUrl": "https://thegaudium.managebac.com/attachments/eyJfcmFpbHMiOnsiZGF0YSI6ImdpZDovL21hbmFnZWJhYy9Bc3NldC8xOTkxMDM0NTE_ZXhwaXJlc19pbiIsInB1ciI6ImRlZmF1bHQifX0=--2c4bd38f028987a4beabac3a256189e4296f591f",
+              "mappedAt": "2026-12-08T11:59:59.739Z"
+            }
+          ],
+          "images": [],
+          "mappedAt": "2026-12-08T11:59:59.739Z"
+        },
         {
           "title": "FA on Cri A-QP and Ans Key",
           "detail": "",
@@ -7192,7 +7226,7 @@
     {
       "name": "Mathematics (MYP Year 1) C",
       "url": "https://thegaudium.managebac.com/student/classes/12992681",
-      "latestActivity": "Yesterday SA-3 QP Sabitha Karunam added a message on Dec 7, 2026 at 4:03 PM New December 01, 2026 SA-3 practice sheets Sabitha Karunam added a message on Dec 1, 2026 at 2:33 PM November 27, 2026 SA-3 Mock paper Sabitha Karunam added a message on Nov 27, 2026 at 2:58 PM November 25, 2026 Generalise...",
+      "latestActivity": "Yesterday SA-3 QP Sabitha Karunam added a message on Dec 7, 2026 at 4:03 PM December 01, 2026 SA-3 practice sheets Sabitha Karunam added a message on Dec 1, 2026 at 2:33 PM November 27, 2026 SA-3 Mock paper Sabitha Karunam added a message on Nov 27, 2026 at 2:58 PM November 25, 2026 Generalise the...",
       "stream": [],
       "discussions": [
         {
