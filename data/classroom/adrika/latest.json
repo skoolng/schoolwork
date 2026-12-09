@@ -1,10 +1,28 @@
 {
   "studentName": "Adrika Lakshmi Saragadam",
-  "syncedAt": "2026-12-08T22:11:52.069Z",
+  "syncedAt": "2026-12-09T13:04:06.053Z",
   "sourceUrl": "https://thegaudium.managebac.com/student/home",
   "status": "ok",
   "error": "",
   "notifications": [
+    {
+      "title": "TWC - Time Slots",
+      "detail": "Salma K has posted the following discussion in IB Middle Years Class of 2031: MYP1E (MYP Year 1):\n\nMYP_1E_TWC_Slots.png55.13 KBDear Students,\n\nTWC is scheduled for Saturday, 12th December, at school. Please check your allotted time slots and arrive accordingly.\n\nThank you.\n\nClick here to view the full discussion thread.",
+      "url": "https://thegaudium.managebac.com/student/notifications/1441558204",
+      "createdAt": "2026-12-09T09:52:23.166Z",
+      "sender": "Salma K",
+      "origin": "IB Middle Years Class of 2031: MYP1E (MYP Year 1)",
+      "attachments": [
+        {
+          "name": "MYP_1E_TWC_Slots.png",
+          "url": "https://raw.githubusercontent.com/skoolng/schoolwork/main/data/classroom/adrika/assets/42be70d432599ee59f47-MYP_1E_TWC_Slots.png",
+          "sourceUrl": "https://thegaudium.managebac.com/attachments/eyJfcmFpbHMiOnsiZGF0YSI6ImdpZDovL21hbmFnZWJhYy9Bc3NldC8xOTkxOTY4NDc_ZXhwaXJlc19pbiIsInB1ciI6ImF0dGFjaG1lbnRfZW1iZWQifX0=--ea694411cf18552cc1899c32910c2f30b68f943f"
+        }
+      ],
+      "channel": "managebac",
+      "externalId": "1441558204",
+      "mappedAt": "2026-12-09T13:04:06.053Z"
+    },
     {
       "title": "Financial Literacy - Plan a Budget",
       "detail": "Sultana Arjuman has posted the following discussion in IB MYP Mathematics (MYP Year 1) E:\n\nMYP_1_FINANCE_LITERACY_Plan_a_Budget.pdf74.7 KB\n\nClick here to view the full discussion thread.",
@@ -4921,7 +4939,7 @@
           "title": "IBMYP_Language___literature_guide__1_.pdf",
           "detail": "Madhavi Vinod\nJune 10, 2026\n\nENGLISH LANGUAGE AND LITERATURE GUIDE\nIBMYP Language & literature guide (1).pdf\n\nFile\n\n0\n\nComments0",
           "dateText": "June 10",
-          "url": "https://cdn.ca.managebac.com/uploads/asset/file/190241026/IBMYP_Language___literature_guide__1_.pdf?Expires=1796775082&Signature=dNPfKiMI2OyzY8TGMSor3vUVtow554nPO8Mup3LO3V4T8YQ9yxdYzVZ34uJA65ED8kmWBm~YFY14Uyrue3HFcuhvU4zh41zTNYkJlanw0lWRm6DHCCM-Zxsk-1Qgfkxu5e61a5tBWm3KdqgYA22oGWh5lq5F78gmB4HFszeeNPEf2V0X3fOAN1J9ZFUY9fRwOA9~Ago85e5H2wgOE~c4yuxPl0YkqZ4bgFHcct5Ra0TJfaFk5C~8akJ2opGbqolMPFN74LPN~CCocQYoq03P9qkyzwNVduqgxdrqXzbE5vveEfarheuSzAXU8IGte3mLIHKf8L15gKADvMOUr8VLeQ__&Key-Pair-Id=K2RK6WSQIEDQ9F",
+          "url": "https://cdn.ca.managebac.com/uploads/asset/file/190241026/IBMYP_Language___literature_guide__1_.pdf?Expires=1796828607&Signature=dcwc2um~7resDYDjvK1A6zaZLScOzqoKc9Hk4fkI0X~8RoCExEAmfM5ffLW5aJRlEnhB2Yla0xtaSZvzzn4QYK~GbSOopoYA71s1BmdSGPezaKp5NaaTk9xmxItYYAF3bC0d6~ffyiFOgVBaduGLJiRNrrREazjcSUgw~-RyVN80uxyKjSK0yOAuhUld3VxtLl646Zvcn~kzDd1iNSDkKUI2iCTIE-I3puhQs8Z05kLGG-B0T9g-e5KJdT~Mys4tOH1gQ~vpdJ5OKBBy00PIDTNnp0Za4CmpReeDJYb-UTR0RGpiqu~NxpPfJ5IN3isyU8XImwy72Oo2vNjH3Td7oQ__&Key-Pair-Id=K2RK6WSQIEDQ9F",
           "attachments": [
             {
               "name": "Export",
@@ -4932,7 +4950,7 @@
             {
               "name": "IBMYP_Language___literature_guide__1_.pdf",
               "url": "https://raw.githubusercontent.com/skoolng/schoolwork/main/data/classroom/adrika/assets/083833e9cc2c2dc6fdd0-IBMYP_Language___literature_guide__1_.pdf",
-              "sourceUrl": "https://cdn.ca.managebac.com/uploads/asset/file/190241026/IBMYP_Language___literature_guide__1_.pdf?Expires=1796775082&Signature=dNPfKiMI2OyzY8TGMSor3vUVtow554nPO8Mup3LO3V4T8YQ9yxdYzVZ34uJA65ED8kmWBm~YFY14Uyrue3HFcuhvU4zh41zTNYkJlanw0lWRm6DHCCM-Zxsk-1Qgfkxu5e61a5tBWm3KdqgYA22oGWh5lq5F78gmB4HFszeeNPEf2V0X3fOAN1J9ZFUY9fRwOA9~Ago85e5H2wgOE~c4yuxPl0YkqZ4bgFHcct5Ra0TJfaFk5C~8akJ2opGbqolMPFN74LPN~CCocQYoq03P9qkyzwNVduqgxdrqXzbE5vveEfarheuSzAXU8IGte3mLIHKf8L15gKADvMOUr8VLeQ__&Key-Pair-Id=K2RK6WSQIEDQ9F",
+              "sourceUrl": "https://cdn.ca.managebac.com/uploads/asset/file/190241026/IBMYP_Language___literature_guide__1_.pdf?Expires=1796828607&Signature=dcwc2um~7resDYDjvK1A6zaZLScOzqoKc9Hk4fkI0X~8RoCExEAmfM5ffLW5aJRlEnhB2Yla0xtaSZvzzn4QYK~GbSOopoYA71s1BmdSGPezaKp5NaaTk9xmxItYYAF3bC0d6~ffyiFOgVBaduGLJiRNrrREazjcSUgw~-RyVN80uxyKjSK0yOAuhUld3VxtLl646Zvcn~kzDd1iNSDkKUI2iCTIE-I3puhQs8Z05kLGG-B0T9g-e5KJdT~Mys4tOH1gQ~vpdJ5OKBBy00PIDTNnp0Za4CmpReeDJYb-UTR0RGpiqu~NxpPfJ5IN3isyU8XImwy72Oo2vNjH3Td7oQ__&Key-Pair-Id=K2RK6WSQIEDQ9F",
               "mappedAt": "2026-07-27T09:55:18.161Z"
             }
           ],
@@ -6250,13 +6268,13 @@
         {
           "name": "Reference_material_MYP1.pdf",
           "url": "https://raw.githubusercontent.com/skoolng/schoolwork/main/data/classroom/adrika/assets/31077622955c99d8fbbe-Reference_material_MYP1.pdf",
-          "sourceUrl": "https://cdn.ca.managebac.com/uploads/asset/file/198199069/Reference_material_MYP1.pdf?Expires=1796775087&Signature=BCv8MKTEvZQcX8iDq7xn-cCbpSRISP2h~jvHpt1Dp8~mpxPdjLSEjRR1jv889i91GQYJjVvhEoyo~p5ELOG2lrXYFygAeCm7I3I7Vgygbg39YxI7GJlNxA2bq0clrgw1udx7-JupkMkTlXOfZ8bUq08wf8O2sTJwAXF~N8y7pn9CGLIxzjuiVYM55M3HZstvVERkjav7T-DNXCVXU4I~LMUhhfk96q4J3WcecZxaOWKLV2WD4~U-KrN2vfsiiJ0YahjNYtEUyK~e-GelMdaz5yVAypX6cTKr~Zi0bQDpUtFsds5qzfNM3MK8gnB-gK5E-qiGhE8baje-Dcjr-swRmQ__&Key-Pair-Id=K2RK6WSQIEDQ9F",
+          "sourceUrl": "https://cdn.ca.managebac.com/uploads/asset/file/198199069/Reference_material_MYP1.pdf?Expires=1796828615&Signature=GWUKWGc7qyiTX7D5y9lxBLVcULNO0kr0FKuHZPBJUGWEINAxEHtkJJsRzX-qOz~cOhE9RJywfpWEVuqBDmQGBTPHew9r~JI9iGpOEMo2N1PUom4oV4YOP3u0oK9Btpg6cBJYWMksZhilsBLvmzgowPTUWobdKw4aOU8jj~kkpvfUqzR~dhItW57cDvVMaC8yIK5PRdJHTqistqtR24HjpdQklSXvO5sFnPnJ4aOAb29Kd1bEbgNV2nwvdvjyvdaEf5P9seSaB8mE-gFrS-Qghhatih16amnJ~zXsHEEbrmP7U-K9GIgCk2C4V9nKiAA9Vc-t25qhN4IYCj4H2UkUvA__&Key-Pair-Id=K2RK6WSQIEDQ9F",
           "mappedAt": "2026-11-26T09:45:40.761Z"
         },
         {
           "name": "Civilization_MYP1.pdf",
           "url": "https://raw.githubusercontent.com/skoolng/schoolwork/main/data/classroom/adrika/assets/a8b783a7b5d812f4ec39-Civilization_MYP1.pdf",
-          "sourceUrl": "https://cdn.ca.managebac.com/uploads/asset/file/197580562/Civilization_MYP1.pdf?Expires=1796775087&Signature=TyolPgnradGhr8BJc4tKacHt7UivaY1tPO99fw~4TiRXztt5HluKNqC6rCjzLSEwzvZcCWY9xBWHbhjmnb9iVfF36baih5dTjxj0~f9wLuM~SjXRxgLDb~4t1Q~g4iLrqW7Q4CFcXtkr67ykC8~Og4RwC9YMLjmz2eO5KMt6YwaM2b7d7dj0eCy--ORvxhlxSzEAXRBwrvKpS1YhcuvCmPFulmfqD2cCNhQCckm6qNh0QQS7zdKiW0f81w6tbwYV1hpcN-eNyVIx330tZMyj17rm4aU1sJ9y0ydP52A7twnCBvgmuVHm-UNWo6NvulAWHWG5aUUO-laJEWRe1i1maA__&Key-Pair-Id=K2RK6WSQIEDQ9F",
+          "sourceUrl": "https://cdn.ca.managebac.com/uploads/asset/file/197580562/Civilization_MYP1.pdf?Expires=1796828615&Signature=AFDpmmov2dRdl12pxE2uu4knLdR8ati-~l~~HaF6ut2CVamGXuVx0QM6RhKOHzLE2l2kA8wabr69Vsrf5YoFDYPP7WhxWlycham85WP4wuZCPpUW9L86hhgD2dyZf82PfCnUIvPyZzbndaI2UgEx1x01azylPofh~D54ovRMgt2SPO4EQ6cs6xQY0uMqBiHfHi6eyb24uxUdpIlnoOcHb2SKtNDvfH~BHqCT1akHuTDKuh8d~kBtwrAlLdV-HN7EnEqybAeg3qxmlzcrs9JC1TbsSAGE7wd4AAqPJ5FvvxQdTcNrVZGG4hlDc-etkGB0GYu1o3qcuysP7bsQyn6Hsw__&Key-Pair-Id=K2RK6WSQIEDQ9F",
           "mappedAt": "2026-11-18T14:30:19.074Z"
         },
         {
