@@ -1,10 +1,28 @@
 {
   "studentName": "Advika Lakshmi",
-  "syncedAt": "2026-12-10T01:13:32.521Z",
+  "syncedAt": "2026-12-10T15:33:44.924Z",
   "sourceUrl": "https://thegaudium.managebac.com/student/home",
   "status": "ok",
   "error": "",
   "notifications": [
+    {
+      "title": "Unit 3_SA 3_Oral assessment_11/12/26, Friday",
+      "detail": "Santosh Kumar has posted the following discussion in IB MYP French (i) Phases 1, 2 (MYP Year 1):\n\nDear all,\nKindly note that the Unit 3_SA 3_Oral assessment will be conducted on 11/12/26, Friday during class hour. Find the stimulus (images) below prepare and be in the class on time.\n\nMYP_1__Unit_3_SA_Visual.docx1.46 MB\n\nClick here to view the full discussion thread.",
+      "url": "https://thegaudium.managebac.com/student/notifications/1442570513",
+      "createdAt": "2026-12-10T10:48:59.955Z",
+      "sender": "Santosh Kumar",
+      "origin": "IB MYP French (i) Phases 1, 2 (MYP Year 1)",
+      "attachments": [
+        {
+          "name": "MYP_1__Unit_3_SA_Visual.docx",
+          "url": "https://raw.githubusercontent.com/skoolng/schoolwork/main/data/classroom/advika/assets/7925993e3e577d3a225e-MYP_1__Unit_3_SA_Visual.docx",
+          "sourceUrl": "https://thegaudium.managebac.com/attachments/eyJfcmFpbHMiOnsiZGF0YSI6ImdpZDovL21hbmFnZWJhYy9Bc3NldC8xOTkyOTI2MzE_ZXhwaXJlc19pbiIsInB1ciI6ImF0dGFjaG1lbnRfZW1iZWQifX0=--126bda8dacb8971e8916ec733fa20960ac6a2287"
+        }
+      ],
+      "channel": "managebac",
+      "externalId": "1442570513",
+      "mappedAt": "2026-12-10T15:33:44.924Z"
+    },
     {
       "title": "Research and Reflect",
       "detail": "Sreelakshmi Buddharaju has posted the following discussion in IB MYP Sciences (MYP Year 1) C:\n\nPlastic_pollution_-Ocean_ecosystem.docx8 KB\n\nClick here to view the full discussion thread.",
@@ -5256,9 +5274,26 @@
     {
       "name": "French (i) Phases 1, 2 (MYP Year 1)",
       "url": "https://thegaudium.managebac.com/student/classes/12989610",
-      "latestActivity": "November 26, 2026 Mes_vacances_prochaines.pptx Deepti Rokade added a file on Nov 26, 2026 at 11:02 AM Mon_week-end.pptx Deepti Rokade added a file on Nov 26, 2026 at 11:02 AM November 19, 2026 Formative Assessment Event Monday — 1h: 1:10 PM - 2:10 PM Deepti Rokade updated an event on Nov 19, 2026 a...",
+      "latestActivity": "Today Unit 3_SA 3_Oral assessment_11/12/26, Friday Santosh Kumar updated a message on Dec 10, 2026 at 4:19 PM New November 26, 2026 Mes_vacances_prochaines.pptx Deepti Rokade added a file on Nov 26, 2026 at 11:02 AM Mon_week-end.pptx Deepti Rokade added a file on Nov 26, 2026 at 11:02 AM November 1...",
       "stream": [],
-      "discussions": [],
+      "discussions": [
+        {
+          "title": "Unit 3_SA 3_Oral assessment_11/12/26, Friday",
+          "detail": "Dear all,\nKindly note that the Unit 3_SA 3_Oral assessment will be conducted on 11/12/26, Friday during class hour. Find the stimulus (images) below, prepare and be in the class on time.",
+          "dateText": "Thursday, Dec 10, 2026 at 4:18 PM",
+          "url": "https://thegaudium.managebac.com/student/classes/12989610/discussions/29484123",
+          "attachments": [
+            {
+              "name": "MYP_1__Unit_3_SA_Visual.docx",
+              "url": "https://raw.githubusercontent.com/skoolng/schoolwork/main/data/classroom/advika/assets/f6578e36345b184eeac1-MYP_1__Unit_3_SA_Visual.docx",
+              "sourceUrl": "https://thegaudium.managebac.com/attachments/eyJfcmFpbHMiOnsiZGF0YSI6ImdpZDovL21hbmFnZWJhYy9Bc3NldC8xOTkyOTI2MzE_ZXhwaXJlc19pbiIsInB1ciI6ImRlZmF1bHQifX0=--192d8daabe4ef14d9699b4b362fe0e77575d52df",
+              "mappedAt": "2026-12-10T15:33:44.924Z"
+            }
+          ],
+          "images": [],
+          "mappedAt": "2026-12-10T15:33:44.924Z"
+        }
+      ],
       "units": [
         {
           "title": "Unit 1: Me and Myself",
@@ -9455,6 +9490,26 @@
       "images": [],
       "source": "task",
       "mappedAt": "2026-09-10T06:09:43.999Z"
+    },
+    {
+      "title": "Unit 3_SA 3_Oral assessment_11/12/26, Friday",
+      "className": "French (i) Phases 1, 2 (MYP Year 1)",
+      "dueText": "",
+      "status": "Shared in Discussion",
+      "unit": "Class discussion",
+      "description": "Dear all,\nKindly note that the Unit 3_SA 3_Oral assessment will be conducted on 11/12/26, Friday during class hour. Find the stimulus (images) below, prepare and be in the class on time.",
+      "url": "https://thegaudium.managebac.com/student/classes/12989610/discussions/29484123",
+      "attachments": [
+        {
+          "name": "MYP_1__Unit_3_SA_Visual.docx",
+          "url": "https://raw.githubusercontent.com/skoolng/schoolwork/main/data/classroom/advika/assets/f6578e36345b184eeac1-MYP_1__Unit_3_SA_Visual.docx",
+          "sourceUrl": "https://thegaudium.managebac.com/attachments/eyJfcmFpbHMiOnsiZGF0YSI6ImdpZDovL21hbmFnZWJhYy9Bc3NldC8xOTkyOTI2MzE_ZXhwaXJlc19pbiIsInB1ciI6ImRlZmF1bHQifX0=--192d8daabe4ef14d9699b4b362fe0e77575d52df",
+          "mappedAt": "2026-12-10T15:33:44.924Z"
+        }
+      ],
+      "images": [],
+      "source": "discussion",
+      "mappedAt": "2026-12-10T15:33:44.924Z"
     },
     {
       "title": "Revision Task 2",
