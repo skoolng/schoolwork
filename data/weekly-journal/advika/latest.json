@@ -1,10 +1,10 @@
 {
   "studentKey": "advika",
   "studentName": "Advika Lakshmi",
-  "weekKey": "2026-11-30_2026-12-06",
-  "weekStart": "2026-11-30",
-  "weekEnd": "2026-12-06",
-  "generatedAt": "2026-12-04T19:48:51.718Z",
+  "weekKey": "2026-12-07_2026-12-13",
+  "weekStart": "2026-12-07",
+  "weekEnd": "2026-12-13",
+  "generatedAt": "2026-12-12T04:23:13.302Z",
   "overallSummary": "Advika's learning this week moved across 11 subjects, with a strong emphasis on explaining ideas, applying them in a new situation, and reflecting on how work could improve. The most useful parent role is to ask for evidence and reasoning—not to reteach every lesson or supply the answer.",
   "parentOverview": "ManageBac shows the learning opportunities and work recorded for the week; it does not by itself prove mastery. Use this guide to listen for what Advika can explain independently, notice where prompts are needed, and agree on one small next step. A confident explanation, a relevant example, and the ability to correct a mistake are stronger signs of understanding than task completion alone.",
   "strengths": [
@@ -287,14 +287,15 @@
     },
     {
       "subject": "French (i) Phases 1, 2",
-      "summary": "This week connected La maison, Unit 1: Me and Myself. Introduce self, family, and friends using accurate core vocabulary. Build complete sentences with appropriate pronouns, verbs, and simple descriptions. Listen and respond without relying entirely on written prompts. Classroom evidence included Formative Assessment II.",
+      "summary": "This week connected La maison, Unit 1: Me and Myself. Introduce self, family, and friends using accurate core vocabulary. Build complete sentences with appropriate pronouns, verbs, and simple descriptions. Listen and respond without relying entirely on written prompts. Classroom evidence included Formative Assessment II and Unit 3_SA 3_Oral assessment_11/12/26, Friday.",
       "parentTakeaway": "The student can speak for 30–60 seconds with understandable pronunciation.",
       "units": [
         {
           "name": "La maison",
           "summary": "The learning focus was to introduce self, family, and friends using accurate core vocabulary and to build complete sentences with appropriate pronouns, verbs, and simple descriptions.",
           "activities": [
-            "Formative Assessment II"
+            "Formative Assessment II",
+            "Unit 3_SA 3_Oral assessment_11/12/26, Friday"
           ],
           "learningGoals": [
             "Introduce self, family, and friends using accurate core vocabulary.",
@@ -330,7 +331,9 @@
         {
           "name": "Unit 1: Me and Myself",
           "summary": "The learning focus was to introduce self, family, and friends using accurate core vocabulary and to build complete sentences with appropriate pronouns, verbs, and simple descriptions.",
-          "activities": [],
+          "activities": [
+            "Unit 3_SA 3_Oral assessment_11/12/26, Friday"
+          ],
           "learningGoals": [
             "Introduce self, family, and friends using accurate core vocabulary.",
             "Build complete sentences with appropriate pronouns, verbs, and simple descriptions.",
@@ -366,7 +369,7 @@
     },
     {
       "subject": "Individuals & Societies",
-      "summary": "This week connected Settlements: Where Do We Live?, What does it Mean to be a Global Citizen?. Explain how rights, responsibilities, interdependence, and informed action shape global citizenship. Consider an issue from more than one stakeholder's perspective. Use evidence to propose a realistic action at local and global scales. Classroom evidence included Summative Assessment (Unit II) and Revision Task 2.",
+      "summary": "This week connected Settlements: Where Do We Live?, What does it Mean to be a Global Citizen?. Explain how rights, responsibilities, interdependence, and informed action shape global citizenship. Consider an issue from more than one stakeholder's perspective. Use evidence to propose a realistic action at local and global scales. Classroom evidence included Summative Assessment (Unit II) and TWC Time slot (12th December).",
       "parentTakeaway": "The student names who is affected and distinguishes an opinion from supporting evidence.",
       "units": [
         {
@@ -374,9 +377,9 @@
           "summary": "The learning focus was to explain how rights, responsibilities, interdependence, and informed action shape global citizenship and to consider an issue from more than one stakeholder's perspective.",
           "activities": [
             "Summative Assessment (Unit II)",
+            "TWC Time slot (12th December)",
             "Revision Task 2",
-            "Revision Task 1",
-            "Digging into the Past-Methods for investigating the past"
+            "Revision Task 1"
           ],
           "learningGoals": [
             "Explain how rights, responsibilities, interdependence, and informed action shape global citizenship.",
@@ -419,8 +422,8 @@
           "activities": [
             "Pre-Assessment Task",
             "Homework",
-            "Revision Task 2",
-            "Revision Task 1"
+            "TWC Time slot (12th December)",
+            "Revision Task 2"
           ],
           "learningGoals": [
             "Explain how rights, responsibilities, interdependence, and informed action shape global citizenship.",
@@ -461,17 +464,57 @@
     },
     {
       "subject": "Sciences",
-      "summary": "This week connected FA on Cri A-QP and Ans Key, Cell Organelles, Unit-1 What do Scientists do ? SB-2026-27. Frame a testable research question and an evidence-based hypothesis. Identify independent, dependent, and controlled variables for a fair investigation. Present data clearly, interpret patterns, draw a supported conclusion, and suggest improvements. Classroom evidence included FA on Cri A-QP and Ans Key and Cell Organelles.",
+      "summary": "This week connected Research and Reflect, FA on Cri A-QP and Ans Key, Unit-1 What do Scientists do ? SB-2026-27. Frame a testable research question and an evidence-based hypothesis. Identify independent, dependent, and controlled variables for a fair investigation. Present data clearly, interpret patterns, draw a supported conclusion, and suggest improvements. Classroom evidence included Research and Reflect and FA on Cri A-QP and Ans Key.",
       "parentTakeaway": "The student explains what is changed, what is measured, and what must stay the same.",
       "units": [
+        {
+          "name": "Research and Reflect",
+          "summary": "The learning focus was to frame a testable research question and an evidence-based hypothesis and to identify independent, dependent, and controlled variables for a fair investigation.",
+          "activities": [
+            "Research and Reflect",
+            "FA on Cri A-QP and Ans Key",
+            "Cell Organelles",
+            "Formative Assessment – Criterion B: Investigation of Human Cheek Cells"
+          ],
+          "learningGoals": [
+            "Frame a testable research question and an evidence-based hypothesis.",
+            "Identify independent, dependent, and controlled variables for a fair investigation.",
+            "Present data clearly, interpret patterns, draw a supported conclusion, and suggest improvements."
+          ],
+          "evidenceToListenFor": [
+            "The student explains what is changed, what is measured, and what must stay the same.",
+            "A conclusion refers to actual data rather than simply saying the hypothesis was correct."
+          ],
+          "commonMisconceptions": [
+            "A hypothesis is a guess with no reason; it should make a justified prediction.",
+            "One successful result proves a claim; repeated measurements and method quality affect confidence."
+          ],
+          "parentGuidance": [
+            "Use everyday scenarios and ask the student to identify variables before discussing answers.",
+            "Praise a well-explained limitation or improvement, not only a 'correct' result."
+          ],
+          "homeExtension": "Run a fair home investigation comparing how quickly ice melts in two locations; record repeated measurements and graph the results.",
+          "questions": [
+            "Teach me the most important idea from “Research and Reflect” without looking at your notes.",
+            "For “Research and Reflect”, give a testable question, hypothesis, variables, fair-test controls, and the evidence you would collect.",
+            "What mistake might someone make in this topic, and how would you correct it?",
+            "Where could you use this learning outside school? Give a specific example."
+          ],
+          "videos": [
+            {
+              "title": "Scientific Method for Kids — Learn Bright",
+              "url": "https://www.youtube.com/watch?v=qQBZbinoOrI"
+            }
+          ]
+        },
         {
           "name": "FA on Cri A-QP and Ans Key",
           "summary": "The learning focus was to frame a testable research question and an evidence-based hypothesis and to identify independent, dependent, and controlled variables for a fair investigation.",
           "activities": [
+            "Research and Reflect",
             "FA on Cri A-QP and Ans Key",
             "Cell Organelles",
-            "Formative Assessment – Criterion B: Investigation of Human Cheek Cells",
-            "SA-3 Dates and syllabus"
+            "Formative Assessment – Criterion B: Investigation of Human Cheek Cells"
           ],
           "learningGoals": [
             "Frame a testable research question and an evidence-based hypothesis.",
@@ -493,47 +536,7 @@
           "homeExtension": "Run a fair home investigation comparing how quickly ice melts in two locations; record repeated measurements and graph the results.",
           "questions": [
             "Teach me the most important idea from “FA on Cri A-QP and Ans Key” without looking at your notes.",
-            "For “FA on Cri A-QP and Ans Key”, give a testable question, hypothesis, variables, fair-test controls, and the evidence you would collect.",
-            "What mistake might someone make in this topic, and how would you correct it?",
-            "Where could you use this learning outside school? Give a specific example."
-          ],
-          "videos": [
-            {
-              "title": "Scientific Method for Kids — Learn Bright",
-              "url": "https://www.youtube.com/watch?v=qQBZbinoOrI"
-            }
-          ]
-        },
-        {
-          "name": "Cell Organelles",
-          "summary": "The learning focus was to frame a testable research question and an evidence-based hypothesis and to identify independent, dependent, and controlled variables for a fair investigation.",
-          "activities": [
-            "FA on Cri A-QP and Ans Key",
-            "Cell Organelles",
-            "Formative Assessment – Criterion B: Investigation of Human Cheek Cells",
-            "SA-3 Dates and syllabus"
-          ],
-          "learningGoals": [
-            "Frame a testable research question and an evidence-based hypothesis.",
-            "Identify independent, dependent, and controlled variables for a fair investigation.",
-            "Present data clearly, interpret patterns, draw a supported conclusion, and suggest improvements."
-          ],
-          "evidenceToListenFor": [
-            "The student explains what is changed, what is measured, and what must stay the same.",
-            "A conclusion refers to actual data rather than simply saying the hypothesis was correct."
-          ],
-          "commonMisconceptions": [
-            "A hypothesis is a guess with no reason; it should make a justified prediction.",
-            "One successful result proves a claim; repeated measurements and method quality affect confidence."
-          ],
-          "parentGuidance": [
-            "Use everyday scenarios and ask the student to identify variables before discussing answers.",
-            "Praise a well-explained limitation or improvement, not only a 'correct' result."
-          ],
-          "homeExtension": "Run a fair home investigation comparing how quickly ice melts in two locations; record repeated measurements and graph the results.",
-          "questions": [
-            "Teach me the most important idea from “Cell Organelles” without looking at your notes.",
-            "For “FA on Cri A-QP and Ans Key”, give a testable question, hypothesis, variables, fair-test controls, and the evidence you would collect.",
+            "For “Research and Reflect”, give a testable question, hypothesis, variables, fair-test controls, and the evidence you would collect.",
             "What mistake might someone make in this topic, and how would you correct it?",
             "Where could you use this learning outside school? Give a specific example."
           ],
@@ -548,10 +551,10 @@
           "name": "Unit-1 What do Scientists do ? SB-2026-27",
           "summary": "The learning focus was to frame a testable research question and an evidence-based hypothesis and to identify independent, dependent, and controlled variables for a fair investigation.",
           "activities": [
+            "Research and Reflect",
             "FA on Cri A-QP and Ans Key",
             "Cell Organelles",
-            "Formative Assessment – Criterion B: Investigation of Human Cheek Cells",
-            "SA-3 Dates and syllabus"
+            "Formative Assessment – Criterion B: Investigation of Human Cheek Cells"
           ],
           "learningGoals": [
             "Frame a testable research question and an evidence-based hypothesis.",
@@ -573,7 +576,7 @@
           "homeExtension": "Run a fair home investigation comparing how quickly ice melts in two locations; record repeated measurements and graph the results.",
           "questions": [
             "Teach me the most important idea from “Unit-1 What do Scientists do ? SB-2026-27” without looking at your notes.",
-            "For “FA on Cri A-QP and Ans Key”, give a testable question, hypothesis, variables, fair-test controls, and the evidence you would collect.",
+            "For “Research and Reflect”, give a testable question, hypothesis, variables, fair-test controls, and the evidence you would collect.",
             "What mistake might someone make in this topic, and how would you correct it?",
             "Where could you use this learning outside school? Give a specific example."
           ],
@@ -588,7 +591,7 @@
     },
     {
       "subject": "Mathematics",
-      "summary": "This week connected UNIT 4 : Data Speaks: Understanding our Neighborhood, Models & Representations: Numbers in Our World. Recognize number properties, factors, multiples, and patterns. Represent mathematical thinking with models, symbols, and ordered steps. Check whether an answer is reasonable using estimation or an alternative strategy. Classroom evidence included SA-2 Task sheet and SA-3 practice sheets.",
+      "summary": "This week connected UNIT 4 : Data Speaks: Understanding our Neighborhood, Models & Representations: Numbers in Our World. Recognize number properties, factors, multiples, and patterns. Represent mathematical thinking with models, symbols, and ordered steps. Check whether an answer is reasonable using estimation or an alternative strategy. Classroom evidence included SA-2 Task sheet and SA-3 QP.",
       "parentTakeaway": "The student explains why a method works instead of only reciting a rule.",
       "units": [
         {
@@ -596,9 +599,9 @@
           "summary": "The learning focus was to recognize number properties, factors, multiples, and patterns and to represent mathematical thinking with models, symbols, and ordered steps.",
           "activities": [
             "SA-2 Task sheet",
+            "SA-3 QP",
             "SA-3 practice sheets",
-            "SA-3 Mock paper",
-            "Generalise the rule"
+            "SA-3 Mock paper"
           ],
           "learningGoals": [
             "Recognize number properties, factors, multiples, and patterns.",
@@ -639,10 +642,10 @@
           "name": "Models & Representations: Numbers in Our World",
           "summary": "The learning focus was to recognize number properties, factors, multiples, and patterns and to represent mathematical thinking with models, symbols, and ordered steps.",
           "activities": [
+            "SA-3 QP",
             "SA-3 practice sheets",
             "SA-3 Mock paper",
-            "Generalise the rule",
-            "Algebraic Equations"
+            "Generalise the rule"
           ],
           "learningGoals": [
             "Recognize number properties, factors, multiples, and patterns.",
@@ -664,7 +667,7 @@
           "homeExtension": "Plan a ₹1,000 family snack budget with two discounts, compare offers, and justify the best choice using fractions or percentages.",
           "questions": [
             "Teach me the most important idea from “Models & Representations: Numbers in Our World” without looking at your notes.",
-            "Create and solve a new problem based on “SA-3 practice sheets”. Show every step and explain why each step is valid.",
+            "Create and solve a new problem based on “SA-3 QP”. Show every step and explain why each step is valid.",
             "What mistake might someone make in this topic, and how would you correct it?",
             "Where could you use this learning outside school? Give a specific example."
           ],
@@ -676,86 +679,6 @@
             {
               "title": "Math Antics — Fractions and Decimals",
               "url": "https://www.youtube.com/watch?v=Mst8iZjIpFE"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "subject": "MYP 1 DANCE",
-      "summary": "This week connected Stars on the Stage - Enacting Dance Performance 2026-27. Explain the central ideas and vocabulary connected to “Stars on the Stage - Enacting Dance Performance 2026-27”. Apply the learning to a new example and justify the choices made. Reflect on feedback, challenges, and a sensible next step.",
-      "parentTakeaway": "The student explains the idea in their own words and gives a relevant example.",
-      "units": [
-        {
-          "name": "Stars on the Stage - Enacting Dance Performance 2026-27",
-          "summary": "The learning focus was to explain the central ideas and vocabulary connected to “Stars on the Stage - Enacting Dance Performance 2026-27” and to apply the learning to a new example and justify the choices made.",
-          "activities": [],
-          "learningGoals": [
-            "Explain the central ideas and vocabulary connected to “Stars on the Stage - Enacting Dance Performance 2026-27”.",
-            "Apply the learning to a new example and justify the choices made.",
-            "Reflect on feedback, challenges, and a sensible next step."
-          ],
-          "evidenceToListenFor": [
-            "The student explains the idea in their own words and gives a relevant example.",
-            "The student can identify what they would improve in a second attempt."
-          ],
-          "commonMisconceptions": [
-            "Completing the activity is the same as understanding the underlying idea."
-          ],
-          "parentGuidance": [
-            "Ask the student to teach the idea before offering explanations.",
-            "Request one example, one non-example, and one real-world connection."
-          ],
-          "homeExtension": "Create a one-page explainer for “Stars on the Stage - Enacting Dance Performance 2026-27” with an example, a diagram, and a reflection.",
-          "questions": [
-            "Teach me the most important idea from “Stars on the Stage - Enacting Dance Performance 2026-27” without looking at your notes.",
-            "Use “Stars on the Stage - Enacting Dance Performance 2026-27” to show how you applied that idea, not only what you completed.",
-            "What mistake might someone make in this topic, and how would you correct it?",
-            "Where could you use this learning outside school? Give a specific example."
-          ],
-          "videos": []
-        }
-      ]
-    },
-    {
-      "subject": "Visual Arts",
-      "summary": "This week connected IDENTITY THROUGH ART ELEMENTS. Use line, shape, colour, pattern, and composition deliberately to communicate identity. Investigate the origin, materials, symbols, purpose, and cultural significance of an art form. Distinguish respectful inspiration from copying cultural imagery without context. Classroom evidence included Warli Art Form Investigation.",
-      "parentTakeaway": "The student explains why a visual choice supports the intended meaning.",
-      "units": [
-        {
-          "name": "IDENTITY THROUGH ART ELEMENTS",
-          "summary": "The learning focus was to use line, shape, colour, pattern, and composition deliberately to communicate identity and to investigate the origin, materials, symbols, purpose, and cultural significance of an art form.",
-          "activities": [
-            "Warli Art Form Investigation"
-          ],
-          "learningGoals": [
-            "Use line, shape, colour, pattern, and composition deliberately to communicate identity.",
-            "Investigate the origin, materials, symbols, purpose, and cultural significance of an art form.",
-            "Distinguish respectful inspiration from copying cultural imagery without context."
-          ],
-          "evidenceToListenFor": [
-            "The student explains why a visual choice supports the intended meaning.",
-            "Research includes cultural context and sources, not only copied images."
-          ],
-          "commonMisconceptions": [
-            "Art analysis is just describing what is visible.",
-            "Traditional art is decorative only; it can record community, ritual, history, and daily life."
-          ],
-          "parentGuidance": [
-            "Ask what the artist wanted the viewer to notice first and how the composition achieves that.",
-            "Encourage experimentation with two thumbnail sketches before the final piece."
-          ],
-          "homeExtension": "Design a respectful Warli-inspired scene of a present-day family routine, with a short note explaining the symbols and context.",
-          "questions": [
-            "Teach me the most important idea from “IDENTITY THROUGH ART ELEMENTS” without looking at your notes.",
-            "Use “Warli Art Form Investigation” to show how you applied that idea, not only what you completed.",
-            "What mistake might someone make in this topic, and how would you correct it?",
-            "Where could you use this learning outside school? Give a specific example."
-          ],
-          "videos": [
-            {
-              "title": "The Elements of Art — Scratch Garden",
-              "url": "https://www.youtube.com/watch?v=IkvH7HaqCYk"
             }
           ]
         }
@@ -895,6 +818,86 @@
             {
               "title": "Getting Started with PictoBlox — STEMpedia",
               "url": "https://www.youtube.com/watch?v=wB7ONAcT55I"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "MYP 1 DANCE",
+      "summary": "This week connected Stars on the Stage - Enacting Dance Performance 2026-27. Explain the central ideas and vocabulary connected to “Stars on the Stage - Enacting Dance Performance 2026-27”. Apply the learning to a new example and justify the choices made. Reflect on feedback, challenges, and a sensible next step.",
+      "parentTakeaway": "The student explains the idea in their own words and gives a relevant example.",
+      "units": [
+        {
+          "name": "Stars on the Stage - Enacting Dance Performance 2026-27",
+          "summary": "The learning focus was to explain the central ideas and vocabulary connected to “Stars on the Stage - Enacting Dance Performance 2026-27” and to apply the learning to a new example and justify the choices made.",
+          "activities": [],
+          "learningGoals": [
+            "Explain the central ideas and vocabulary connected to “Stars on the Stage - Enacting Dance Performance 2026-27”.",
+            "Apply the learning to a new example and justify the choices made.",
+            "Reflect on feedback, challenges, and a sensible next step."
+          ],
+          "evidenceToListenFor": [
+            "The student explains the idea in their own words and gives a relevant example.",
+            "The student can identify what they would improve in a second attempt."
+          ],
+          "commonMisconceptions": [
+            "Completing the activity is the same as understanding the underlying idea."
+          ],
+          "parentGuidance": [
+            "Ask the student to teach the idea before offering explanations.",
+            "Request one example, one non-example, and one real-world connection."
+          ],
+          "homeExtension": "Create a one-page explainer for “Stars on the Stage - Enacting Dance Performance 2026-27” with an example, a diagram, and a reflection.",
+          "questions": [
+            "Teach me the most important idea from “Stars on the Stage - Enacting Dance Performance 2026-27” without looking at your notes.",
+            "Use “Stars on the Stage - Enacting Dance Performance 2026-27” to show how you applied that idea, not only what you completed.",
+            "What mistake might someone make in this topic, and how would you correct it?",
+            "Where could you use this learning outside school? Give a specific example."
+          ],
+          "videos": []
+        }
+      ]
+    },
+    {
+      "subject": "Visual Arts",
+      "summary": "This week connected IDENTITY THROUGH ART ELEMENTS. Use line, shape, colour, pattern, and composition deliberately to communicate identity. Investigate the origin, materials, symbols, purpose, and cultural significance of an art form. Distinguish respectful inspiration from copying cultural imagery without context. Classroom evidence included Warli Art Form Investigation.",
+      "parentTakeaway": "The student explains why a visual choice supports the intended meaning.",
+      "units": [
+        {
+          "name": "IDENTITY THROUGH ART ELEMENTS",
+          "summary": "The learning focus was to use line, shape, colour, pattern, and composition deliberately to communicate identity and to investigate the origin, materials, symbols, purpose, and cultural significance of an art form.",
+          "activities": [
+            "Warli Art Form Investigation"
+          ],
+          "learningGoals": [
+            "Use line, shape, colour, pattern, and composition deliberately to communicate identity.",
+            "Investigate the origin, materials, symbols, purpose, and cultural significance of an art form.",
+            "Distinguish respectful inspiration from copying cultural imagery without context."
+          ],
+          "evidenceToListenFor": [
+            "The student explains why a visual choice supports the intended meaning.",
+            "Research includes cultural context and sources, not only copied images."
+          ],
+          "commonMisconceptions": [
+            "Art analysis is just describing what is visible.",
+            "Traditional art is decorative only; it can record community, ritual, history, and daily life."
+          ],
+          "parentGuidance": [
+            "Ask what the artist wanted the viewer to notice first and how the composition achieves that.",
+            "Encourage experimentation with two thumbnail sketches before the final piece."
+          ],
+          "homeExtension": "Design a respectful Warli-inspired scene of a present-day family routine, with a short note explaining the symbols and context.",
+          "questions": [
+            "Teach me the most important idea from “IDENTITY THROUGH ART ELEMENTS” without looking at your notes.",
+            "Use “Warli Art Form Investigation” to show how you applied that idea, not only what you completed.",
+            "What mistake might someone make in this topic, and how would you correct it?",
+            "Where could you use this learning outside school? Give a specific example."
+          ],
+          "videos": [
+            {
+              "title": "The Elements of Art — Scratch Garden",
+              "url": "https://www.youtube.com/watch?v=IkvH7HaqCYk"
             }
           ]
         }
