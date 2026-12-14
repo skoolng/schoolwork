@@ -1,10 +1,22 @@
 {
   "studentName": "Adrika Lakshmi Saragadam",
-  "syncedAt": "2026-12-12T03:55:08.690Z",
+  "syncedAt": "2026-12-14T15:58:19.766Z",
   "sourceUrl": "https://thegaudium.managebac.com/student/home",
   "status": "ok",
   "error": "",
   "notifications": [
+    {
+      "title": "MYP SA3 2026",
+      "detail": "Your MYP SA3 2026 has been posted here:\nhttps://thegaudium.managebac.com/student/reports.\nYou can view it online as a PDF.\nDon't have a PDF reader? Download one here.",
+      "url": "https://thegaudium.managebac.com/student/notifications/1443773567",
+      "createdAt": "2026-12-12T04:00:16.764Z",
+      "sender": null,
+      "origin": null,
+      "attachments": [],
+      "channel": "managebac",
+      "externalId": "1443773567",
+      "mappedAt": "2026-12-14T15:58:19.766Z"
+    },
     {
       "title": "TWC - Time Slots",
       "detail": "Salma K has posted the following discussion in IB Middle Years Class of 2031: MYP1E (MYP Year 1):\n\nMYP_1E_TWC_Slots.png55.13 KBDear Students,\n\nTWC is scheduled for Saturday, 12th December, at school. Please check your allotted time slots and arrive accordingly.\n\nThank you.\n\nClick here to view the full discussion thread.",
@@ -1161,18 +1173,6 @@
       "mappedAt": "2026-10-26T16:18:04.435Z"
     },
     {
-      "title": "Term 2 Syllabus – MYP Integrated Sciences",
-      "detail": "Sreelakshmi Buddharaju has posted the following discussion in IB MYP Sciences (MYP Year 1) E:\n\nUnit 3: How Do Living Things Work? (Cellular Organization and Ecosystems)\n1. Characteristics and Structure of Living Things\nCharacteristics of living organisms – MRS GREN:\nMovement\n\nRespiration\n\nSensitivity\n\nGrowth\n\nReproduction\n\nExcretion\n\nNutrition\n\nTypes of cells\n\n2. Cells and Their Organelles\nCell as the basic unit of life\n\nStructure of a cell\n\nCell organelles and their functions:\nCell membrane\n\nCytoplasm\n\nNucleus\n\nMitochondria\n\nRibosomes\n\nVacuole\n\nChloroplast (plant cells)\n\nCell wall (plant cells)\n\n3. Microscope and Its Functions\nIntroduction to the microscope\n\nParts of a microscope\n\nFunctions of microscope parts\n\nUse of a microscope to observe cells\n\n4. Practical Investigation\nOnion peel experiment – Observation of plant cells under a microscope\n\n5. Plant and Animal Cells\nStructure of plant cells\n\nStructure of animal cells\n\nSimilarities between plant and animal cells\n\nDifferences between plant and animal cells\n\n6. Specialized Cells and Their Functions\nRed blood cells (RBCs)\n\nWhite blood cells (WBCs)\n\nNeurons (nerve cells)\n\nMuscle cells\n\nRoot hair cells\n\nPalisade cells\n\n7. Levels of Organization in Living Organisms\nCells\n\nTissues\n\nOrgans\n\nOrgan systems\n\nOrganisms\n\n8. Ecosystem Components\nBiotic factors (living components)\n\nAbiotic factors (non-living components)\n\nInteractions between biotic and abiotic components\n\n9. Habitats\nDefinition of a habitat\n\nTypes of habitats\n\n10. Food Chains and Food Webs\nDefinition of a food chain\n\nProducers, consumers, and decomposers\n\nDefinition of a food web\n\nInterconnection of food chains\n\nEnergy flow in ecosystems\n\nUnit 4: What Makes Change Happen? (Energy and Energy Transformations)\n1. Introduction to Energy\nDefinition of energy\n\nImportance of energy in everyday life\n\nDifferent forms of energy\n\n2. Sources of Energy\nRenewable energy sources\n\nNon-renewable energy sources\n\nExamples of renewable and non-renewable energy sources\n\n3. Forms of Mechanical Energy\nPotential energy\n\nKinetic energy\n\nMechanical energy\n\n4. Energy Transformations\nMeaning of energy transformation\n\nConversion of energy from one form to another\n\nExamples of energy transformations in everyday life\n\n5. Transfer of Heat Energy\nConduction\n\nConvection\n\nRadiation\n\nExamples and applications of the three modes of heat transfer\n\n6. Water Cycle and Energy Transformations\nStages of the water cycle:\nEvaporation\n\nCondensation\n\nPrecipitation\n\nCollection\n\nRole of solar energy in the water cycle\n\nEnergy transformations during the water cycle\n\nClick here to view the full discussion thread.",
-      "url": "https://thegaudium.managebac.com/student/notifications/1402581362",
-      "createdAt": "2026-10-25T05:43:38.945Z",
-      "sender": "Sreelakshmi Buddharaju",
-      "origin": "IB MYP Sciences (MYP Year 1) E",
-      "attachments": [],
-      "channel": "managebac",
-      "externalId": "1402581362",
-      "mappedAt": "2026-10-26T06:34:29.593Z"
-    },
-    {
       "title": "MYP TERM 1 REPORT 2026",
       "detail": "Your MYP TERM 1 REPORT 2026 has been posted here:\nhttps://thegaudium.managebac.com/student/reports.\nYou can view it online as a PDF.\nDon't have a PDF reader? Download one here.",
       "url": "https://thegaudium.managebac.com/student/notifications/1402377994",
@@ -1897,6 +1897,18 @@
       "channel": "managebac",
       "externalId": "1368042175",
       "mappedAt": "2026-09-15T14:26:44.729Z"
+    },
+    {
+      "title": "Term 2 Syllabus – MYP Integrated Sciences",
+      "detail": "Sreelakshmi Buddharaju has posted the following discussion in IB MYP Sciences (MYP Year 1) E:\n\nUnit 3: How Do Living Things Work? (Cellular Organization and Ecosystems)\n1. Characteristics and Structure of Living Things\nCharacteristics of living organisms – MRS GREN:\nMovement\n\nRespiration\n\nSensitivity\n\nGrowth\n\nReproduction\n\nExcretion\n\nNutrition\n\nTypes of cells\n\n2. Cells and Their Organelles\nCell as the basic unit of life\n\nStructure of a cell\n\nCell organelles and their functions:\nCell membrane\n\nCytoplasm\n\nNucleus\n\nMitochondria\n\nRibosomes\n\nVacuole\n\nChloroplast (plant cells)\n\nCell wall (plant cells)\n\n3. Microscope and Its Functions\nIntroduction to the microscope\n\nParts of a microscope\n\nFunctions of microscope parts\n\nUse of a microscope to observe cells\n\n4. Practical Investigation\nOnion peel experiment – Observation of plant cells under a microscope\n\n5. Plant and Animal Cells\nStructure of plant cells\n\nStructure of animal cells\n\nSimilarities between plant and animal cells\n\nDifferences between plant and animal cells\n\n6. Specialized Cells and Their Functions\nRed blood cells (RBCs)\n\nWhite blood cells (WBCs)\n\nNeurons (nerve cells)\n\nMuscle cells\n\nRoot hair cells\n\nPalisade cells\n\n7. Levels of Organization in Living Organisms\nCells\n\nTissues\n\nOrgans\n\nOrgan systems\n\nOrganisms\n\n8. Ecosystem Components\nBiotic factors (living components)\n\nAbiotic factors (non-living components)\n\nInteractions between biotic and abiotic components\n\n9. Habitats\nDefinition of a habitat\n\nTypes of habitats\n\n10. Food Chains and Food Webs\nDefinition of a food chain\n\nProducers, consumers, and decomposers\n\nDefinition of a food web\n\nInterconnection of food chains\n\nEnergy flow in ecosystems\n\nUnit 4: What Makes Change Happen? (Energy and Energy Transformations)\n1. Introduction to Energy\nDefinition of energy\n\nImportance of energy in everyday life\n\nDifferent forms of energy\n\n2. Sources of Energy\nRenewable energy sources\n\nNon-renewable energy sources\n\nExamples of renewable and non-renewable energy sources\n\n3. Forms of Mechanical Energy\nPotential energy\n\nKinetic energy\n\nMechanical energy\n\n4. Energy Transformations\nMeaning of energy transformation\n\nConversion of energy from one form to another\n\nExamples of energy transformations in everyday life\n\n5. Transfer of Heat Energy\nConduction\n\nConvection\n\nRadiation\n\nExamples and applications of the three modes of heat transfer\n\n6. Water Cycle and Energy Transformations\nStages of the water cycle:\nEvaporation\n\nCondensation\n\nPrecipitation\n\nCollection\n\nRole of solar energy in the water cycle\n\nEnergy transformations during the water cycle\n\nClick here to view the full discussion thread.",
+      "url": "https://thegaudium.managebac.com/student/notifications/1402581362",
+      "createdAt": "2026-10-25T05:43:38.945Z",
+      "sender": "Sreelakshmi Buddharaju",
+      "origin": "IB MYP Sciences (MYP Year 1) E",
+      "attachments": [],
+      "channel": "managebac",
+      "externalId": "1402581362",
+      "mappedAt": "2026-10-26T06:34:29.593Z"
     },
     {
       "title": "Class Digest",
@@ -4939,7 +4951,7 @@
           "title": "IBMYP_Language___literature_guide__1_.pdf",
           "detail": "Madhavi Vinod\nJune 10, 2026\n\nENGLISH LANGUAGE AND LITERATURE GUIDE\nIBMYP Language & literature guide (1).pdf\n\nFile\n\n0\n\nComments0",
           "dateText": "June 10",
-          "url": "https://cdn.ca.managebac.com/uploads/asset/file/190241026/IBMYP_Language___literature_guide__1_.pdf?Expires=1797054878&Signature=IIuLt4w5rJc5SO~vzaLF6IT--Spli1Xm-gd4FbkF-EUTS6e5uxq0uLOhAIpDJO7ev-ERmvX3P1OmyEvKFJNKSMdFZv72zF43NYGX5cJcqZ289BIPtHTi~rIULNNSoPQiwgm0CeXtK3TtAWYTBkEXUnYy2Nh1h7Q~5t8pcPuhdC75yJqFnKGivcnGkE8hfNfiX2c7roVNeO05hegHJhesRWhX2KaGNvzhva~JcCjk7k~hsT43-lXFZ-ihm6txySSS~x~OMchZYgALS-BpuSQjTFJtVixxgnoeYhmjmfJ6bGp7jjBFq8Hg~yR6ai0J8bTNWZFuifCeBXDu3ck572mghg__&Key-Pair-Id=K2RK6WSQIEDQ9F",
+          "url": "https://cdn.ca.managebac.com/uploads/asset/file/190241026/IBMYP_Language___literature_guide__1_.pdf?Expires=1797271066&Signature=qSgkP9WA0~cvPDzs-u62HoAYwsK-Q9Tb5BrS~g3jYP2TmsdFK9xAheAP5U6SucUVeHOWRX32toXVu~yLiSgaBfNHvSkF~TiRq7Zg9aaoAVGg99jlX345jdfG0jUSckldDehuQvfUw21uBmcxJDZZhizhiL3eFJ3MP7tbxYE9IOAyj4gEg8FC5oXkxH6A98JbA6HCO~qljFT61GrfiVzqupLnPy0SlPlXN506ldgdIzHBeIHkCL75f3GqlfCC~G5VhQuYyiOOy~HMCMn2Eez5OkRQOw5Oa5-RTiL61-ZSdzSWesHdQZk~xnrvM85Re9yMO9Wszj5Ey3YQwPIkPJgs2g__&Key-Pair-Id=K2RK6WSQIEDQ9F",
           "attachments": [
             {
               "name": "Export",
@@ -4950,7 +4962,7 @@
             {
               "name": "IBMYP_Language___literature_guide__1_.pdf",
               "url": "https://raw.githubusercontent.com/skoolng/schoolwork/main/data/classroom/adrika/assets/083833e9cc2c2dc6fdd0-IBMYP_Language___literature_guide__1_.pdf",
-              "sourceUrl": "https://cdn.ca.managebac.com/uploads/asset/file/190241026/IBMYP_Language___literature_guide__1_.pdf?Expires=1797054878&Signature=IIuLt4w5rJc5SO~vzaLF6IT--Spli1Xm-gd4FbkF-EUTS6e5uxq0uLOhAIpDJO7ev-ERmvX3P1OmyEvKFJNKSMdFZv72zF43NYGX5cJcqZ289BIPtHTi~rIULNNSoPQiwgm0CeXtK3TtAWYTBkEXUnYy2Nh1h7Q~5t8pcPuhdC75yJqFnKGivcnGkE8hfNfiX2c7roVNeO05hegHJhesRWhX2KaGNvzhva~JcCjk7k~hsT43-lXFZ-ihm6txySSS~x~OMchZYgALS-BpuSQjTFJtVixxgnoeYhmjmfJ6bGp7jjBFq8Hg~yR6ai0J8bTNWZFuifCeBXDu3ck572mghg__&Key-Pair-Id=K2RK6WSQIEDQ9F",
+              "sourceUrl": "https://cdn.ca.managebac.com/uploads/asset/file/190241026/IBMYP_Language___literature_guide__1_.pdf?Expires=1797271066&Signature=qSgkP9WA0~cvPDzs-u62HoAYwsK-Q9Tb5BrS~g3jYP2TmsdFK9xAheAP5U6SucUVeHOWRX32toXVu~yLiSgaBfNHvSkF~TiRq7Zg9aaoAVGg99jlX345jdfG0jUSckldDehuQvfUw21uBmcxJDZZhizhiL3eFJ3MP7tbxYE9IOAyj4gEg8FC5oXkxH6A98JbA6HCO~qljFT61GrfiVzqupLnPy0SlPlXN506ldgdIzHBeIHkCL75f3GqlfCC~G5VhQuYyiOOy~HMCMn2Eez5OkRQOw5Oa5-RTiL61-ZSdzSWesHdQZk~xnrvM85Re9yMO9Wszj5Ey3YQwPIkPJgs2g__&Key-Pair-Id=K2RK6WSQIEDQ9F",
               "mappedAt": "2026-07-27T09:55:18.161Z"
             }
           ],
@@ -6268,13 +6280,13 @@
         {
           "name": "Reference_material_MYP1.pdf",
           "url": "https://raw.githubusercontent.com/skoolng/schoolwork/main/data/classroom/adrika/assets/31077622955c99d8fbbe-Reference_material_MYP1.pdf",
-          "sourceUrl": "https://cdn.ca.managebac.com/uploads/asset/file/198199069/Reference_material_MYP1.pdf?Expires=1797054883&Signature=m8NVIR9Toa96dbvIlTbakQ4bG61h2MxKTkvaFC060TU8j7rdmRpOO5zp6dkd3jt7n2txLThcFIfjQIEGTa2JhHL9QCPeREwvyQlJRqzZeVn9~vfARUQKoqbsPnAKe24SjXPeoIOLTGiLoE5V7OUST6iFzCm0TlgQ9On8NLHhJEcDrNMmpMaYcOSjYQGN8kW3F2HTgH0wunHv2ufsNSaFlYfMi89WlDTPRWwt7KkACS813RsUhSQvkdo0Rrdr3p3OTjZYfq4riwXfuwVulYVVw3KqYuHCfRnSfUEXftVtPYviF1fp5DWHkktzel9FOpfbJQ-Cdu6r~LBpw9F1sb06BQ__&Key-Pair-Id=K2RK6WSQIEDQ9F",
+          "sourceUrl": "https://cdn.ca.managebac.com/uploads/asset/file/198199069/Reference_material_MYP1.pdf?Expires=1797271072&Signature=ZGgpb~wNDg~T8DKNOMgNiw28b3D~3B9LZtqN4wOca7i4VJlyxDBDHYyfqu2j6THHAZg~ZF4HPslxVhrwzxE094efiEEK6GdSc5v46-oHudkUxY-~WO6RiF2iFdPvMJil~rAqebCTKYZLtxe3smOp0byVoLZCRfkGOl5sZkFVgLRr86yevuyj~JVoGTKRnWrPzXKdZAVIWU9LyRYp8v8xQGJlPgI5GcZSZ7~Ebo3AYw3uHgL5-G28YeHU0ZEZtMZyfF~8xAqD9X4KnZ9I7o~EbHLmeqx8Z56--cZaRv3qYt2H6ZdSIaEFnCnGbYF~A7uqOWeGEcytGcl3fYkth5gbnw__&Key-Pair-Id=K2RK6WSQIEDQ9F",
           "mappedAt": "2026-11-26T09:45:40.761Z"
         },
         {
           "name": "Civilization_MYP1.pdf",
           "url": "https://raw.githubusercontent.com/skoolng/schoolwork/main/data/classroom/adrika/assets/a8b783a7b5d812f4ec39-Civilization_MYP1.pdf",
-          "sourceUrl": "https://cdn.ca.managebac.com/uploads/asset/file/197580562/Civilization_MYP1.pdf?Expires=1797054883&Signature=SXCzns~0S0MKngPiKovEoLm2TRx2Kfp843ibja2namNV1vLIhok5nSDJmDPSIgwB1ROph-B6KGzyZ2I1zYRGFhNvm6mElt3DkUFFn2768Yg5OyYJzmMna1w6jHW7X83OKgfohgqv6mpzXNUVjJaB--35~TOvhLaUVCvTrFOSxCcAmq6tMuTmoYo3CcIxQTLloXnb45rahIDFm8NhSYxkhrCENZsjQW1IqA5~iC6zudoy76Gbo4Udze0EPZt13eZhKf2FW~kq1-xIGVnBmd8V-0sqZh7gJD52r2P7~847VSnkuFCYZOdw9ZkDtzuaTp5DlltjHJJUL6hJ9zPE3w~3cg__&Key-Pair-Id=K2RK6WSQIEDQ9F",
+          "sourceUrl": "https://cdn.ca.managebac.com/uploads/asset/file/197580562/Civilization_MYP1.pdf?Expires=1797271072&Signature=mc141AXObffHAcocIGBHaf-BvSFpbqd6tpIuJgqwnOxUUDewu6uzR92wZD4h1eEwQpQLq5iyCS65wHlxvES6wit6gZmjmcEiqv3dSthaj2yBVl-zkNKk1cH4iD3AljlMh9rrM-opYElbKwo2yafiRIZj6aM1OaSxc5RD9ZlhkyBftPRKzPyBoRGAcvUf9d~VnN3GYaGxLt9Aa5GMPx~zLNNhIjMpQ7GHqjwmrOJ9~ti9UZr3ePmXQjKhj6urwc85vjotkJg5K2n9o9S9PMV6o8DB~kHuIIrgU46EpLxfRqdNSzUkxJYYCKdRks7LHEzwqz~rtL291up2lBLi21cAHw__&Key-Pair-Id=K2RK6WSQIEDQ9F",
           "mappedAt": "2026-11-18T14:30:19.074Z"
         },
         {

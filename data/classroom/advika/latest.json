@@ -1,10 +1,22 @@
 {
   "studentName": "Advika Lakshmi",
-  "syncedAt": "2026-12-12T03:53:53.281Z",
+  "syncedAt": "2026-12-14T15:57:16.874Z",
   "sourceUrl": "https://thegaudium.managebac.com/student/home",
   "status": "ok",
   "error": "",
   "notifications": [
+    {
+      "title": "MYP SA3 2026",
+      "detail": "Your MYP SA3 2026 has been posted here:\nhttps://thegaudium.managebac.com/student/reports.\nYou can view it online as a PDF.\nDon't have a PDF reader? Download one here.",
+      "url": "https://thegaudium.managebac.com/student/notifications/1443773597",
+      "createdAt": "2026-12-12T04:00:17.445Z",
+      "sender": null,
+      "origin": null,
+      "attachments": [],
+      "channel": "managebac",
+      "externalId": "1443773597",
+      "mappedAt": "2026-12-14T15:57:16.874Z"
+    },
     {
       "title": "TWC Time slot (12th December)",
       "detail": "Vaishali Rajasekaran has posted the following discussion in IB MYP Individuals and Societies (MYP Year 1) C:\n\nTWC_Slot-12th_December_-_Sheet1.pdf23.53 KB\n\nClick here to view the full discussion thread.",
@@ -5487,7 +5499,7 @@
     {
       "name": "Individuals and Societies (MYP Year 1) C",
       "url": "https://thegaudium.managebac.com/student/classes/12992676",
-      "latestActivity": "Yesterday TWC Time slot (12th December) Vaishali Rajasekaran added a message on Dec 11, 2026 at 4:22 PM New December 02, 2026 Revision Task 2 Vaishali Rajasekaran added a message on Dec 2, 2026 at 4:45 PM Revision Task 1 Vaishali Rajasekaran added a message on Dec 2, 2026 at 4:45 PM Digging into th...",
+      "latestActivity": "December 11, 2026 TWC Time slot (12th December) Vaishali Rajasekaran added a message on Dec 11, 2026 at 4:22 PM December 02, 2026 Revision Task 2 Vaishali Rajasekaran added a message on Dec 2, 2026 at 4:45 PM Revision Task 1 Vaishali Rajasekaran added a message on Dec 2, 2026 at 4:45 PM Digging int...",
       "stream": [],
       "discussions": [
         {
