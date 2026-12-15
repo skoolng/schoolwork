@@ -1,10 +1,28 @@
 {
   "studentName": "Adrika Lakshmi Saragadam",
-  "syncedAt": "2026-12-14T23:12:51.809Z",
+  "syncedAt": "2026-12-15T06:57:46.795Z",
   "sourceUrl": "https://thegaudium.managebac.com/student/home",
   "status": "ok",
   "error": "",
   "notifications": [
+    {
+      "title": "Map of India",
+      "detail": "Shreya Das has posted the following discussion in IB MYP Individuals and Societies (MYP Year 1) E:\n\nScreenshot_2026-12-15_113318.png346.41 KB\n\nClick here to view the full discussion thread.",
+      "url": "https://thegaudium.managebac.com/student/notifications/1445375295",
+      "createdAt": "2026-12-15T06:04:16.016Z",
+      "sender": "Shreya Das",
+      "origin": "IB MYP Individuals and Societies (MYP Year 1) E",
+      "attachments": [
+        {
+          "name": "Screenshot_2026-12-15_113318.png",
+          "url": "https://raw.githubusercontent.com/skoolng/schoolwork/main/data/classroom/adrika/assets/abf20d2c979240ea20ff-Screenshot_2026-12-15_113318.png",
+          "sourceUrl": "https://thegaudium.managebac.com/attachments/eyJfcmFpbHMiOnsiZGF0YSI6ImdpZDovL21hbmFnZWJhYy9Bc3NldC8xOTk1NDg1ODY_ZXhwaXJlc19pbiIsInB1ciI6ImF0dGFjaG1lbnRfZW1iZWQifX0=--9a9e4389648cc1eb1f2dbbbd95c6e71a9beef7b8"
+        }
+      ],
+      "channel": "managebac",
+      "externalId": "1445375295",
+      "mappedAt": "2026-12-15T06:57:46.795Z"
+    },
     {
       "title": "MYP SA3 2026",
       "detail": "Your MYP SA3 2026 has been posted here:\nhttps://thegaudium.managebac.com/student/reports.\nYou can view it online as a PDF.\nDon't have a PDF reader? Download one here.",
@@ -4951,7 +4969,7 @@
           "title": "IBMYP_Language___literature_guide__1_.pdf",
           "detail": "Madhavi Vinod\nJune 10, 2026\n\nENGLISH LANGUAGE AND LITERATURE GUIDE\nIBMYP Language & literature guide (1).pdf\n\nFile\n\n0\n\nComments0",
           "dateText": "June 10",
-          "url": "https://cdn.ca.managebac.com/uploads/asset/file/190241026/IBMYP_Language___literature_guide__1_.pdf?Expires=1797297140&Signature=ALGTT7mjjwLq8DaichubP7CCpVrPd9fjyH5aen-d3gXQAT006wmtieQTYUT7nOkqQcLCktOowyA9f4vgZpLiGsDxZBr0KQr-zpJgXZX9aM0QPW3kZtMpkZOLzYHfGyZNryQDKn10GH2rCgZZODxDPripaRbLgjVfFMb0viznuTyc2Is-ZBexq27-jG2EOJKze9Z3KUn7tiGNyGO5Asdtupgb5sfw7JG~ThsgCxDFRgzvcWaZdq86iR9Cq1KmhkCqaVNpo~IOG2q51rhmVpDTP6P8yPaVy0yhgOhjQ6sbfy0xu-jEPPD3ywXqEORq6YvD4mxdBtxwgEmMfCo5AfpIeA__&Key-Pair-Id=K2RK6WSQIEDQ9F",
+          "url": "https://cdn.ca.managebac.com/uploads/asset/file/190241026/IBMYP_Language___literature_guide__1_.pdf?Expires=1797325043&Signature=iVvoKQczSgTBHylJppCBu6mjsvamfIe4HsSsAcG6BpDIp9hH9ZKtpCBWTxqi1HbAD384upqYVsvCG0drBvFAX8TgEfVPe6nHhk0bff3SQCy6519OA0krau1wHkLfuocw3ZeViIBWQe6CNFxdCnrhnK--r4kZsxUOlqRX8bYFGvkLBP~CTpIbI1JKES4nI-y98KMjeKXga9E~v7EKcds8LFEq2ah6t-4WCoB5yyUSywlwMqp41L9TzOqSFt4Qf~4cGQCwFTQkqzk7MAA3eGTbUApRycMn7XvM66zUA68KJpjqwVqqfGL4R0i4xA5CeUSslwq42bPnXxTcCdwmfadwOA__&Key-Pair-Id=K2RK6WSQIEDQ9F",
           "attachments": [
             {
               "name": "Export",
@@ -4962,7 +4980,7 @@
             {
               "name": "IBMYP_Language___literature_guide__1_.pdf",
               "url": "https://raw.githubusercontent.com/skoolng/schoolwork/main/data/classroom/adrika/assets/083833e9cc2c2dc6fdd0-IBMYP_Language___literature_guide__1_.pdf",
-              "sourceUrl": "https://cdn.ca.managebac.com/uploads/asset/file/190241026/IBMYP_Language___literature_guide__1_.pdf?Expires=1797297140&Signature=ALGTT7mjjwLq8DaichubP7CCpVrPd9fjyH5aen-d3gXQAT006wmtieQTYUT7nOkqQcLCktOowyA9f4vgZpLiGsDxZBr0KQr-zpJgXZX9aM0QPW3kZtMpkZOLzYHfGyZNryQDKn10GH2rCgZZODxDPripaRbLgjVfFMb0viznuTyc2Is-ZBexq27-jG2EOJKze9Z3KUn7tiGNyGO5Asdtupgb5sfw7JG~ThsgCxDFRgzvcWaZdq86iR9Cq1KmhkCqaVNpo~IOG2q51rhmVpDTP6P8yPaVy0yhgOhjQ6sbfy0xu-jEPPD3ywXqEORq6YvD4mxdBtxwgEmMfCo5AfpIeA__&Key-Pair-Id=K2RK6WSQIEDQ9F",
+              "sourceUrl": "https://cdn.ca.managebac.com/uploads/asset/file/190241026/IBMYP_Language___literature_guide__1_.pdf?Expires=1797325043&Signature=iVvoKQczSgTBHylJppCBu6mjsvamfIe4HsSsAcG6BpDIp9hH9ZKtpCBWTxqi1HbAD384upqYVsvCG0drBvFAX8TgEfVPe6nHhk0bff3SQCy6519OA0krau1wHkLfuocw3ZeViIBWQe6CNFxdCnrhnK--r4kZsxUOlqRX8bYFGvkLBP~CTpIbI1JKES4nI-y98KMjeKXga9E~v7EKcds8LFEq2ah6t-4WCoB5yyUSywlwMqp41L9TzOqSFt4Qf~4cGQCwFTQkqzk7MAA3eGTbUApRycMn7XvM66zUA68KJpjqwVqqfGL4R0i4xA5CeUSslwq42bPnXxTcCdwmfadwOA__&Key-Pair-Id=K2RK6WSQIEDQ9F",
               "mappedAt": "2026-07-27T09:55:18.161Z"
             }
           ],
@@ -5764,7 +5782,7 @@
     {
       "name": "Individuals and Societies (MYP Year 1) E",
       "url": "https://thegaudium.managebac.com/student/classes/12992678",
-      "latestActivity": "December 02, 2026 digging into the past reference material Shreya Das added a message on Dec 2, 2026 at 5:44 PM Mock Paper Shreya Das added a message on Dec 2, 2026 at 2:16 PM November 26, 2026 Reference_material_MYP1.pdf Shreya Das added a file on Nov 26, 2026 at 9:57 AM LIDAR, Radio carbon dating...",
+      "latestActivity": "Today Map of India Shreya Das added a message on Dec 15, 2026 at 11:34 AM New December 02, 2026 digging into the past reference material Shreya Das added a message on Dec 2, 2026 at 5:44 PM Mock Paper Shreya Das added a message on Dec 2, 2026 at 2:16 PM November 26, 2026 Reference_material_MYP1.pdf...",
       "stream": [],
       "discussions": [
         {
@@ -5775,6 +5793,29 @@
           "attachments": [],
           "images": [],
           "mappedAt": "2026-09-24T10:25:23.773Z"
+        },
+        {
+          "title": "Map of India",
+          "detail": "",
+          "dateText": "Tuesday, Dec 15, 2026 at 11:34 AM",
+          "url": "https://thegaudium.managebac.com/student/classes/12992678/discussions/29503268",
+          "attachments": [
+            {
+              "name": "Screenshot_2026-12-15_113318.png",
+              "url": "https://raw.githubusercontent.com/skoolng/schoolwork/main/data/classroom/adrika/assets/6df70c9e0344ca9d9833-Screenshot_2026-12-15_113318.png",
+              "sourceUrl": "https://thegaudium.managebac.com/attachments/eyJfcmFpbHMiOnsiZGF0YSI6ImdpZDovL21hbmFnZWJhYy9Bc3NldC8xOTk1NDg1ODY_ZXhwaXJlc19pbiIsInB1ciI6ImRlZmF1bHQifX0=--562951111ce90136b4aaed21b9fd5d61c4867c94",
+              "mappedAt": "2026-12-15T06:57:46.795Z"
+            }
+          ],
+          "images": [
+            {
+              "name": "Screenshot_2026-12-15_113318.png",
+              "url": "https://raw.githubusercontent.com/skoolng/schoolwork/main/data/classroom/adrika/assets/6df70c9e0344ca9d9833-Screenshot_2026-12-15_113318.png",
+              "sourceUrl": "https://thegaudium.managebac.com/attachments/eyJfcmFpbHMiOnsiZGF0YSI6ImdpZDovL21hbmFnZWJhYy9Bc3NldC8xOTk1NDg1ODY_ZXhwaXJlc19pbiIsInB1ciI6ImRlZmF1bHQifX0=--562951111ce90136b4aaed21b9fd5d61c4867c94",
+              "mappedAt": "2026-12-15T06:57:46.795Z"
+            }
+          ],
+          "mappedAt": "2026-12-15T06:57:46.795Z"
         },
         {
           "title": "digging into the past reference material",
@@ -6280,13 +6321,13 @@
         {
           "name": "Reference_material_MYP1.pdf",
           "url": "https://raw.githubusercontent.com/skoolng/schoolwork/main/data/classroom/adrika/assets/31077622955c99d8fbbe-Reference_material_MYP1.pdf",
-          "sourceUrl": "https://cdn.ca.managebac.com/uploads/asset/file/198199069/Reference_material_MYP1.pdf?Expires=1797297146&Signature=N6BcHcUHRSUN1tiKjBNacRdN8hP2MYSdgV22VwQhUONjv~2QtudphgLOVz-cVmJmAs-~ZMZwDtkXqLDmYmbFEupl2WTVLYKgvJX1ena9ao59bisJA3KTPNsciZQE6OAyp8Ch4-X45wcFD~HZj0SqBQPzOtQ3JAA3OV6~R9nU3-ux-oXLyfWiXT36dqzPWUmgjI4PlRly~BY3tN4lvBkjoTMaIMpdHiX1uTJWCD~pUOu96UswJUKnlxFmNeuKM7JHmP5YWIBnD2S0WJ1~5K43ylLyDm02YNPPRhg7-bmUYe8dc44C33ddC5TKDFAnrkyIBSbqiDCeqbkgzOzRsKLBgg__&Key-Pair-Id=K2RK6WSQIEDQ9F",
+          "sourceUrl": "https://cdn.ca.managebac.com/uploads/asset/file/198199069/Reference_material_MYP1.pdf?Expires=1797325048&Signature=ElGiDCT~b14yX1wsGITpM7VW~UC5A8l~u9PdfDCLgB8kGz4tkQFHRescRdgLaLKZwtBm6GMaDP4dwzSxiNmIfIOyTaQP82dEzsWKQP2WuegpFzNZvOBHogD7wIg3HHzhwLQXtytIIO6Kn8ZTSjONKOhwdX721g3Q3Z1fTIDvVJ0e8UO~uj0Bhb61hTPC6IpX4Q62~zOEF5gvuGFROUMU7rTCkFgkLB0x-qDQkDQEmKZgekymrBL9t-NZ0bQIsdlE0SdW5uvizi3Vmf8AFcO~95ws6uaFW4aOw2oyaBqIi7R047M1y3I3epwboWymPOkGgefhtw9EzhODmotWZxk9IQ__&Key-Pair-Id=K2RK6WSQIEDQ9F",
           "mappedAt": "2026-11-26T09:45:40.761Z"
         },
         {
           "name": "Civilization_MYP1.pdf",
           "url": "https://raw.githubusercontent.com/skoolng/schoolwork/main/data/classroom/adrika/assets/a8b783a7b5d812f4ec39-Civilization_MYP1.pdf",
-          "sourceUrl": "https://cdn.ca.managebac.com/uploads/asset/file/197580562/Civilization_MYP1.pdf?Expires=1797297146&Signature=n8y7vBFYapgY1eLIZ9-mSBWWABBSpBm2nU44eh9cLDbA6L7cCAkqvTfRv6y0a~oLetOBqSP7j78TFDIbzXX7Tf77lQLluv9Uw3royIpEx2OFea60AAUv~qQf03-F2aZkMmpfibSf9iDlRGu78AR8v4QgHT-bvlceU6-S39pDpjH9b3pgWJg09v8wLzUF5hz9Lo1POxiDdnuguCPiVn9lKvUBp5ZGjjsqpeKY5rDMaxZoAZK05oMFFYuYturWUZ8mB2g1CVED6oc-yXkHLvbqqFXojmyNMOfawiSTf7V9ebg7jRtQ65zFUtZPcNnnrflLSrkUVs~aMEoEW8Zt0noLGA__&Key-Pair-Id=K2RK6WSQIEDQ9F",
+          "sourceUrl": "https://cdn.ca.managebac.com/uploads/asset/file/197580562/Civilization_MYP1.pdf?Expires=1797325048&Signature=R7RS4NijMjZkscjxaV0O53bQF95AdQAgBeOJJZUmBb8WvxgJAGKKEsvFwBq3slIET3-qsUs38nI5GMpJSxPxnVYY0EoLk9ok1HD2VvicQ6Au4HUynqmcgWyuHQShL1bJ5xhfKpKKRvM2MQX6VrsiewYOHvcQTh1vasiaXprydxrzRPSJBJZ5e94bB8oJZMMMOIe2VciIm9maGM8Cv5~KctyUgJJ80abpGYHBg-UaZp-iSoEND6x6ZS3xM8x5lG6fkzc1QUGVLBYj5SUmMTHKEjO0Qb9Ms4N9Bi8Jt-zRdLx3WagOQlwPOlemIdY5esjaVEH9cOmSBiaMjJbXQChkQQ__&Key-Pair-Id=K2RK6WSQIEDQ9F",
           "mappedAt": "2026-11-18T14:30:19.074Z"
         },
         {

@@ -1,10 +1,28 @@
 {
   "studentName": "Advika Lakshmi",
-  "syncedAt": "2026-12-14T23:11:51.135Z",
+  "syncedAt": "2026-12-15T06:56:42.599Z",
   "sourceUrl": "https://thegaudium.managebac.com/student/home",
   "status": "ok",
   "error": "",
   "notifications": [
+    {
+      "title": "Unit 1 Financial Literacy notes",
+      "detail": "Sabitha Karunam has posted the following discussion in IB MYP Mathematics (MYP Year 1) C:\n\nDear Students, Write notes or can take print.\n\nUnit_-1_FL.pdf1.88 MB\n\nClick here to view the full discussion thread.",
+      "url": "https://thegaudium.managebac.com/student/notifications/1445352313",
+      "createdAt": "2026-12-15T05:28:49.529Z",
+      "sender": "Sabitha Karunam",
+      "origin": "IB MYP Mathematics (MYP Year 1) C",
+      "attachments": [
+        {
+          "name": "Unit_-1_FL.pdf",
+          "url": "https://raw.githubusercontent.com/skoolng/schoolwork/main/data/classroom/advika/assets/15413b2860803d513114-Unit_-1_FL.pdf",
+          "sourceUrl": "https://thegaudium.managebac.com/attachments/eyJfcmFpbHMiOnsiZGF0YSI6ImdpZDovL21hbmFnZWJhYy9Bc3NldC8xOTk1NDY4MDE_ZXhwaXJlc19pbiIsInB1ciI6ImF0dGFjaG1lbnRfZW1iZWQifX0=--5d86f1c5c2259889bcdb4e4f269f6d812716633f"
+        }
+      ],
+      "channel": "managebac",
+      "externalId": "1445352313",
+      "mappedAt": "2026-12-15T06:56:42.599Z"
+    },
     {
       "title": "MYP SA3 2026",
       "detail": "Your MYP SA3 2026 has been posted here:\nhttps://thegaudium.managebac.com/student/reports.\nYou can view it online as a PDF.\nDon't have a PDF reader? Download one here.",
@@ -7307,9 +7325,25 @@
     {
       "name": "Mathematics (MYP Year 1) C",
       "url": "https://thegaudium.managebac.com/student/classes/12992681",
-      "latestActivity": "December 07, 2026 SA-3 QP Sabitha Karunam added a message on Dec 7, 2026 at 4:03 PM December 01, 2026 SA-3 practice sheets Sabitha Karunam added a message on Dec 1, 2026 at 2:33 PM November 27, 2026 SA-3 Mock paper Sabitha Karunam added a message on Nov 27, 2026 at 2:58 PM November 25, 2026 General...",
+      "latestActivity": "Today Unit 1 Financial Literacy notes Sabitha Karunam added a message on Dec 15, 2026 at 10:58 AM New December 07, 2026 SA-3 QP Sabitha Karunam added a message on Dec 7, 2026 at 4:03 PM December 01, 2026 SA-3 practice sheets Sabitha Karunam added a message on Dec 1, 2026 at 2:33 PM November 27, 202...",
       "stream": [],
       "discussions": [
+        {
+          "title": "Unit 1 Financial Literacy notes",
+          "detail": "Dear Students, Write notes or can take print.",
+          "dateText": "Tuesday, Dec 15, 2026 at 10:58 AM",
+          "url": "https://thegaudium.managebac.com/student/classes/12992681/discussions/29503098",
+          "attachments": [
+            {
+              "name": "Unit_-1_FL.pdf",
+              "url": "https://raw.githubusercontent.com/skoolng/schoolwork/main/data/classroom/advika/assets/4d6937c3c5ddd824fb66-Unit_-1_FL.pdf",
+              "sourceUrl": "https://thegaudium.managebac.com/attachments/eyJfcmFpbHMiOnsiZGF0YSI6ImdpZDovL21hbmFnZWJhYy9Bc3NldC8xOTk1NDY4MDE_ZXhwaXJlc19pbiIsInB1ciI6ImRlZmF1bHQifX0=--604965f2bf7b618858dc8e2d5967715963f0ef96",
+              "mappedAt": "2026-12-15T06:56:42.599Z"
+            }
+          ],
+          "images": [],
+          "mappedAt": "2026-12-15T06:56:42.599Z"
+        },
         {
           "title": "SA-3 QP",
           "detail": "Dear Students, Please find the SA-3 QP\n\n2 Comments\n\n- Last comment on\nMonday, Dec 7, 2026 at 8:15 PM\n\n- Open Discussion",
@@ -10124,6 +10158,26 @@
       "images": [],
       "source": "discussion",
       "mappedAt": "2026-07-19T10:07:56.106Z"
+    },
+    {
+      "title": "Unit 1 Financial Literacy notes",
+      "className": "Mathematics (MYP Year 1) C",
+      "dueText": "",
+      "status": "Shared in Discussion",
+      "unit": "Class discussion",
+      "description": "Dear Students, Write notes or can take print.",
+      "url": "https://thegaudium.managebac.com/student/classes/12992681/discussions/29503098",
+      "attachments": [
+        {
+          "name": "Unit_-1_FL.pdf",
+          "url": "https://raw.githubusercontent.com/skoolng/schoolwork/main/data/classroom/advika/assets/4d6937c3c5ddd824fb66-Unit_-1_FL.pdf",
+          "sourceUrl": "https://thegaudium.managebac.com/attachments/eyJfcmFpbHMiOnsiZGF0YSI6ImdpZDovL21hbmFnZWJhYy9Bc3NldC8xOTk1NDY4MDE_ZXhwaXJlc19pbiIsInB1ciI6ImRlZmF1bHQifX0=--604965f2bf7b618858dc8e2d5967715963f0ef96",
+          "mappedAt": "2026-12-15T06:56:42.599Z"
+        }
+      ],
+      "images": [],
+      "source": "discussion",
+      "mappedAt": "2026-12-15T06:56:42.599Z"
     },
     {
       "title": "SA-3 QP",
