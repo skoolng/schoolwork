@@ -1,10 +1,46 @@
 {
   "studentName": "Advika Lakshmi",
-  "syncedAt": "2026-12-16T04:55:19.391Z",
+  "syncedAt": "2026-12-16T12:38:50.224Z",
   "sourceUrl": "https://thegaudium.managebac.com/student/home",
   "status": "ok",
   "error": "",
   "notifications": [
+    {
+      "title": "New Task: Holiday Homework",
+      "detail": "Shreya Das has just added a new Task Holiday Homework in IB MYP Individuals and Societies (MYP Year 1) C.\nWhen: January 7, 2027 at 12:15 PM\nMYP1_HH.docx.pdf185.22 KB\n\nView full details",
+      "url": "https://thegaudium.managebac.com/student/notifications/1446105462",
+      "createdAt": "2026-12-16T06:48:41.442Z",
+      "sender": "Shreya Das",
+      "origin": "IB MYP Individuals and Societies (MYP Year 1) C",
+      "attachments": [
+        {
+          "name": "MYP1_HH.docx.pdf",
+          "url": "https://raw.githubusercontent.com/skoolng/schoolwork/main/data/classroom/advika/assets/13475fde2fd842657bfc-MYP1_HH.docx.pdf",
+          "sourceUrl": "https://thegaudium.managebac.com/attachments/eyJfcmFpbHMiOnsiZGF0YSI6ImdpZDovL21hbmFnZWJhYy9Bc3NldC8xOTk2MTc2NjU_ZXhwaXJlc19pbiIsInB1ciI6ImF0dGFjaG1lbnRfZW1iZWQifX0=--a538741c634c61ff38f4c086aac9c8981d2a259d"
+        }
+      ],
+      "channel": "managebac",
+      "externalId": "1446105462",
+      "mappedAt": "2026-12-16T12:38:50.224Z"
+    },
+    {
+      "title": "Holiday homework",
+      "detail": "Shreya Das has posted the following discussion in IB MYP Individuals and Societies (MYP Year 1) C:\n\nPlease find the Holiday Homework\nMYP1_HH.docx.pdf185.22 KB\n\nClick here to view the full discussion thread.",
+      "url": "https://thegaudium.managebac.com/student/notifications/1446102475",
+      "createdAt": "2026-12-16T06:45:19.009Z",
+      "sender": "Shreya Das",
+      "origin": "IB MYP Individuals and Societies (MYP Year 1) C",
+      "attachments": [
+        {
+          "name": "MYP1_HH.docx.pdf",
+          "url": "https://raw.githubusercontent.com/skoolng/schoolwork/main/data/classroom/advika/assets/d6940ea7be42e7590983-MYP1_HH.docx.pdf",
+          "sourceUrl": "https://thegaudium.managebac.com/attachments/eyJfcmFpbHMiOnsiZGF0YSI6ImdpZDovL21hbmFnZWJhYy9Bc3NldC8xOTk2MTc0MjY_ZXhwaXJlc19pbiIsInB1ciI6ImF0dGFjaG1lbnRfZW1iZWQifX0=--05049470be3b608c7128464de1af1c606f97f7a9"
+        }
+      ],
+      "channel": "managebac",
+      "externalId": "1446102475",
+      "mappedAt": "2026-12-16T12:38:50.224Z"
+    },
     {
       "title": "Unit 1 Financial Literacy notes",
       "detail": "Sabitha Karunam has posted the following discussion in IB MYP Mathematics (MYP Year 1) C:\n\nDear Students, Write notes or can take print.\n\nUnit_-1_FL.pdf1.88 MB\n\nClick here to view the full discussion thread.",
@@ -5517,9 +5553,25 @@
     {
       "name": "Individuals and Societies (MYP Year 1) C",
       "url": "https://thegaudium.managebac.com/student/classes/12992676",
-      "latestActivity": "December 11, 2026 TWC Time slot (12th December) Vaishali Rajasekaran added a message on Dec 11, 2026 at 4:22 PM December 02, 2026 Revision Task 2 Vaishali Rajasekaran added a message on Dec 2, 2026 at 4:45 PM Revision Task 1 Vaishali Rajasekaran added a message on Dec 2, 2026 at 4:45 PM Digging int...",
+      "latestActivity": "Today Holiday Homework Formative Homework Pending Thursday at 12:15 PM Shreya Das added a task on Dec 16, 2026 at 12:18 PM New Holiday homework Shreya Das added a message on Dec 16, 2026 at 12:15 PM New December 11, 2026 TWC Time slot (12th December) Vaishali Rajasekaran added a message on Dec 11,...",
       "stream": [],
       "discussions": [
+        {
+          "title": "Holiday homework",
+          "detail": "Please find the Holiday Homework",
+          "dateText": "Wednesday, Dec 16, 2026 at 12:15 PM",
+          "url": "https://thegaudium.managebac.com/student/classes/12992676/discussions/29508363",
+          "attachments": [
+            {
+              "name": "MYP1_HH.docx.pdf",
+              "url": "https://raw.githubusercontent.com/skoolng/schoolwork/main/data/classroom/advika/assets/2a04ac1e13e0a89234bd-MYP1_HH.docx.pdf",
+              "sourceUrl": "https://thegaudium.managebac.com/attachments/eyJfcmFpbHMiOnsiZGF0YSI6ImdpZDovL21hbmFnZWJhYy9Bc3NldC8xOTk2MTc0MjY_ZXhwaXJlc19pbiIsInB1ciI6ImRlZmF1bHQifX0=--16e92cd324e14312697b43e3322276c2afd2bee3",
+              "mappedAt": "2026-12-16T12:38:50.224Z"
+            }
+          ],
+          "images": [],
+          "mappedAt": "2026-12-16T12:38:50.224Z"
+        },
         {
           "title": "TWC Time slot (12th December)",
           "detail": "",
@@ -7325,7 +7377,7 @@
     {
       "name": "Mathematics (MYP Year 1) C",
       "url": "https://thegaudium.managebac.com/student/classes/12992681",
-      "latestActivity": "Yesterday Unit 1 Financial Literacy notes Sabitha Karunam added a message on Dec 15, 2026 at 10:58 AM New December 07, 2026 SA-3 QP Sabitha Karunam added a message on Dec 7, 2026 at 4:03 PM December 01, 2026 SA-3 practice sheets Sabitha Karunam added a message on Dec 1, 2026 at 2:33 PM November 27,...",
+      "latestActivity": "Yesterday Unit 1 Financial Literacy notes Sabitha Karunam added a message on Dec 15, 2026 at 10:58 AM December 07, 2026 SA-3 QP Sabitha Karunam added a message on Dec 7, 2026 at 4:03 PM December 01, 2026 SA-3 practice sheets Sabitha Karunam added a message on Dec 1, 2026 at 2:33 PM November 27, 202...",
       "stream": [],
       "discussions": [
         {
@@ -9610,6 +9662,46 @@
       "images": [],
       "source": "discussion",
       "mappedAt": "2026-12-10T15:33:44.924Z"
+    },
+    {
+      "title": "Holiday Homework",
+      "className": "Individuals and Societies (MYP Year 1) C",
+      "dueText": "Jan 7 - Thursday at 12:15 PM",
+      "status": "Pending",
+      "unit": "How can maps provide us with a sense of time, place and space?",
+      "description": "MYP1_HH.docx.pdf185.22 KB",
+      "url": "https://thegaudium.managebac.com/student/classes/12992676/core_tasks/49981575",
+      "attachments": [
+        {
+          "name": "MYP1_HH.docx.pdf",
+          "url": "https://raw.githubusercontent.com/skoolng/schoolwork/main/data/classroom/advika/assets/d4815ae04697399e261b-MYP1_HH.docx.pdf",
+          "sourceUrl": "https://thegaudium.managebac.com/attachments/eyJfcmFpbHMiOnsiZGF0YSI6ImdpZDovL21hbmFnZWJhYy9Bc3NldC8xOTk2MTc2NjU_ZXhwaXJlc19pbiIsInB1ciI6ImRlZmF1bHQifX0=--78047688d2f59b6ae590d29adb343c07894b447a",
+          "mappedAt": "2026-12-16T12:38:50.224Z"
+        }
+      ],
+      "images": [],
+      "source": "task",
+      "mappedAt": "2026-12-16T12:38:50.224Z"
+    },
+    {
+      "title": "Holiday homework",
+      "className": "Individuals and Societies (MYP Year 1) C",
+      "dueText": "",
+      "status": "Shared in Discussion",
+      "unit": "Class discussion",
+      "description": "Please find the Holiday Homework",
+      "url": "https://thegaudium.managebac.com/student/classes/12992676/discussions/29508363",
+      "attachments": [
+        {
+          "name": "MYP1_HH.docx.pdf",
+          "url": "https://raw.githubusercontent.com/skoolng/schoolwork/main/data/classroom/advika/assets/2a04ac1e13e0a89234bd-MYP1_HH.docx.pdf",
+          "sourceUrl": "https://thegaudium.managebac.com/attachments/eyJfcmFpbHMiOnsiZGF0YSI6ImdpZDovL21hbmFnZWJhYy9Bc3NldC8xOTk2MTc0MjY_ZXhwaXJlc19pbiIsInB1ciI6ImRlZmF1bHQifX0=--16e92cd324e14312697b43e3322276c2afd2bee3",
+          "mappedAt": "2026-12-16T12:38:50.224Z"
+        }
+      ],
+      "images": [],
+      "source": "discussion",
+      "mappedAt": "2026-12-16T12:38:50.224Z"
     },
     {
       "title": "Revision Task 2",
