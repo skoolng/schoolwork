@@ -1,10 +1,22 @@
 {
   "studentName": "Advika Lakshmi",
-  "syncedAt": "2026-12-18T11:33:48.906Z",
+  "syncedAt": "2026-12-18T15:55:50.977Z",
   "sourceUrl": "https://thegaudium.managebac.com/student/home",
   "status": "ok",
   "error": "",
   "notifications": [
+    {
+      "title": "Annual day Schedule",
+      "detail": "Dr.Padmaja Kakumanu has posted the following discussion in IB Middle Years Class of 2031: MYP1C (MYP Year 1):\n\nDear Parents & Students \nPlease find the Annual day invite and the schedule for non participants.\nThe students who are not a part of the annual day program will not be attending the school from Monday to Wednesday ie 21st to 23rd December.They can directly come for the annual day program on the evening of 23rd December with their parents.\n\nThank you,\nMYPC\n\nClick here to view the full discussion thread.",
+      "url": "https://thegaudium.managebac.com/student/notifications/1447596193",
+      "createdAt": "2026-12-18T13:50:35.070Z",
+      "sender": "Dr.Padmaja Kakumanu",
+      "origin": "IB Middle Years Class of 2031: MYP1C (MYP Year 1)",
+      "attachments": [],
+      "channel": "managebac",
+      "externalId": "1447596193",
+      "mappedAt": "2026-12-18T15:55:50.977Z"
+    },
     {
       "title": "New Task: Criteria B(i-iv)",
       "detail": "Priya Chandana has just added a new Task Criteria B(i-iv) in IB MYP Design (MYP Year 1) C.\nWhen: December 20, 2026 at 11:15 AM\nMYP1_-_SA2_-_Criterion_B__1_.docx111.47 KB\n\nView full details",
