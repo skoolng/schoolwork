@@ -1,10 +1,28 @@
 {
   "studentName": "Advika Lakshmi",
-  "syncedAt": "2026-12-17T17:01:42.963Z",
+  "syncedAt": "2026-12-18T06:53:34.129Z",
   "sourceUrl": "https://thegaudium.managebac.com/student/home",
   "status": "ok",
   "error": "",
   "notifications": [
+    {
+      "title": "New Task: Criteria B(i-iv)",
+      "detail": "Priya Chandana has just added a new Task Criteria B(i-iv) in IB MYP Design (MYP Year 1) C.\nWhen: December 20, 2026 at 11:15 AM\nMYP1_-_SA2_-_Criterion_B__1_.docx111.47 KB\n\nView full details",
+      "url": "https://thegaudium.managebac.com/student/notifications/1447262689",
+      "createdAt": "2026-12-18T03:30:03.734Z",
+      "sender": "Priya Chandana",
+      "origin": "IB MYP Design (MYP Year 1) C",
+      "attachments": [
+        {
+          "name": "MYP1_-_SA2_-_Criterion_B__1_.docx",
+          "url": "https://raw.githubusercontent.com/skoolng/schoolwork/main/data/classroom/advika/assets/263c76c58c6e7deac2d4-MYP1_-_SA2_-_Criterion_B__1_.docx",
+          "sourceUrl": "https://thegaudium.managebac.com/attachments/eyJfcmFpbHMiOnsiZGF0YSI6ImdpZDovL21hbmFnZWJhYy9Bc3NldC8xOTk1NDc3NTg_ZXhwaXJlc19pbiIsInB1ciI6ImF0dGFjaG1lbnRfZW1iZWQifX0=--f8b39d62828087efaff7c5dd102db4f35d71001e"
+        }
+      ],
+      "channel": "managebac",
+      "externalId": "1447262689",
+      "mappedAt": "2026-12-18T06:53:34.129Z"
+    },
     {
       "title": "New Task: Holiday Homework",
       "detail": "Shreya Das has just added a new Task Holiday Homework in IB MYP Individuals and Societies (MYP Year 1) C.\nWhen: January 7, 2027 at 12:15 PM\nMYP1_HH.docx.pdf185.22 KB\n\nView full details",
@@ -5553,7 +5571,7 @@
     {
       "name": "Individuals and Societies (MYP Year 1) C",
       "url": "https://thegaudium.managebac.com/student/classes/12992676",
-      "latestActivity": "Yesterday Holiday Homework Formative Homework Pending Thursday at 12:15 PM Shreya Das added a task on Dec 16, 2026 at 12:18 PM Holiday homework Shreya Das added a message on Dec 16, 2026 at 12:15 PM December 11, 2026 TWC Time slot (12th December) Vaishali Rajasekaran added a message on Dec 11, 2026...",
+      "latestActivity": "December 16, 2026 Holiday Homework Formative Homework Pending Thursday at 12:15 PM Shreya Das added a task on Dec 16, 2026 at 12:18 PM Holiday homework Shreya Das added a message on Dec 16, 2026 at 12:15 PM December 11, 2026 TWC Time slot (12th December) Vaishali Rajasekaran added a message on Dec...",
       "stream": [],
       "discussions": [
         {
@@ -8698,7 +8716,7 @@
     {
       "name": "Design (MYP Year 1) C",
       "url": "https://thegaudium.managebac.com/student/classes/12992684",
-      "latestActivity": "November 18, 2026 Cyberabad Moves 2026 – Innovation Challenge Priya Chandana added a message on Nov 18, 2026 at 11:26 AM November 07, 2026 Unit-2: Designing for Expression Salma K updated a unit on Nov 7, 2026 at 10:16 AM November 05, 2026 Activity: Understand the Emojis Formative Classwork Pending...",
+      "latestActivity": "Today Criteria B(i-iv) Summative Criterion B - SA Pending Sunday at 11:15 AM Priya Chandana updated a task on Dec 18, 2026 at 9:00 AM New November 18, 2026 Cyberabad Moves 2026 – Innovation Challenge Priya Chandana added a message on Nov 18, 2026 at 11:26 AM November 07, 2026 Unit-2: Designing for...",
       "stream": [],
       "discussions": [
         {
@@ -9238,6 +9256,26 @@
     }
   ],
   "assignments": [
+    {
+      "title": "Criteria B(i-iv)",
+      "className": "Design (MYP Year 1) C",
+      "dueText": "Dec 20 - Sunday at 11:15 AM",
+      "status": "Pending",
+      "unit": "Unit-2: Designing for Expression",
+      "description": "MYP1_-_SA2_-_Criterion_B__1_.docx111.47 KB",
+      "url": "https://thegaudium.managebac.com/student/classes/12992684/core_tasks/49970184",
+      "attachments": [
+        {
+          "name": "MYP1_-_SA2_-_Criterion_B__1_.docx",
+          "url": "https://raw.githubusercontent.com/skoolng/schoolwork/main/data/classroom/advika/assets/3a6190ed9747b7d052c1-MYP1_-_SA2_-_Criterion_B__1_.docx",
+          "sourceUrl": "https://thegaudium.managebac.com/attachments/eyJfcmFpbHMiOnsiZGF0YSI6ImdpZDovL21hbmFnZWJhYy9Bc3NldC8xOTk1NDc3NTg_ZXhwaXJlc19pbiIsInB1ciI6ImRlZmF1bHQifX0=--bc74429c7b12f2d2409df4da4ae450a617a11069",
+          "mappedAt": "2026-12-18T06:53:34.129Z"
+        }
+      ],
+      "images": [],
+      "source": "task",
+      "mappedAt": "2026-12-18T06:53:34.129Z"
+    },
     {
       "title": "Activity: Understand the Emojis",
       "className": "Design (MYP Year 1) C",
