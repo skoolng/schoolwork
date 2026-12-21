@@ -1,6 +1,6 @@
 {
   "studentName": "Advika Lakshmi",
-  "syncedAt": "2026-12-18T16:34:49.340Z",
+  "syncedAt": "2026-12-21T07:30:51.648Z",
   "sourceUrl": "https://thegaudium.managebac.com/student/home",
   "status": "ok",
   "error": "",
@@ -8728,7 +8728,7 @@
     {
       "name": "Design (MYP Year 1) C",
       "url": "https://thegaudium.managebac.com/student/classes/12992684",
-      "latestActivity": "Today Criteria B(i-iv) Summative Criterion B - SA Pending Sunday at 11:15 AM Priya Chandana updated a task on Dec 18, 2026 at 9:00 AM New November 18, 2026 Cyberabad Moves 2026 – Innovation Challenge Priya Chandana added a message on Nov 18, 2026 at 11:26 AM November 07, 2026 Unit-2: Designing for...",
+      "latestActivity": "December 18, 2026 Criteria B(i-iv) Summative Criterion B - SA Pending Sunday at 11:15 AM Priya Chandana updated a task on Dec 18, 2026 at 9:00 AM November 18, 2026 Cyberabad Moves 2026 – Innovation Challenge Priya Chandana added a message on Nov 18, 2026 at 11:26 AM November 07, 2026 Unit-2: Design...",
       "stream": [],
       "discussions": [
         {
@@ -9570,26 +9570,6 @@
       "images": [],
       "source": "task",
       "mappedAt": "2026-09-04T13:42:22.369Z"
-    },
-    {
-      "title": "Sample Paper",
-      "className": "English (MYP Year 1) C",
-      "dueText": "Sep 9 - Wednesday at  9:00 AM",
-      "status": "Pending",
-      "unit": "Y1_Unit 2: Pitch Perfect: the Art of Persuasion",
-      "description": "Nike_Advertisement_Task_Sheet.docx822.44 KB",
-      "url": "https://thegaudium.managebac.com/student/classes/12990853/core_tasks/48718340",
-      "attachments": [
-        {
-          "name": "Nike_Advertisement_Task_Sheet.docx",
-          "url": "https://raw.githubusercontent.com/skoolng/schoolwork/main/data/classroom/advika/assets/12b73d8936c77082b6dc-Nike_Advertisement_Task_Sheet.docx",
-          "sourceUrl": "https://thegaudium.managebac.com/attachments/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaEpJaTluYVdRNkx5OXRZVzVoWjJWaVlXTXZRWE56WlhRdk1Ua3lNakV3TXpJMFAyVjRjR2x5WlhOZmFXNEdPZ1pGVkE9PSIsImV4cCI6bnVsbCwicHVyIjoiZGVmYXVsdCJ9fQ==--6cbdaa7be3fd2d850748ad520ae2b53406560d6b",
-          "mappedAt": "2026-09-07T10:39:27.405Z"
-        }
-      ],
-      "images": [],
-      "source": "task",
-      "mappedAt": "2026-09-07T10:39:27.405Z"
     },
     {
       "title": "Notes",
@@ -12433,6 +12413,26 @@
       "images": [],
       "source": "discussion",
       "mappedAt": "2026-07-19T10:07:56.106Z"
+    },
+    {
+      "title": "Sample Paper",
+      "className": "English (MYP Year 1) C",
+      "dueText": "Sep 9 - Wednesday at  9:00 AM",
+      "status": "Pending",
+      "unit": "Y1_Unit 2: Pitch Perfect: the Art of Persuasion",
+      "description": "Nike_Advertisement_Task_Sheet.docx822.44 KB",
+      "url": "https://thegaudium.managebac.com/student/classes/12990853/core_tasks/48718340",
+      "attachments": [
+        {
+          "name": "Nike_Advertisement_Task_Sheet.docx",
+          "url": "https://raw.githubusercontent.com/skoolng/schoolwork/main/data/classroom/advika/assets/12b73d8936c77082b6dc-Nike_Advertisement_Task_Sheet.docx",
+          "sourceUrl": "https://thegaudium.managebac.com/attachments/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaEpJaTluYVdRNkx5OXRZVzVoWjJWaVlXTXZRWE56WlhRdk1Ua3lNakV3TXpJMFAyVjRjR2x5WlhOZmFXNEdPZ1pGVkE9PSIsImV4cCI6bnVsbCwicHVyIjoiZGVmYXVsdCJ9fQ==--6cbdaa7be3fd2d850748ad520ae2b53406560d6b",
+          "mappedAt": "2026-09-07T10:39:27.405Z"
+        }
+      ],
+      "images": [],
+      "source": "task",
+      "mappedAt": "2026-09-07T10:39:27.405Z"
     },
     {
       "title": "ART WORKS FOR FARMERS' MARKET ( those who are not part of solo Art show)",
