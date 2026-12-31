@@ -1,10 +1,28 @@
 {
   "studentName": "Adrika Lakshmi Saragadam",
-  "syncedAt": "2026-12-31T08:10:17.994Z",
+  "syncedAt": "2026-12-31T13:25:13.619Z",
   "sourceUrl": "https://thegaudium.managebac.com/student/home",
   "status": "ok",
   "error": "",
   "notifications": [
+    {
+      "title": "Financial Literacy",
+      "detail": "Sultana Arjuman has posted the following discussion in IB MYP Mathematics (MYP Year 1) E:\n\nComplete the given task.MYP_Year_1_Banking_and_Portfolio.pdf203.32 KB\n\nClick here to view the full discussion thread.",
+      "url": "https://thegaudium.managebac.com/student/notifications/1449191836",
+      "createdAt": "2026-12-31T09:13:12.486Z",
+      "sender": "Sultana Arjuman",
+      "origin": "IB MYP Mathematics (MYP Year 1) E",
+      "attachments": [
+        {
+          "name": "MYP_Year_1_Banking_and_Portfolio.pdf",
+          "url": "https://raw.githubusercontent.com/skoolng/schoolwork/main/data/classroom/adrika/assets/e37e406b1386e1a81f7e-MYP_Year_1_Banking_and_Portfolio.pdf",
+          "sourceUrl": "https://thegaudium.managebac.com/attachments/eyJfcmFpbHMiOnsiZGF0YSI6ImdpZDovL21hbmFnZWJhYy9Bc3NldC8xOTk4OTQ0MTA_ZXhwaXJlc19pbiIsInB1ciI6ImF0dGFjaG1lbnRfZW1iZWQifX0=--c28e1b138fc60ef79d4ddebe344786bf48d71b03"
+        }
+      ],
+      "channel": "managebac",
+      "externalId": "1449191836",
+      "mappedAt": "2026-12-31T13:25:13.619Z"
+    },
     {
       "title": "Attendance to school",
       "detail": "Dr.Padmaja Kakumanu has posted the following discussion in IB Middle Years Class of 2031: MYP1E (MYP Year 1):\n\nDear Parents,\nIt has been observed that the students are not attending the school after annual day function. Request you to send the students without fail as the syllabus is being covered. It is mandatory to have sufficient attendance to be eligible to attend the final Assessments.Each days learning will contribute to their final assessments scores.\nThank you for your support as always.\n\nClick here to view the full discussion thread.",
@@ -5107,7 +5125,7 @@
           "title": "IBMYP_Language___literature_guide__1_.pdf",
           "detail": "Madhavi Vinod\nJune 10, 2026\n\nENGLISH LANGUAGE AND LITERATURE GUIDE\nIBMYP Language & literature guide (1).pdf\n\nFile\n\n0\n\nComments0",
           "dateText": "June 10",
-          "url": "https://cdn.ca.managebac.com/uploads/asset/file/190241026/IBMYP_Language___literature_guide__1_.pdf?Expires=1798711782&Signature=eOYLuii-u2yPGlB-2yCtqpr5C3PupJmFxoT01plUnBXLUwFklojhvNZemKJYvJFVAMO6xZawkoNfPxnRviNL7G4mjhQXV52QUlME~h6eFnIFSjOc9uxZqiWYz6j-jU5RrwPHyB7lrkgsT4CECaEzTupTeg-DJM3kNmg7mzND5cElCpDli3HLccLCecMpHp7Q0~8IffXWqwk9NeFNdmgoC1ei1TM4BjTXFXRD1eqS5O944yQz2cCh4mZEK4x-72qgpDGMrcf5cpa4q4gq~jGN4YxkzEQmqX5dJ9ZXOtkvP-54UzHpTgDeKNiiUtmyJO9Hd5w9z1t2CBn0NT-TC9eqfw__&Key-Pair-Id=K2RK6WSQIEDQ9F",
+          "url": "https://cdn.ca.managebac.com/uploads/asset/file/190241026/IBMYP_Language___literature_guide__1_.pdf?Expires=1798730687&Signature=ZmvYQZq0E9aIgiAY6CkKclzxXqKIPeObaRIWeYNyNf9RVx1tQBNU3kNIRyqf7K~OaEgydGFdAlz6cZDA~5KZsQVQkRi-CZJSlba3VRE6-ASp2rMQD~b-hc0JGBpioiw9NEtZHE5hnDCWTxlcYaK93Ec2LSy1WHG6pWz0h08JLrSSMIV8aVMY~81rZI6jIs-obKH5HjJrdPDpSHEyWEMAsOCwCE4CelK32Xy9aCmy4IC4Wz1fEOn5IisLIYXw8BJ10PAbtORmGGav7-6YQ0UDZOwbwnjX1X7xKkXZ8KMtVfRDeoFHFZzJvJ4uDAsCbG3m4vOL5RzzT0hFV302GhwOTg__&Key-Pair-Id=K2RK6WSQIEDQ9F",
           "attachments": [
             {
               "name": "Export",
@@ -5118,7 +5136,7 @@
             {
               "name": "IBMYP_Language___literature_guide__1_.pdf",
               "url": "https://raw.githubusercontent.com/skoolng/schoolwork/main/data/classroom/adrika/assets/083833e9cc2c2dc6fdd0-IBMYP_Language___literature_guide__1_.pdf",
-              "sourceUrl": "https://cdn.ca.managebac.com/uploads/asset/file/190241026/IBMYP_Language___literature_guide__1_.pdf?Expires=1798711782&Signature=eOYLuii-u2yPGlB-2yCtqpr5C3PupJmFxoT01plUnBXLUwFklojhvNZemKJYvJFVAMO6xZawkoNfPxnRviNL7G4mjhQXV52QUlME~h6eFnIFSjOc9uxZqiWYz6j-jU5RrwPHyB7lrkgsT4CECaEzTupTeg-DJM3kNmg7mzND5cElCpDli3HLccLCecMpHp7Q0~8IffXWqwk9NeFNdmgoC1ei1TM4BjTXFXRD1eqS5O944yQz2cCh4mZEK4x-72qgpDGMrcf5cpa4q4gq~jGN4YxkzEQmqX5dJ9ZXOtkvP-54UzHpTgDeKNiiUtmyJO9Hd5w9z1t2CBn0NT-TC9eqfw__&Key-Pair-Id=K2RK6WSQIEDQ9F",
+              "sourceUrl": "https://cdn.ca.managebac.com/uploads/asset/file/190241026/IBMYP_Language___literature_guide__1_.pdf?Expires=1798730687&Signature=ZmvYQZq0E9aIgiAY6CkKclzxXqKIPeObaRIWeYNyNf9RVx1tQBNU3kNIRyqf7K~OaEgydGFdAlz6cZDA~5KZsQVQkRi-CZJSlba3VRE6-ASp2rMQD~b-hc0JGBpioiw9NEtZHE5hnDCWTxlcYaK93Ec2LSy1WHG6pWz0h08JLrSSMIV8aVMY~81rZI6jIs-obKH5HjJrdPDpSHEyWEMAsOCwCE4CelK32Xy9aCmy4IC4Wz1fEOn5IisLIYXw8BJ10PAbtORmGGav7-6YQ0UDZOwbwnjX1X7xKkXZ8KMtVfRDeoFHFZzJvJ4uDAsCbG3m4vOL5RzzT0hFV302GhwOTg__&Key-Pair-Id=K2RK6WSQIEDQ9F",
               "mappedAt": "2026-07-27T09:55:18.161Z"
             }
           ],
@@ -6475,13 +6493,13 @@
         {
           "name": "Reference_material_MYP1.pdf",
           "url": "https://raw.githubusercontent.com/skoolng/schoolwork/main/data/classroom/adrika/assets/31077622955c99d8fbbe-Reference_material_MYP1.pdf",
-          "sourceUrl": "https://cdn.ca.managebac.com/uploads/asset/file/198199069/Reference_material_MYP1.pdf?Expires=1798711789&Signature=TInQwCR8G0zKT-KEACG~feIiqpVvTuJyiReHIdAMkuPbibTYDHYgbQdIFNJHWqdGOqAIgTgAotzO8ty0cDugIJeH4kgNbH5JbJvZgYckWuchqC~eJP5Y8F045KjW3RxtnvAMOJr12vN6HWc-F-xE7OhxsefTW0D9cj4nrCiFf2W1YAktDnVBEXHQ7IELNmWjOsqgyq6eMrLvDq1UX3X~PIp4Qj1dFKdLH0~H3pJzvDMtD1Wdf6xq2YiiXGmQQOiu9CVUya3u10o-ygs4n55Yx1R9cS6rJCQD6OPjewALpVUA8QO2oW4ZJ2R5pxuDKADQPW-4LKkGJ6Dn1mFyzaCi0g__&Key-Pair-Id=K2RK6WSQIEDQ9F",
+          "sourceUrl": "https://cdn.ca.managebac.com/uploads/asset/file/198199069/Reference_material_MYP1.pdf?Expires=1798730692&Signature=NB0-UQ6N2R7QT~uyNsi9-FCduoDfE2RGs7WXtvEKiyVQVhfIeVeq0RPLse4et8rzkPPnhjqROt8T06EvoJv-97aq0sVb8heHo3DA6djEP9PYi1u5r8k~V~-GS3z3Fj5bOFYk8cUOM7rejddzuGRDW1tIlapm22YPyxUC8~o6mfWO-ra3o3r~uBIH84v3i6hZJR~mxImJKEhVt9u25eN3lt6iJ-TZQmFBUtHsUc1PSomUBCHyN2Rz~dKZak-Le~uhWQu-ExUCxqyH0t42VJX~61asQkmRWQLl8LIYR4SDiTpysGQScoM5vkeLhiXQgarebeiPZSZIVTOm1rpB1XM6FQ__&Key-Pair-Id=K2RK6WSQIEDQ9F",
           "mappedAt": "2026-11-26T09:45:40.761Z"
         },
         {
           "name": "Civilization_MYP1.pdf",
           "url": "https://raw.githubusercontent.com/skoolng/schoolwork/main/data/classroom/adrika/assets/a8b783a7b5d812f4ec39-Civilization_MYP1.pdf",
-          "sourceUrl": "https://cdn.ca.managebac.com/uploads/asset/file/197580562/Civilization_MYP1.pdf?Expires=1798711789&Signature=l28nqf9pyIhZ-bRBGbi1-PPK4I8jMhqv1zlVaqCfBBU33qS22EmkkyfzgWeGp5qw8NxgVqHZVgTW09a0-XeLpdXulVnLh9slmFlv1zKN4uI7bOpZfgpyk4cXZ4nCsOPzA5BXyrqrZFgiMYWik4VnnJDT55tpNvo79gCt03UlFUBHkauYaQYiRUT7F~0LHXqsPAkte~QkOfkiuLhy5LWQlZOLf6Yo~yPcR43jSZGmq676MDzdigBvveHhExxD5mw8yI517JS-rtk7GSnI5hIOjVO4Ly0mK-7qJDcqfB6S1MzL5SrPgCfg-XXFNrkWN9Wrxe7Hpx5~Y7oIalnc5ilTYA__&Key-Pair-Id=K2RK6WSQIEDQ9F",
+          "sourceUrl": "https://cdn.ca.managebac.com/uploads/asset/file/197580562/Civilization_MYP1.pdf?Expires=1798730692&Signature=jBxSkKwfukqywfY4ILDsev28Q54NKp6hIrbkdN7ORYLkM4T4HpLz8oQixSpq8HZ7BBjBqzOJrcNDfgI46sJ-ueTv5BTQ3Ntp0YhhgYMIpi9MtPCOy8AR6DI0ie0uchSH-Xcx1mS~YtztIu5ZAZxxWLKdDqqGzYY8x26qF06UJyi6W9SC~nLFO9pXF2Pkhnp-lDv2bMv4OHeL32s0wdOHNrZkZm7wZjhsUzVINwm0F7LJeDuw89EQXWS8y54rJrTSfE9gfdozq0KrtxZnzrMLHZreffyKaFa1pnB6TwwkD0W8HIVq286CLSh9FoonA8ZqBKrWyq4q0x4cPCqq4aQJwg__&Key-Pair-Id=K2RK6WSQIEDQ9F",
           "mappedAt": "2026-11-18T14:30:19.074Z"
         },
         {
@@ -7116,9 +7134,25 @@
     {
       "name": "Mathematics (MYP Year 1) E",
       "url": "https://thegaudium.managebac.com/student/classes/12992683",
-      "latestActivity": "December 07, 2026 Financial Literacy - Plan a Budget Sultana Arjuman added a message on Dec 7, 2026 at 1:56 PM November 30, 2026 Practice sheet_SA3 Sultana Arjuman added a message on Nov 30, 2026 at 1:16 PM November 23, 2026 Formative Assessment Sultana Arjuman added a message on Nov 23, 2026 at 2:...",
+      "latestActivity": "Today Financial Literacy Sultana Arjuman added a message on Dec 31, 2026 at 2:43 PM New December 07, 2026 Financial Literacy - Plan a Budget Sultana Arjuman added a message on Dec 7, 2026 at 1:56 PM November 30, 2026 Practice sheet_SA3 Sultana Arjuman added a message on Nov 30, 2026 at 1:16 PM Nove...",
       "stream": [],
       "discussions": [
+        {
+          "title": "Financial Literacy",
+          "detail": "Complete the given task.",
+          "dateText": "Thursday, Dec 31, 2026 at 2:43 PM",
+          "url": "https://thegaudium.managebac.com/student/classes/12992683/discussions/29530266",
+          "attachments": [
+            {
+              "name": "MYP_Year_1_Banking_and_Portfolio.pdf",
+              "url": "https://raw.githubusercontent.com/skoolng/schoolwork/main/data/classroom/adrika/assets/2d4767ce2cb1e764bb26-MYP_Year_1_Banking_and_Portfolio.pdf",
+              "sourceUrl": "https://thegaudium.managebac.com/attachments/eyJfcmFpbHMiOnsiZGF0YSI6ImdpZDovL21hbmFnZWJhYy9Bc3NldC8xOTk4OTQ0MTA_ZXhwaXJlc19pbiIsInB1ciI6ImRlZmF1bHQifX0=--8b80b3920a5e94d0da0e0752601b2238f09381c9",
+              "mappedAt": "2026-12-31T13:25:13.619Z"
+            }
+          ],
+          "images": [],
+          "mappedAt": "2026-12-31T13:25:13.619Z"
+        },
         {
           "title": "Financial Literacy - Plan a Budget",
           "detail": "",
@@ -9544,6 +9578,26 @@
       "images": [],
       "source": "discussion",
       "mappedAt": "2026-07-19T10:07:59.925Z"
+    },
+    {
+      "title": "Financial Literacy",
+      "className": "Mathematics (MYP Year 1) E",
+      "dueText": "",
+      "status": "Shared in Discussion",
+      "unit": "Class discussion",
+      "description": "Complete the given task.",
+      "url": "https://thegaudium.managebac.com/student/classes/12992683/discussions/29530266",
+      "attachments": [
+        {
+          "name": "MYP_Year_1_Banking_and_Portfolio.pdf",
+          "url": "https://raw.githubusercontent.com/skoolng/schoolwork/main/data/classroom/adrika/assets/2d4767ce2cb1e764bb26-MYP_Year_1_Banking_and_Portfolio.pdf",
+          "sourceUrl": "https://thegaudium.managebac.com/attachments/eyJfcmFpbHMiOnsiZGF0YSI6ImdpZDovL21hbmFnZWJhYy9Bc3NldC8xOTk4OTQ0MTA_ZXhwaXJlc19pbiIsInB1ciI6ImRlZmF1bHQifX0=--8b80b3920a5e94d0da0e0752601b2238f09381c9",
+          "mappedAt": "2026-12-31T13:25:13.619Z"
+        }
+      ],
+      "images": [],
+      "source": "discussion",
+      "mappedAt": "2026-12-31T13:25:13.619Z"
     },
     {
       "title": "Practice sheet_SA3",

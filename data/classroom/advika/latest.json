@@ -1,10 +1,28 @@
 {
   "studentName": "Advika Lakshmi",
-  "syncedAt": "2026-12-31T08:09:36.279Z",
+  "syncedAt": "2026-12-31T13:24:41.486Z",
   "sourceUrl": "https://thegaudium.managebac.com/student/home",
   "status": "ok",
   "error": "",
   "notifications": [
+    {
+      "title": "Financial LiteracyPortfolio",
+      "detail": "Sabitha Karunam has posted the following discussion in IB MYP Mathematics (MYP Year 1) C:\n\nDear Students, Complete the given task by Monday.\nMYP_Year_1_Banking_and_Portfolio.docx38.36 KB\n\nClick here to view the full discussion thread.",
+      "url": "https://thegaudium.managebac.com/student/notifications/1449191146",
+      "createdAt": "2026-12-31T08:59:20.755Z",
+      "sender": "Sabitha Karunam",
+      "origin": "IB MYP Mathematics (MYP Year 1) C",
+      "attachments": [
+        {
+          "name": "MYP_Year_1_Banking_and_Portfolio.docx",
+          "url": "https://raw.githubusercontent.com/skoolng/schoolwork/main/data/classroom/advika/assets/7d6f7a14df1d938e4e66-MYP_Year_1_Banking_and_Portfolio.docx",
+          "sourceUrl": "https://thegaudium.managebac.com/attachments/eyJfcmFpbHMiOnsiZGF0YSI6ImdpZDovL21hbmFnZWJhYy9Bc3NldC8xOTk4OTQzNTU_ZXhwaXJlc19pbiIsInB1ciI6ImF0dGFjaG1lbnRfZW1iZWQifX0=--a0c6658aea88d7b4a224e5a4a62a28b35abc5ad5"
+        }
+      ],
+      "channel": "managebac",
+      "externalId": "1449191146",
+      "mappedAt": "2026-12-31T13:24:41.486Z"
+    },
     {
       "title": "Attendance to school",
       "detail": "Dr.Padmaja Kakumanu has posted the following discussion in IB Middle Years Class of 2031: MYP1C (MYP Year 1):\n\nDear Parents,\nIt has been observed that the students are not attending the school after annual day function. Request you to send the students without fail as the syllabus is being covered. It is mandatory to have sufficient attendance to be eligible to attend the final Assessments.Each days learning will contribute to their final assessments scores.\nThank you for your support as always.\n\nClick here to view the full discussion thread.",
@@ -7440,9 +7458,25 @@
     {
       "name": "Mathematics (MYP Year 1) C",
       "url": "https://thegaudium.managebac.com/student/classes/12992681",
-      "latestActivity": "December 15, 2026 Unit 1 Financial Literacy notes Sabitha Karunam added a message on Dec 15, 2026 at 10:58 AM December 07, 2026 SA-3 QP Sabitha Karunam added a message on Dec 7, 2026 at 4:03 PM December 01, 2026 SA-3 practice sheets Sabitha Karunam added a message on Dec 1, 2026 at 2:33 PM November...",
+      "latestActivity": "Today Financial LiteracyPortfolio Sabitha Karunam added a message on Dec 31, 2026 at 2:29 PM New December 15, 2026 Unit 1 Financial Literacy notes Sabitha Karunam added a message on Dec 15, 2026 at 10:58 AM December 07, 2026 SA-3 QP Sabitha Karunam added a message on Dec 7, 2026 at 4:03 PM December...",
       "stream": [],
       "discussions": [
+        {
+          "title": "Financial LiteracyPortfolio",
+          "detail": "Dear Students, Complete the given task by Monday.",
+          "dateText": "Thursday, Dec 31, 2026 at 2:29 PM",
+          "url": "https://thegaudium.managebac.com/student/classes/12992681/discussions/29530259",
+          "attachments": [
+            {
+              "name": "MYP_Year_1_Banking_and_Portfolio.docx",
+              "url": "https://raw.githubusercontent.com/skoolng/schoolwork/main/data/classroom/advika/assets/fd7a991fe29c92ad0f1e-MYP_Year_1_Banking_and_Portfolio.docx",
+              "sourceUrl": "https://thegaudium.managebac.com/attachments/eyJfcmFpbHMiOnsiZGF0YSI6ImdpZDovL21hbmFnZWJhYy9Bc3NldC8xOTk4OTQzNTU_ZXhwaXJlc19pbiIsInB1ciI6ImRlZmF1bHQifX0=--1acde496e1a19e44cf43b117b76726e1bd058310",
+              "mappedAt": "2026-12-31T13:24:41.486Z"
+            }
+          ],
+          "images": [],
+          "mappedAt": "2026-12-31T13:24:41.486Z"
+        },
         {
           "title": "Unit 1 Financial Literacy notes",
           "detail": "Dear Students, Write notes or can take print.",
@@ -10313,6 +10347,26 @@
       "images": [],
       "source": "discussion",
       "mappedAt": "2026-07-19T10:07:56.106Z"
+    },
+    {
+      "title": "Financial LiteracyPortfolio",
+      "className": "Mathematics (MYP Year 1) C",
+      "dueText": "",
+      "status": "Shared in Discussion",
+      "unit": "Class discussion",
+      "description": "Dear Students, Complete the given task by Monday.",
+      "url": "https://thegaudium.managebac.com/student/classes/12992681/discussions/29530259",
+      "attachments": [
+        {
+          "name": "MYP_Year_1_Banking_and_Portfolio.docx",
+          "url": "https://raw.githubusercontent.com/skoolng/schoolwork/main/data/classroom/advika/assets/fd7a991fe29c92ad0f1e-MYP_Year_1_Banking_and_Portfolio.docx",
+          "sourceUrl": "https://thegaudium.managebac.com/attachments/eyJfcmFpbHMiOnsiZGF0YSI6ImdpZDovL21hbmFnZWJhYy9Bc3NldC8xOTk4OTQzNTU_ZXhwaXJlc19pbiIsInB1ciI6ImRlZmF1bHQifX0=--1acde496e1a19e44cf43b117b76726e1bd058310",
+          "mappedAt": "2026-12-31T13:24:41.486Z"
+        }
+      ],
+      "images": [],
+      "source": "discussion",
+      "mappedAt": "2026-12-31T13:24:41.486Z"
     },
     {
       "title": "Unit 1 Financial Literacy notes",
