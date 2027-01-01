@@ -1,10 +1,10 @@
 {
   "studentKey": "adrika",
   "studentName": "Adrika Lakshmi Saragadam",
-  "weekKey": "2026-12-14_2026-12-20",
-  "weekStart": "2026-12-14",
-  "weekEnd": "2026-12-20",
-  "generatedAt": "2026-12-18T16:51:31.587Z",
+  "weekKey": "2026-12-28_2027-01-03",
+  "weekStart": "2026-12-28",
+  "weekEnd": "2027-01-03",
+  "generatedAt": "2027-01-01T18:56:56.367Z",
   "overallSummary": "Adrika's learning this week moved across 9 subjects, with a strong emphasis on explaining ideas, applying them in a new situation, and reflecting on how work could improve. The most useful parent role is to ask for evidence and reasoning—not to reteach every lesson or supply the answer.",
   "parentOverview": "ManageBac shows the learning opportunities and work recorded for the week; it does not by itself prove mastery. Use this guide to listen for what Adrika can explain independently, notice where prompts are needed, and agree on one small next step. A confident explanation, a relevant example, and the ability to correct a mistake are stronger signs of understanding than task completion alone.",
   "strengths": [
@@ -642,17 +642,61 @@
     },
     {
       "subject": "Mathematics",
-      "summary": "This week connected Financial Literacy - Plan a Budget, Practice sheet_SA3, Models & Representations: Numbers in Our World. Recognize number properties, factors, multiples, and patterns. Represent mathematical thinking with models, symbols, and ordered steps. Check whether an answer is reasonable using estimation or an alternative strategy. Classroom evidence included Financial Literacy - Plan a Budget and Practice sheet_SA3.",
+      "summary": "This week connected Financial Literacy, Financial Literacy - Plan a Budget, Models & Representations: Numbers in Our World. Recognize number properties, factors, multiples, and patterns. Represent mathematical thinking with models, symbols, and ordered steps. Check whether an answer is reasonable using estimation or an alternative strategy. Classroom evidence included Financial Literacy and Financial Literacy - Plan a Budget.",
       "parentTakeaway": "The student explains why a method works instead of only reciting a rule.",
       "units": [
+        {
+          "name": "Financial Literacy",
+          "summary": "The learning focus was to recognize number properties, factors, multiples, and patterns and to represent mathematical thinking with models, symbols, and ordered steps.",
+          "activities": [
+            "Financial Literacy",
+            "Financial Literacy - Plan a Budget",
+            "Practice sheet_SA3",
+            "Formative Assessment"
+          ],
+          "learningGoals": [
+            "Recognize number properties, factors, multiples, and patterns.",
+            "Represent mathematical thinking with models, symbols, and ordered steps.",
+            "Check whether an answer is reasonable using estimation or an alternative strategy."
+          ],
+          "evidenceToListenFor": [
+            "The student explains why a method works instead of only reciting a rule.",
+            "The student checks the answer and can represent it in a second way."
+          ],
+          "commonMisconceptions": [
+            "Treating a memorized procedure as proof without checking its meaning.",
+            "A calculator result is automatically reasonable; estimation should be used as a check."
+          ],
+          "parentGuidance": [
+            "Ask 'How do you know?' and 'Can you show it another way?' before confirming an answer.",
+            "Use prices, recipes, or sports statistics so the mathematics has a visible purpose."
+          ],
+          "homeExtension": "Plan a ₹1,000 family snack budget with two discounts, compare offers, and justify the best choice using fractions or percentages.",
+          "questions": [
+            "Teach me the most important idea from “Financial Literacy” without looking at your notes.",
+            "Create and solve a new problem based on “Financial Literacy”. Show every step and explain why each step is valid.",
+            "What mistake might someone make in this topic, and how would you correct it?",
+            "Where could you use this learning outside school? Give a specific example."
+          ],
+          "videos": [
+            {
+              "title": "Math Antics — Factoring",
+              "url": "https://www.youtube.com/watch?v=0NvLtTwnUHs"
+            },
+            {
+              "title": "Math Antics — Fractions and Decimals",
+              "url": "https://www.youtube.com/watch?v=Mst8iZjIpFE"
+            }
+          ]
+        },
         {
           "name": "Financial Literacy - Plan a Budget",
           "summary": "The learning focus was to recognize number properties, factors, multiples, and patterns and to represent mathematical thinking with models, symbols, and ordered steps.",
           "activities": [
+            "Financial Literacy",
             "Financial Literacy - Plan a Budget",
             "Practice sheet_SA3",
-            "Formative Assessment",
-            "Understanding Simple Equations"
+            "Formative Assessment"
           ],
           "learningGoals": [
             "Recognize number properties, factors, multiples, and patterns.",
@@ -674,51 +718,7 @@
           "homeExtension": "Plan a ₹1,000 family snack budget with two discounts, compare offers, and justify the best choice using fractions or percentages.",
           "questions": [
             "Teach me the most important idea from “Financial Literacy - Plan a Budget” without looking at your notes.",
-            "Create and solve a new problem based on “Financial Literacy - Plan a Budget”. Show every step and explain why each step is valid.",
-            "What mistake might someone make in this topic, and how would you correct it?",
-            "Where could you use this learning outside school? Give a specific example."
-          ],
-          "videos": [
-            {
-              "title": "Math Antics — Factoring",
-              "url": "https://www.youtube.com/watch?v=0NvLtTwnUHs"
-            },
-            {
-              "title": "Math Antics — Fractions and Decimals",
-              "url": "https://www.youtube.com/watch?v=Mst8iZjIpFE"
-            }
-          ]
-        },
-        {
-          "name": "Practice sheet_SA3",
-          "summary": "The learning focus was to recognize number properties, factors, multiples, and patterns and to represent mathematical thinking with models, symbols, and ordered steps.",
-          "activities": [
-            "Financial Literacy - Plan a Budget",
-            "Practice sheet_SA3",
-            "Formative Assessment",
-            "Understanding Simple Equations"
-          ],
-          "learningGoals": [
-            "Recognize number properties, factors, multiples, and patterns.",
-            "Represent mathematical thinking with models, symbols, and ordered steps.",
-            "Check whether an answer is reasonable using estimation or an alternative strategy."
-          ],
-          "evidenceToListenFor": [
-            "The student explains why a method works instead of only reciting a rule.",
-            "The student checks the answer and can represent it in a second way."
-          ],
-          "commonMisconceptions": [
-            "Treating a memorized procedure as proof without checking its meaning.",
-            "A calculator result is automatically reasonable; estimation should be used as a check."
-          ],
-          "parentGuidance": [
-            "Ask 'How do you know?' and 'Can you show it another way?' before confirming an answer.",
-            "Use prices, recipes, or sports statistics so the mathematics has a visible purpose."
-          ],
-          "homeExtension": "Plan a ₹1,000 family snack budget with two discounts, compare offers, and justify the best choice using fractions or percentages.",
-          "questions": [
-            "Teach me the most important idea from “Practice sheet_SA3” without looking at your notes.",
-            "Create and solve a new problem based on “Financial Literacy - Plan a Budget”. Show every step and explain why each step is valid.",
+            "Create and solve a new problem based on “Financial Literacy”. Show every step and explain why each step is valid.",
             "What mistake might someone make in this topic, and how would you correct it?",
             "Where could you use this learning outside school? Give a specific example."
           ],
@@ -737,10 +737,10 @@
           "name": "Models & Representations: Numbers in Our World",
           "summary": "The learning focus was to recognize number properties, factors, multiples, and patterns and to represent mathematical thinking with models, symbols, and ordered steps.",
           "activities": [
+            "Financial Literacy",
             "Financial Literacy - Plan a Budget",
             "Practice sheet_SA3",
-            "Formative Assessment",
-            "Understanding Simple Equations"
+            "Formative Assessment"
           ],
           "learningGoals": [
             "Recognize number properties, factors, multiples, and patterns.",
@@ -762,7 +762,7 @@
           "homeExtension": "Plan a ₹1,000 family snack budget with two discounts, compare offers, and justify the best choice using fractions or percentages.",
           "questions": [
             "Teach me the most important idea from “Models & Representations: Numbers in Our World” without looking at your notes.",
-            "Create and solve a new problem based on “Financial Literacy - Plan a Budget”. Show every step and explain why each step is valid.",
+            "Create and solve a new problem based on “Financial Literacy”. Show every step and explain why each step is valid.",
             "What mistake might someone make in this topic, and how would you correct it?",
             "Where could you use this learning outside school? Give a specific example."
           ],
